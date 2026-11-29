@@ -6190,3 +6190,107 @@ Source archives preserve contributor attribution; scientific review remains open
 - **ToikY (@ToikY)** — [#7396](https://github.com/CrocSwap/integer-mult-bounds/pull/7396): Bound quiet terminal lifts of productive public helpers (source archive).
 - **ToikY (@ToikY)** — [#7397](https://github.com/CrocSwap/integer-mult-bounds/pull/7397): Bound fixed Type B two-return providers (source archive).
 - **ToikY (@ToikY)** — [#7398](https://github.com/CrocSwap/integer-mult-bounds/pull/7398): Bound fixed-paid Type A rank-17 root splits at two caller windows (source archive).
+
+## Queue intake, 29 November 2026 (chunk E)
+
+Source archives preserve contributor attribution; scientific review remains open.
+
+- **ToikY (@ToikY)** — [#7399](https://github.com/CrocSwap/integer-mult-bounds/pull/7399): Bound single projections for Type A singleton idles (source archive).
+- **ToikY (@ToikY)** — [#7400](https://github.com/CrocSwap/integer-mult-bounds/pull/7400): Bound first-receiver repair after a P104 carrier contraction (source archive).
+- **ToikY (@ToikY)** — [#7401](https://github.com/CrocSwap/integer-mult-bounds/pull/7401): Bound same-clock Type A phase retirement with two paid queries (source archive).
+- **ToikY (@ToikY)** — [#7402](https://github.com/CrocSwap/integer-mult-bounds/pull/7402): Bound Type B stage-17 body transfers with fixed paid slots (source archive).
+- **ToikY (@ToikY)** — [#7403](https://github.com/CrocSwap/integer-mult-bounds/pull/7403): Bound closed chart-3 native helper entrances (source archive).
+- **Chris R (@Clear1nsight)** — [#7404](https://github.com/CrocSwap/integer-mult-bounds/pull/7404): Verify stage-8 Type A QUERY retiming and bound direct helper carriers (source archive).
+- **ToikY (@ToikY)** — [#7405](https://github.com/CrocSwap/integer-mult-bounds/pull/7405): Bound fixed-contact Type B to Type A port conversion (source archive).
+- **ToikY (@ToikY)** — [#7406](https://github.com/CrocSwap/integer-mult-bounds/pull/7406): Bound one-field packing for the stage-17 Type B returns (source archive).
+- **ToikY (@ToikY)** — [#7407](https://github.com/CrocSwap/integer-mult-bounds/pull/7407): Bound the retimed Type A stage-8 host (source archive).
+- **ToikY (@ToikY)** — [#7408](https://github.com/CrocSwap/integer-mult-bounds/pull/7408): Bound four-role P104 endpoint exchanges (source archive).
+- **ToikY (@ToikY)** — [#7409](https://github.com/CrocSwap/integer-mult-bounds/pull/7409): Bound one next-contact donor MOVE hoist on #7334 (source archive).
+- **ToikY (@ToikY)** — [#7410](https://github.com/CrocSwap/integer-mult-bounds/pull/7410): Bound Type A late-mask permutations at cut 1741 (source archive).
+- **ToikY (@ToikY)** — [#7411](https://github.com/CrocSwap/integer-mult-bounds/pull/7411): Bound local Walsh packing at Type B stage 9 (source archive).
+- **ToikY (@ToikY)** — [#7412](https://github.com/CrocSwap/integer-mult-bounds/pull/7412): Bound fixed J8 and J9 hosts for Type A QUERY demotion (source archive).
+- **ToikY (@ToikY)** — [#7413](https://github.com/CrocSwap/integer-mult-bounds/pull/7413): Bound shared stage-9 Walsh basis assignments (source archive).
+- **ToikY (@ToikY)** — [#7414](https://github.com/CrocSwap/integer-mult-bounds/pull/7414): Bound adjacent same-chart public MOVE compression (source archive).
+- **ToikY (@ToikY)** — [#7415](https://github.com/CrocSwap/integer-mult-bounds/pull/7415): Bound Type B odd-rail rank concentration (source archive).
+- **ToikY (@ToikY)** — [#7416](https://github.com/CrocSwap/integer-mult-bounds/pull/7416): Bound affine packing for the stage-17 parity shell (source archive).
+- **ToikY (@ToikY)** — [#7417](https://github.com/CrocSwap/integer-mult-bounds/pull/7417): Bound phase-sensitive Type A late-mask reassignment at J9 (source archive).
+- **ToikY (@ToikY)** — [#7418](https://github.com/CrocSwap/integer-mult-bounds/pull/7418): Bound Type B stage-17 idle retirement at J17 (source archive).
+- **ToikY (@ToikY)** — [#7419](https://github.com/CrocSwap/integer-mult-bounds/pull/7419): Bound direct replacement of contiguous signed native calls (source archive).
+- **ToikY (@ToikY)** — [#7420](https://github.com/CrocSwap/integer-mult-bounds/pull/7420): Bound pair and triple reuse of signed Type A phase legs (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7421](https://github.com/CrocSwap/integer-mult-bounds/pull/7421): Restart the encoded forward and inverse balanced CRT endpoints on one 79-role inventory with paid reentry and retained history (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7422](https://github.com/CrocSwap/integer-mult-bounds/pull/7422): Normalize the selected complex layer and perform its single toward-zero return with a literal 18-tape program (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7423](https://github.com/CrocSwap/integer-mult-bounds/pull/7423): Locate every expanded compiler leaf and preserve its source or owned-bank identity through recursive return (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7424](https://github.com/CrocSwap/integer-mult-bounds/pull/7424): Construct chronological rank libraries at independent ambient caps and prove the quadratic explicit width-output obstruction (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7425](https://github.com/CrocSwap/integer-mult-bounds/pull/7425): Implement the outer layer phase sweep from its actual encoded header with a fixed finite tape program (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7426](https://github.com/CrocSwap/integer-mult-bounds/pull/7426): Lower the current selected quadratic Gaussian phase to a fixed tape table with complete owner return (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7427](https://github.com/CrocSwap/integer-mult-bounds/pull/7427): Implement complete-record row reversal from encoded elementary descriptors with a fixed finite tape program (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7428](https://github.com/CrocSwap/integer-mult-bounds/pull/7428): Generate the actual native translation descriptors from the five-field header and execute its complete same-owner pass (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7429](https://github.com/CrocSwap/integer-mult-bounds/pull/7429): Implement the positive rank-one native C tensor leaf with complete literal control and retained workspace accounting (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7430](https://github.com/CrocSwap/integer-mult-bounds/pull/7430): Implement both selected Gaussian linear maps as fixed tape programs with every column and complete owner return (source archive).
+- **Chris R (@Clear1nsight)** — [#7431](https://github.com/CrocSwap/integer-mult-bounds/pull/7431): Bound fixed Type A J8/J9 write axes after QUERY demotion (source archive).
+- **ToikY (@ToikY)** — [#7432](https://github.com/CrocSwap/integer-mult-bounds/pull/7432): Bound entry-shadow replay for owned descents (source archive).
+- **ToikY (@ToikY)** — [#7433](https://github.com/CrocSwap/integer-mult-bounds/pull/7433): Bound reuse of earlier owned descents (source archive).
+- **ToikY (@ToikY)** — [#7434](https://github.com/CrocSwap/integer-mult-bounds/pull/7434): Bound historical-bank support for same-role MOVE fusions (source archive).
+- **ToikY (@ToikY)** — [#7435](https://github.com/CrocSwap/integer-mult-bounds/pull/7435): Bound four-factor reuse of signed Type A phase legs (source archive).
+- **ToikY (@ToikY)** — [#7436](https://github.com/CrocSwap/integer-mult-bounds/pull/7436): Bound exact spans in additional historical MOVE banks (source archive).
+- **ToikY (@ToikY)** — [#7437](https://github.com/CrocSwap/integer-mult-bounds/pull/7437): Bound finished-helper promotion for banked MOVE fusions (source archive).
+- **ToikY (@ToikY)** — [#7438](https://github.com/CrocSwap/integer-mult-bounds/pull/7438): Bound one-entrant delayed correction banks (source archive).
+- **ToikY (@ToikY)** — [#7439](https://github.com/CrocSwap/integer-mult-bounds/pull/7439): Certify signed Type A factor circuits and gauge (source archive).
+- **ToikY (@ToikY)** — [#7440](https://github.com/CrocSwap/integer-mult-bounds/pull/7440): Bound arbitrary-clock fusion of Type A body idles (source archive).
+- **ToikY (@ToikY)** — [#7441](https://github.com/CrocSwap/integer-mult-bounds/pull/7441): Bound one-field typed compression of two public MOVEs (source archive).
+- **ToikY (@ToikY)** — [#7442](https://github.com/CrocSwap/integer-mult-bounds/pull/7442): Bound original-address extraction of the stage-17 body shell (source archive).
+- **ToikY (@ToikY)** — [#7443](https://github.com/CrocSwap/integer-mult-bounds/pull/7443): Bound parity-sketch erasure of two stage-17 body lanes (source archive).
+- **ToikY (@ToikY)** — [#7444](https://github.com/CrocSwap/integer-mult-bounds/pull/7444): Exclude delayed correction from the chart-907 bank (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7445](https://github.com/CrocSwap/integer-mult-bounds/pull/7445): Name the physical adapter of selected helper 759. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7446](https://github.com/CrocSwap/integer-mult-bounds/pull/7446): Prove P104 frame 5 has Boolean host charge exactly 6 (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7447](https://github.com/CrocSwap/integer-mult-bounds/pull/7447): Price the forward full-frame transport of F9 operator 2. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7448](https://github.com/CrocSwap/integer-mult-bounds/pull/7448): Record the distance-10 all-ones short-arc source counts. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7449](https://github.com/CrocSwap/integer-mult-bounds/pull/7449): Prove the Reading B existence test for a negative slope (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7450](https://github.com/CrocSwap/integer-mult-bounds/pull/7450): Prove the section-6 one-step ratio 27/17. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7451](https://github.com/CrocSwap/integer-mult-bounds/pull/7451): Prove a weight-4 connector step costs 72o+76p. (source archive).
+- **ToikY (@ToikY)** — [#7452](https://github.com/CrocSwap/integer-mult-bounds/pull/7452): Exclude delayed correction from the chart-922 bank (source archive).
+- **ToikY (@ToikY)** — [#7453](https://github.com/CrocSwap/integer-mult-bounds/pull/7453): Exhaust current multi-ADD public rechart components (source archive).
+- **ToikY (@ToikY)** — [#7454](https://github.com/CrocSwap/integer-mult-bounds/pull/7454): Exclude common-vector growth of interior public helper charts (source archive).
+- **ToikY (@ToikY)** — [#7455](https://github.com/CrocSwap/integer-mult-bounds/pull/7455): Exclude the remaining delayed chart-127 corrections (source archive).
+- **ToikY (@ToikY)** — [#7456](https://github.com/CrocSwap/integer-mult-bounds/pull/7456): Exclude common-vector public helper recharts with endpoint credits (source archive).
+- **ToikY (@ToikY)** — [#7457](https://github.com/CrocSwap/integer-mult-bounds/pull/7457): Bound fixed-frame reuse of signed Type A hosts (source archive).
+- **ToikY (@ToikY)** — [#7458](https://github.com/CrocSwap/integer-mult-bounds/pull/7458): Bound common-plane growth through four helper directions (source archive).
+- **ToikY (@ToikY)** — [#7459](https://github.com/CrocSwap/integer-mult-bounds/pull/7459): Exclude common-hyperplane public helper recharts (source archive).
+- **Armin Pourshafeie (@apoursh)** — [#7460](https://github.com/CrocSwap/integer-mult-bounds/pull/7460): Prove endpoint sign criterion for fully crossing helper bills (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7461](https://github.com/CrocSwap/integer-mult-bounds/pull/7461): Prove exact phase-preserving widths for H plus one radical (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7462](https://github.com/CrocSwap/integer-mult-bounds/pull/7462): Remove two CNOTs from the selected left binary map (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7463](https://github.com/CrocSwap/integer-mult-bounds/pull/7463): Prove least denominator 12,480 for the A1 zero spectral projector (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7464](https://github.com/CrocSwap/integer-mult-bounds/pull/7464): Sharpen compiler width divisors with exact plateau visit counts (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7465](https://github.com/CrocSwap/integer-mult-bounds/pull/7465): Reduce mixed line/hyperplane recharts to two-bit closure (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7466](https://github.com/CrocSwap/integer-mult-bounds/pull/7466): Prove exact common-pairing capacity under coordinate uncertainty (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7467](https://github.com/CrocSwap/integer-mult-bounds/pull/7467): Construct an explicit dyadic A1 multiplicity operator (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7468](https://github.com/CrocSwap/integer-mult-bounds/pull/7468): Prove sharp C tensor prefix scales with integral endpoints (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7469](https://github.com/CrocSwap/integer-mult-bounds/pull/7469): Prove a shifted one-step threshold including sharp m=7 (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7470](https://github.com/CrocSwap/integer-mult-bounds/pull/7470): Prove exact height-one integral shear biclique optimum six (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7471](https://github.com/CrocSwap/integer-mult-bounds/pull/7471): Prove exact affine-lattice hulls of rounded-linear programs (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7472](https://github.com/CrocSwap/integer-mult-bounds/pull/7472): Optimize negative-slope Reading B partitions exactly (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7473](https://github.com/CrocSwap/integer-mult-bounds/pull/7473): Lift prime-field recovery certificates to extension-field algebras (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7474](https://github.com/CrocSwap/integer-mult-bounds/pull/7474): Prove sharp 9h/8 error for a rounded half-shear (no κ) (source archive).
+- **Armin Pourshafeie (@apoursh)** — [#7475](https://github.com/CrocSwap/integer-mult-bounds/pull/7475): Resolve cubic repair at arity 24 with three dyadic queries (source archive).
+- **Nick Petalas (@petalas)** — [#7476](https://github.com/CrocSwap/integer-mult-bounds/pull/7476): Extend the Type A factor gauge to every real body-sign profile (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7477](https://github.com/CrocSwap/integer-mult-bounds/pull/7477): Retire reversal banks after rejected packets (no κ) (source archive).
+- **Armin Pourshafeie (@apoursh)** — [#7478](https://github.com/CrocSwap/integer-mult-bounds/pull/7478): Classify equal-weight cubic repairs by a Pell recurrence (no κ) (source archive).
+- **Armin Pourshafeie (@apoursh)** — [#7479](https://github.com/CrocSwap/integer-mult-bounds/pull/7479): Prove three-query cubic repair solvability modulo every odd integer (no κ) (source archive).
+- **rohanarun (@rohanarun)** — [#7480](https://github.com/CrocSwap/integer-mult-bounds/pull/7480): Conditional κ = 0.003646777872835 (+1.25916395e-7 over #7334) (source archive).
+- **Chris R (@Clear1nsight)** — [#7481](https://github.com/CrocSwap/integer-mult-bounds/pull/7481): Conditional κ = 0.003647081039689 (+3.03166854e-7 over #7480): fund helper485 shortcut (source archive).
+- **ToikY (@ToikY)** — [#7482](https://github.com/CrocSwap/integer-mult-bounds/pull/7482): Bound fixed-cut restoration of owned helper 1533 (source archive).
+- **ToikY (@ToikY)** — [#7483](https://github.com/CrocSwap/integer-mult-bounds/pull/7483): Bound common-plane helper growth with productive endpoints (source archive).
+- **ToikY (@ToikY)** — [#7484](https://github.com/CrocSwap/integer-mult-bounds/pull/7484): Exclude early coframed recovery of owned helper 1533 (source archive).
+- **ToikY (@ToikY)** — [#7485](https://github.com/CrocSwap/integer-mult-bounds/pull/7485): Bound the chart-549 paid bypass for role 235 (source archive).
+- **ToikY (@ToikY)** — [#7486](https://github.com/CrocSwap/integer-mult-bounds/pull/7486): Bound a signed idle pair with two-term erasure (source archive).
+- **ToikY (@ToikY)** — [#7487](https://github.com/CrocSwap/integer-mult-bounds/pull/7487): Bound one J8 host for an independent odd return (source archive).
+- **ToikY (@ToikY)** — [#7488](https://github.com/CrocSwap/integer-mult-bounds/pull/7488): Bound the fixed receiver for role 749 (source archive).
+- **ToikY (@ToikY)** — [#7489](https://github.com/CrocSwap/integer-mult-bounds/pull/7489): Bound the retimed role 992 producer repair (source archive).
+- **ToikY (@ToikY)** — [#7490](https://github.com/CrocSwap/integer-mult-bounds/pull/7490): Bound the role 360 repair for producer 627 (source archive).
+- **ToikY (@ToikY)** — [#7491](https://github.com/CrocSwap/integer-mult-bounds/pull/7491): Bound terminal owned transfers against their receiver banks (source archive).
+- **ToikY (@ToikY)** — [#7492](https://github.com/CrocSwap/integer-mult-bounds/pull/7492): Bound the role 1501 owned move fusion (source archive).
+- **ToikY (@ToikY)** — [#7493](https://github.com/CrocSwap/integer-mult-bounds/pull/7493): Bound both fixed repairs for the role 275 fusion (source archive).
+- **ToikY (@ToikY)** — [#7494](https://github.com/CrocSwap/integer-mult-bounds/pull/7494): Bound fixed-route outward ADD retiming (source archive).
+- **ToikY (@ToikY)** — [#7495](https://github.com/CrocSwap/integer-mult-bounds/pull/7495): Bound the deferred chart-127 repair for owned 1540 (source archive).
+- **ToikY (@ToikY)** — [#7497](https://github.com/CrocSwap/integer-mult-bounds/pull/7497): Bound two fixed cuts for the role 1451 split (source archive).
+- **ToikY (@ToikY)** — [#7498](https://github.com/CrocSwap/integer-mult-bounds/pull/7498): Bound fixed-paid productive endpoint exchanges on #7481 (source archive).
