@@ -6294,3 +6294,108 @@ Source archives preserve contributor attribution; scientific review remains open
 - **ToikY (@ToikY)** — [#7495](https://github.com/CrocSwap/integer-mult-bounds/pull/7495): Bound the deferred chart-127 repair for owned 1540 (source archive).
 - **ToikY (@ToikY)** — [#7497](https://github.com/CrocSwap/integer-mult-bounds/pull/7497): Bound two fixed cuts for the role 1451 split (source archive).
 - **ToikY (@ToikY)** — [#7498](https://github.com/CrocSwap/integer-mult-bounds/pull/7498): Bound fixed-paid productive endpoint exchanges on #7481 (source archive).
+
+## Queue intake, 29 November 2026 (chunk F)
+
+Source archives preserve contributor attribution; scientific review remains open.
+
+- **ToikY (@ToikY)** — [#7499](https://github.com/CrocSwap/integer-mult-bounds/pull/7499): Bound fixed-bank repairs for the chart 431 owned transports (source archive).
+- **ToikY (@ToikY)** — [#7500](https://github.com/CrocSwap/integer-mult-bounds/pull/7500): Bound the deferred six-recipient repair for owned 1551 (source archive).
+- **Nick Petalas (@petalas)** — [#7501](https://github.com/CrocSwap/integer-mult-bounds/pull/7501): Share the literal phase/egress boundary on 20 tapes (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7502](https://github.com/CrocSwap/integer-mult-bounds/pull/7502): Classify all 15,710 surviving ordered column-plane parity cores (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7503](https://github.com/CrocSwap/integer-mult-bounds/pull/7503): Prove the selected tensor phase needs exactly f+1 linear observations (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7504](https://github.com/CrocSwap/integer-mult-bounds/pull/7504): Compute canonical padded-rotation switch bits without a ROM (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7505](https://github.com/CrocSwap/integer-mult-bounds/pull/7505): Reduce exact dyadic inverse completion to O(N²(w+1)) (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7506](https://github.com/CrocSwap/integer-mult-bounds/pull/7506): Require two directions above height 64 in three-query cubic repair at r=15 (source archive).
+- **Nick Petalas (@petalas)** — [#7507](https://github.com/CrocSwap/integer-mult-bounds/pull/7507): Prove sharp polynomial budgets for acyclic interaction errors (no κ) (source archive).
+- **ToikY (@ToikY)** — [#7508](https://github.com/CrocSwap/integer-mult-bounds/pull/7508): Bound one-direction replacement of opposite owned MOVEs (source archive).
+- **Nick Petalas (@petalas)** — [#7509](https://github.com/CrocSwap/integer-mult-bounds/pull/7509): Stream dense Z/4 quadratic phases with restored cofactors (no κ) (source archive).
+- **ToikY (@ToikY)** — [#7510](https://github.com/CrocSwap/integer-mult-bounds/pull/7510): Bound fixed-paid Type A rank-17 root splits at every cut (source archive).
+- **Nick Petalas (@petalas)** — [#7511](https://github.com/CrocSwap/integer-mult-bounds/pull/7511): Exclude the six-point rank-four length-30 sojourn (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7512](https://github.com/CrocSwap/integer-mult-bounds/pull/7512): Prove sharp shared Fourier error on arbitrary unit inputs (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7513](https://github.com/CrocSwap/integer-mult-bounds/pull/7513): Prove exact F9 tensor fixed spaces and correction ranks (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7514](https://github.com/CrocSwap/integer-mult-bounds/pull/7514): Prove a sharp two-epoch dirty-fanout gap: 7 versus 9 (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7515](https://github.com/CrocSwap/integer-mult-bounds/pull/7515): Shorten the two-axis witness from 16 to six records (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7516](https://github.com/CrocSwap/integer-mult-bounds/pull/7516): Preserve the Gaussian copy floor with private routing headers (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7517](https://github.com/CrocSwap/integer-mult-bounds/pull/7517): Generate 356 cyclic chain classes without literal enumeration (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7518](https://github.com/CrocSwap/integer-mult-bounds/pull/7518): Prove minimum affine group-algebra carrier dimension q+h-1 (no κ) (source archive).
+- **ToikY (@ToikY)** — [#7519](https://github.com/CrocSwap/integer-mult-bounds/pull/7519): Bound shared-input Type A rank-17 root splits (source archive).
+- **ToikY (@ToikY)** — [#7520](https://github.com/CrocSwap/integer-mult-bounds/pull/7520): Bound the deferred chart-905 repair for owned 1502 (source archive).
+- **ToikY (@ToikY)** — [#7521](https://github.com/CrocSwap/integer-mult-bounds/pull/7521): Bound the fixed chart-1051 ingress for helper 1310 (source archive).
+- **ToikY (@ToikY)** — [#7522](https://github.com/CrocSwap/integer-mult-bounds/pull/7522): Bound the advanced-producer chart-127 repair (source archive).
+- **ToikY (@ToikY)** — [#7523](https://github.com/CrocSwap/integer-mult-bounds/pull/7523): Bound four deferred carriers for owned 1537 (source archive).
+- **ToikY (@ToikY)** — [#7524](https://github.com/CrocSwap/integer-mult-bounds/pull/7524): Bound the public 728 lift for owned 1537 (source archive).
+- **ToikY (@ToikY)** — [#7525](https://github.com/CrocSwap/integer-mult-bounds/pull/7525): Bound the chart-265 terminal contraction for public 720 (source archive).
+- **ToikY (@ToikY)** — [#7526](https://github.com/CrocSwap/integer-mult-bounds/pull/7526): Cancel two inverse ADDs across chart 115 (source archive).
+- **Nick Petalas (@petalas)** — [#7527](https://github.com/CrocSwap/integer-mult-bounds/pull/7527): Prove the sharp four-wire parity suffix envelope (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7528](https://github.com/CrocSwap/integer-mult-bounds/pull/7528): Prove exact two-coordinate Euclidean cap envelope (no κ) (source archive).
+- **ToikY (@ToikY)** — [#7529](https://github.com/CrocSwap/integer-mult-bounds/pull/7529): Bound the fixed chart-246 correction for role 1261 (source archive).
+- **Nick Petalas (@petalas)** — [#7530](https://github.com/CrocSwap/integer-mult-bounds/pull/7530): Prove optimal permutation column layouts with peak bond d² (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7531](https://github.com/CrocSwap/integer-mult-bounds/pull/7531): Prove exact shared-hub two-pentagon query dimension nine (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7532](https://github.com/CrocSwap/integer-mult-bounds/pull/7532): Prove the sharp five-summary source floor (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7533](https://github.com/CrocSwap/integer-mult-bounds/pull/7533): Reduce two-coordinate A7+A1 COPY to a 44-vertex code (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7534](https://github.com/CrocSwap/integer-mult-bounds/pull/7534): Prove orthogonal Schur residual rigidity under sector padding (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7535](https://github.com/CrocSwap/integer-mult-bounds/pull/7535): Prove exact tensor splitting feasibility for every cap (no κ) (source archive).
+- **ToikY (@ToikY)** — [#7536](https://github.com/CrocSwap/integer-mult-bounds/pull/7536): Bound grouped Type B rank-137 root splits (source archive).
+- **ToikY (@ToikY)** — [#7537](https://github.com/CrocSwap/integer-mult-bounds/pull/7537): Bound four donors for the owned 1548 repair (source archive).
+- **ToikY (@ToikY)** — [#7538](https://github.com/CrocSwap/integer-mult-bounds/pull/7538): Bound two early encodings for owned 1548 (source archive).
+- **mithrax (@mithrax-exo)** — [#7539](https://github.com/CrocSwap/integer-mult-bounds/pull/7539): Classify monic odd-S cubic repairs via 2-adic obstruction and certify 20 general-frame arities (no κ) (source archive).
+- **ahraz (@ahrazzle)** — [#7540](https://github.com/CrocSwap/integer-mult-bounds/pull/7540): Independent forward replay and mutation controls for words 7000 and 6030 (source archive).
+- **ToikY (@ToikY)** — [#7541](https://github.com/CrocSwap/integer-mult-bounds/pull/7541): Exclude the fixed four-clock Type B B2 transfer (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7542](https://github.com/CrocSwap/integer-mult-bounds/pull/7542): Conditional κ = .0036475398277 (+0.0126% over #7481; +0.0243% over #7334): two helper rung merges (source archive).
+- **ahraz (@ahrazzle)** — [#7543](https://github.com/CrocSwap/integer-mult-bounds/pull/7543): Classify integer-shift cubic repairs at odd S and certify twenty general-frame arities (no κ) (source archive).
+- **ToikY (@ToikY)** — [#7544](https://github.com/CrocSwap/integer-mult-bounds/pull/7544): Conditional κ = 0.003647969120276 (+88808058700/3647081039689% over #7481): compose helper rung merges (source archive).
+- **mithrax (@mithrax-exo)** — [#7545](https://github.com/CrocSwap/integer-mult-bounds/pull/7545): Prove universal (5q - 4 + (q mod 4) + |p|)/(4q) h error law for rounded rational Walsh shears (no κ) (source archive).
+- **ToikY (@ToikY)** — [#7546](https://github.com/CrocSwap/integer-mult-bounds/pull/7546): Conditional κ = .003648411294790 (+0.0121% over #7544; +0.0239% over #7542): fuse hosted role902 moves (source archive).
+- **Nick Petalas (@petalas)** — [#7547](https://github.com/CrocSwap/integer-mult-bounds/pull/7547): Reach principal two-row demands with one restored dirty spare (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7548](https://github.com/CrocSwap/integer-mult-bounds/pull/7548): Prove sharp denominator-capped dirty commutator error (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7549](https://github.com/CrocSwap/integer-mult-bounds/pull/7549): Raise the fixed phase-B rank-16 packing from 52 to 54 batches (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7550](https://github.com/CrocSwap/integer-mult-bounds/pull/7550): Prove exact cactus partial-query acquisition costs (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7551](https://github.com/CrocSwap/integer-mult-bounds/pull/7551): Prove the sharp all-rank binary dual-polar cut ceiling (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7552](https://github.com/CrocSwap/integer-mult-bounds/pull/7552): Prove global integer dyadic-gauge optimization is NP-complete (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7553](https://github.com/CrocSwap/integer-mult-bounds/pull/7553): Prove an ordinary four-cycle costs ten with restored donors (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7554](https://github.com/CrocSwap/integer-mult-bounds/pull/7554): Prove exact modular phase-cache memory (no κ) (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7555](https://github.com/CrocSwap/integer-mult-bounds/pull/7555): P104 structure laws: credit cut law, SPEC-forced legality, owned deletion bound, contract odd-rank classes, helper floors (no κ) (source archive).
+- **Chris R (@Clear1nsight)** — [#7556](https://github.com/CrocSwap/integer-mult-bounds/pull/7556): Independently verify #7544’s conditional κ gain and owned1557 erasure boundary (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7557](https://github.com/CrocSwap/integer-mult-bounds/pull/7557): P104 t = −1 laws: charge deficiency, one-unit owned cuts, hub additivity, the per-J odd unit (no κ) (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7558](https://github.com/CrocSwap/integer-mult-bounds/pull/7558): P104 methods: {0}/V re-basis, absorption, range-G pre-loads, signed-row Rado/LU helpers, O+(8,2) blocks, t = −1 callers (no κ) (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7559](https://github.com/CrocSwap/integer-mult-bounds/pull/7559): Implement a source-bound rank-three affine MOVE and prove uniform fixed-recipe literal closure (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7560](https://github.com/CrocSwap/integer-mult-bounds/pull/7560): Separate immutable native headers from DATA-only permanent homes with complete fixed-tape return (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7561](https://github.com/CrocSwap/integer-mult-bounds/pull/7561): Implement the literal positive central service for every fixed native rank with a joint column guard (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7562](https://github.com/CrocSwap/integer-mult-bounds/pull/7562): Implement arbitrary fixed native address offsets with one reversal and a restored literal HOME return (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7563](https://github.com/CrocSwap/integer-mult-bounds/pull/7563): Implement the selected MOVE24472 with literal endpoint scaling, sharp signed width and paid restoration (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7564](https://github.com/CrocSwap/integer-mult-bounds/pull/7564): Implement selected owned rank-two MOVE28141 with literal monomial factors, a rank-aware cutoff and complete HOME restoration (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7565](https://github.com/CrocSwap/integer-mult-bounds/pull/7565): Lower the complete compiler checkpoint stream to a fixed-tape dispatcher with permanent owned homes (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7566](https://github.com/CrocSwap/integer-mult-bounds/pull/7566): Bind the selected MOVE24472 to permanent HOME fields with a paid packet interface and restored tape owners (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7567](https://github.com/CrocSwap/integer-mult-bounds/pull/7567): Implement exact selected ADD and SUB contacts on packed HOME fields with paid width decoding and restoration (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7568](https://github.com/CrocSwap/integer-mult-bounds/pull/7568): Implement one arbitrary-input once-rounded selected MOVE as a literal tape graph (no kappa) (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7569](https://github.com/CrocSwap/integer-mult-bounds/pull/7569): Construct a global integer bijection for the Hadamard/Gaussian pair with optimal bidirectional norm slack 1/2 (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7570](https://github.com/CrocSwap/integer-mult-bounds/pull/7570): Prove the sharp radial optimum for exact-sum Gaussian rounding whose square is wire swap (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7571](https://github.com/CrocSwap/integer-mult-bounds/pull/7571): Prove exact finite Gaussian rounding thresholds with compact Hall witnesses and independently checked orbit-flow certificates (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7572](https://github.com/CrocSwap/integer-mult-bounds/pull/7572): Prove exact outward norm slack from affine periods and classify the conserved-sum Gaussian pair family (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7573](https://github.com/CrocSwap/integer-mult-bounds/pull/7573): BIT: prove zero clean pairing at every alternate-carrier helper cut (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7574](https://github.com/CrocSwap/integer-mult-bounds/pull/7574): P104: exclude gains from all simultaneous fixed-contact frame changes (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7575](https://github.com/CrocSwap/integer-mult-bounds/pull/7575): P104: prove global funding bounds for helper restrictions and zero MOVEs (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7576](https://github.com/CrocSwap/integer-mult-bounds/pull/7576): P104: prove all 6,279 original MOVEs independent of earlier coframe history (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7577](https://github.com/CrocSwap/integer-mult-bounds/pull/7577): P104: prove joint helper/cache funding ceiling below kappa 0.0038 (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7578](https://github.com/CrocSwap/integer-mult-bounds/pull/7578): Selected MOVE24472: derive all-axis numerical admission and the paid codec obligation (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7579](https://github.com/CrocSwap/integer-mult-bounds/pull/7579): P104: price all 1,066 public-cache candidates against the 17-call budget (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7580](https://github.com/CrocSwap/integer-mult-bounds/pull/7580): P104: classify all scalar helper relations in the MOVE40710 plane (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7581](https://github.com/CrocSwap/integer-mult-bounds/pull/7581): P104: bound all 18 rank-one helper singleton zeros by lost targets (source archive).
+- **Chris R (@Clear1nsight)** — [#7582](https://github.com/CrocSwap/integer-mult-bounds/pull/7582): Archive #7546 rechart trial and 1196 feasibility handoff (no κ gain) (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7583](https://github.com/CrocSwap/integer-mult-bounds/pull/7583): P104 decoder wall: row price, partial-replacement bounds (k ≤ 5), half-wall for h ≤ 6 (no κ) (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7584](https://github.com/CrocSwap/integer-mult-bounds/pull/7584): Determine exact ordinary Toeplitz generator counts for tensor Gaussian kernels and their inverses (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7585](https://github.com/CrocSwap/integer-mult-bounds/pull/7585): Implement the complete old-format native packing bridge with literal strided transport and restored owners (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7586](https://github.com/CrocSwap/integer-mult-bounds/pull/7586): Supply uniform typed initialization and complete retirement for every selected raw-native owned lifetime (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7587](https://github.com/CrocSwap/integer-mult-bounds/pull/7587): Prove that Cp-bit rounding preserves the ordinary generator obstruction for normalized Gaussian tensors (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7588](https://github.com/CrocSwap/integer-mult-bounds/pull/7588): Produce typed owned zero packets directly from the retained OLD23 source with complete linear costs (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7589](https://github.com/CrocSwap/integer-mult-bounds/pull/7589): Selected MOVE24472: join the paid old-coded bridge and actual all-column positive C leaf in one 70-tape service (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7590](https://github.com/CrocSwap/integer-mult-bounds/pull/7590): Selected MOVE24472: execute the complete frozen native move through a paid old-coded entrance and original-owner return (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7591](https://github.com/CrocSwap/integer-mult-bounds/pull/7591): Construct orbit orderings with superpolynomial Gaussian tensor generator savings and explicit cost limits (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7592](https://github.com/CrocSwap/integer-mult-bounds/pull/7592): Selected owned1526: join literal OLD23 initialization, all six scientific contacts and dirty erasure on one permanent HOME (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7593](https://github.com/CrocSwap/integer-mult-bounds/pull/7593): Implement canonical padded-rotation switch queries as a restored fourteen-tape program with quadratic bit cost (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7594](https://github.com/CrocSwap/integer-mult-bounds/pull/7594): Classify Gaussian tensor symmetries and prove the optimal scale of orbit certificates with explicit rounding and materialization limits (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7595](https://github.com/CrocSwap/integer-mult-bounds/pull/7595): Execute selected INIT28037 through SUB28041 in one literal first-gap graph with paid signed halving and public-owner restoration (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7596](https://github.com/CrocSwap/integer-mult-bounds/pull/7596): Close the current CRT raw arithmetic interface with literal comparison, addition, subtraction and division (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7597](https://github.com/CrocSwap/integer-mult-bounds/pull/7597): Prove diagonal-gauge and inverse-error bounds for symmetry cycles of physical fine-prime Gaussian blocks (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7598](https://github.com/CrocSwap/integer-mult-bounds/pull/7598): Retain physical phase and chirp in all-order binary Stein-rank bounds at a positive density of source indices (source archive).
