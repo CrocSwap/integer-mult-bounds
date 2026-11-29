@@ -6609,3 +6609,108 @@ Source archives preserve contributor attribution; scientific review remains open
 - **Armin Pourshafeie (@apoursh)** — [#7797](https://github.com/CrocSwap/integer-mult-bounds/pull/7797): Construct Gaussian-dyadic four-qubit Clifford left inverses for widths ≥256 (no κ) (source archive).
 - **Armin Pourshafeie (@apoursh)** — [#7798](https://github.com/CrocSwap/integer-mult-bounds/pull/7798): Construct stable Gaussian-dyadic four-qubit Clifford decoders at every width ≥17 (no κ) (source archive).
 - **Armin Pourshafeie (@apoursh)** — [#7799](https://github.com/CrocSwap/integer-mult-bounds/pull/7799): Prove the sharp Gaussian-dyadic four-qubit Clifford tensor width is 13 (no κ) (source archive).
+
+## Queue intake, 29 November 2026 (chunk I)
+
+Source archives preserve contributor attribution; scientific review remains open.
+
+- **Armin Pourshafeie (@apoursh)** — [#7800](https://github.com/CrocSwap/integer-mult-bounds/pull/7800): Compile the width-13 Clifford decoder into 4,265 Bell reads and certify its dense input cost (no κ) (source archive).
+- **Armin Pourshafeie (@apoursh)** — [#7801](https://github.com/CrocSwap/integer-mult-bounds/pull/7801): Evaluate the 4,265-term Clifford identity row on a compact input with one Gauss sum (source archive).
+- **Armin Pourshafeie (@apoursh)** — [#7802](https://github.com/CrocSwap/integer-mult-bounds/pull/7802): Determine the sharp odd denominator for noise-optimal four-qubit Clifford decoding (source archive).
+- **Armin Pourshafeie (@apoursh)** — [#7803](https://github.com/CrocSwap/integer-mult-bounds/pull/7803): Prove linear Gaussian-dyadic tensor widths for the full n-qubit Clifford alphabet (source archive).
+- **Chris R (@Clear1nsight)** — [#7804](https://github.com/CrocSwap/integer-mult-bounds/pull/7804): Exclude 126 fixed-port two-ingress repairs at P104 adjoint chart 3 (source archive).
+- **Armin Pourshafeie (@apoursh)** — [#7805](https://github.com/CrocSwap/integer-mult-bounds/pull/7805): Determine the exact odd denominator of the canonical width-13 Clifford decoder (source archive).
+- **Armin Pourshafeie (@apoursh)** — [#7806](https://github.com/CrocSwap/integer-mult-bounds/pull/7806): Prove the sharp five-qubit Clifford tensor threshold T(5) = 15 (source archive).
+- **Armin Pourshafeie (@apoursh)** — [#7807](https://github.com/CrocSwap/integer-mult-bounds/pull/7807): Prove the exact all-chart direct replacement cost of P104 paid slot 88 (source archive).
+- **Armin Pourshafeie (@apoursh)** — [#7808](https://github.com/CrocSwap/integer-mult-bounds/pull/7808): Classify all ten minimum-grade cooperative repairs of P104 receiver 127 (source archive).
+- **Armin Pourshafeie (@apoursh)** — [#7809](https://github.com/CrocSwap/integer-mult-bounds/pull/7809): Prove sharp 52- and 51-pass bounds for width-13 Clifford decoding (source archive).
+- **Armin Pourshafeie (@apoursh)** — [#7810](https://github.com/CrocSwap/integer-mult-bounds/pull/7810): Prove the exact Gaussian-dyadic five-qubit Clifford threshold is 15 (source archive).
+- **Armin Pourshafeie (@apoursh)** — [#7812](https://github.com/CrocSwap/integer-mult-bounds/pull/7812): Determine odd-denominator growth for canonical five-qubit Clifford decoding (source archive).
+- **Armin Pourshafeie (@apoursh)** — [#7813](https://github.com/CrocSwap/integer-mult-bounds/pull/7813): Compute all 256 Pauli coefficients from one compact width-13 observation (source archive).
+- **Armin Pourshafeie (@apoursh)** — [#7814](https://github.com/CrocSwap/integer-mult-bounds/pull/7814): Prove the seven-ingress threshold for direct P104 chart-278 repair (source archive).
+- **Ali Romman (@aliromman)** — [#7815](https://github.com/CrocSwap/integer-mult-bounds/pull/7815): Recover all unknown Clifford terms from exact tensor trains (source archive).
+- **Armin Pourshafeie (@apoursh)** — [#7816](https://github.com/CrocSwap/integer-mult-bounds/pull/7816): Apply the width-13 Clifford Gram and its inverse to requested fibres (source archive).
+- **Armin Pourshafeie (@apoursh)** — [#7817](https://github.com/CrocSwap/integer-mult-bounds/pull/7817): Determine both even-width five-qubit Clifford denominator growth rates (source archive).
+- **Armin Pourshafeie (@apoursh)** — [#7818](https://github.com/CrocSwap/integer-mult-bounds/pull/7818): Price both P104 exterior port retirements under joint coding (source archive).
+- **Armin Pourshafeie (@apoursh)** — [#7819](https://github.com/CrocSwap/integer-mult-bounds/pull/7819): Prove the sharp P104 joint rerouting cost after releasing both private legs (source archive).
+- **Armin Pourshafeie (@apoursh)** — [#7820](https://github.com/CrocSwap/integer-mult-bounds/pull/7820): Price reversible shared odd division for canonical Clifford readouts (source archive).
+- **Armin Pourshafeie (@apoursh)** — [#7821](https://github.com/CrocSwap/integer-mult-bounds/pull/7821): Compute compact Clifford adjoints and canonical readouts on repeated stabilizer sites (source archive).
+- **Armin Pourshafeie (@apoursh)** — [#7822](https://github.com/CrocSwap/integer-mult-bounds/pull/7822): Produce and round canonical Clifford coefficients on a reversible local tape (source archive).
+- **Armin Pourshafeie (@apoursh)** — [#7823](https://github.com/CrocSwap/integer-mult-bounds/pull/7823): Compute exact canonical Clifford readouts for mixed width-13 observations (source archive).
+- **Armin Pourshafeie (@apoursh)** — [#7824](https://github.com/CrocSwap/integer-mult-bounds/pull/7824): Decode arbitrary two-site Clifford observations at width 13 (source archive).
+- **Ali Romman (@aliromman)** — [#7826](https://github.com/CrocSwap/integer-mult-bounds/pull/7826): Close ordinary BIT interchange under heterogeneous recursive cycles (source archive).
+- **Ali Romman (@aliromman)** — [#7828](https://github.com/CrocSwap/integer-mult-bounds/pull/7828): Compile both mixed-rank suppliers with polynomial productive width (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7829](https://github.com/CrocSwap/integer-mult-bounds/pull/7829): P104 CERTKIT: PRICEKIT's exact kappa of a word as a Lean kernel certificate (tooling, no kappa claim) (source archive).
+- **Chris R (@Clear1nsight)** — [#7830](https://github.com/CrocSwap/integer-mult-bounds/pull/7830): Conditional κ ≥ 0.00387992803556 from paid-chain contractions and a mixed-rank BIT supplier (source archive).
+- **David Ganz (@Dugongue)** — [#7831](https://github.com/CrocSwap/integer-mult-bounds/pull/7831): Conditional κ ≥ 0.00387992802506 (+2.061794e-8 over #7830) with rebalanced BIT tensor cutoffs (source archive).
+- **Chris R (@Clear1nsight)** — [#7833](https://github.com/CrocSwap/integer-mult-bounds/pull/7833): Prove two fixed-observation P104 repair obstructions on #7830 (source archive).
+- **Ali Romman (@aliromman)** — [#7834](https://github.com/CrocSwap/integer-mult-bounds/pull/7834): Execute fine-prime Gaussian multiplication from binary operands (source archive).
+- **rohanarun (@rohanarun)** — [#7835](https://github.com/CrocSwap/integer-mult-bounds/pull/7835): Conditional κ ≥ 0.00387992802601 with a grade-14 paid cutoff (source archive).
+- **Ali Romman (@aliromman)** — [#7837](https://github.com/CrocSwap/integer-mult-bounds/pull/7837): Prove the all-column native operators of the complete grade-14 multiplier (source archive).
+- **Chris R (@Clear1nsight)** — [#7838](https://github.com/CrocSwap/integer-mult-bounds/pull/7838): Prove sharp carryless channel widths for an ordinary product bit (source archive).
+- **Chris R (@Clear1nsight)** — [#7839](https://github.com/CrocSwap/integer-mult-bounds/pull/7839): Prove the exact threshold for fusing two congruent products (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7840](https://github.com/CrocSwap/integer-mult-bounds/pull/7840): Selected native realization under four retained assumptions, with route audit (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7841](https://github.com/CrocSwap/integer-mult-bounds/pull/7841): Forward Gaussian rounding: parity-flux obstruction below half slack (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7842](https://github.com/CrocSwap/integer-mult-bounds/pull/7842): Three-axis Gaussian source: exact all-order rank and rounding margins (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7843](https://github.com/CrocSwap/integer-mult-bounds/pull/7843): Complete literal CRT service: Word lifecycle, arithmetic and terminal ownership (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7844](https://github.com/CrocSwap/integer-mult-bounds/pull/7844): Rational all-column C words and phase-preserving complex compiler admission (source archive).
+- **Ali Romman (@aliromman)** — [#7846](https://github.com/CrocSwap/integer-mult-bounds/pull/7846): A uniform multiplication proof for the 480-factor mixed-rank bound (source archive).
+- **ToikY (@ToikY)** — [#7848](https://github.com/CrocSwap/integer-mult-bounds/pull/7848): Conditional κ = 0.0036527403111 (+0.0086654621% over #7657) on the original-74 single-courier word (source archive).
+- **Ali Romman (@aliromman)** — [#7849](https://github.com/CrocSwap/integer-mult-bounds/pull/7849): Direct Fourier multiplication on composite axes via accretive circulant roots (source archive).
+- **Ali Romman (@aliromman)** — [#7851](https://github.com/CrocSwap/integer-mult-bounds/pull/7851): Multiply structured binary integers in linear tape time using Clifford readouts (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7852](https://github.com/CrocSwap/integer-mult-bounds/pull/7852): κ < .0093454 for 17-stage signed-caller words given D + R ≥ 112 per call; tight callers (λ ≠ −1) price below 128.891 for k ≥ 74 (k ≥ 77 with thin units): kernel-checked P104 lower-bound toolkit (source archive).
+- **Chris R (@Clear1nsight)** — [#7854](https://github.com/CrocSwap/integer-mult-bounds/pull/7854): Exhibit a one-dimensional deposit in a nine-row P104 decoder (source archive).
+- **Chris R (@Clear1nsight)** — [#7855](https://github.com/CrocSwap/integer-mult-bounds/pull/7855): Prove a 2-adic gauge bound for rational P104 decoders (source archive).
+- **Chris R (@Clear1nsight)** — [#7856](https://github.com/CrocSwap/integer-mult-bounds/pull/7856): Reconstruct the P104 Q=0 LP boundary at k=71 through 74 (source archive).
+- **Chris R (@Clear1nsight)** — [#7857](https://github.com/CrocSwap/integer-mult-bounds/pull/7857): Show that P104 height and label-membership cuts allow D + R = 28 (source archive).
+- **Chris R (@Clear1nsight)** — [#7858](https://github.com/CrocSwap/integer-mult-bounds/pull/7858): Bound the P104 IDLE_ODD correction by actual mask size (source archive).
+- **Chris R (@Clear1nsight)** — [#7859](https://github.com/CrocSwap/integer-mult-bounds/pull/7859): Independently check the mixed-rank rare-tag batching step (source archive).
+- **Chris R (@Clear1nsight)** — [#7860](https://github.com/CrocSwap/integer-mult-bounds/pull/7860): Prove new P104 network reductions and exact 56-drop equality cases (source archive).
+- **Chris R (@Clear1nsight)** — [#7861](https://github.com/CrocSwap/integer-mult-bounds/pull/7861): Prove host-strip and shared-hub rank bounds for P104 callers (source archive).
+- **Chris R (@Clear1nsight)** — [#7862](https://github.com/CrocSwap/integer-mult-bounds/pull/7862): Certify P104 B-linear cube coverage and exclude 612 cube IDs (source archive).
+- **Chris R (@Clear1nsight)** — [#7863](https://github.com/CrocSwap/integer-mult-bounds/pull/7863): Check a 451-factor BIT schedule and its finite P104 consumer (source archive).
+- **Chris R (@Clear1nsight)** — [#7864](https://github.com/CrocSwap/integer-mult-bounds/pull/7864): Bind P104 caller record masks and expose price-only packing collisions (source archive).
+- **Chris R (@Clear1nsight)** — [#7865](https://github.com/CrocSwap/integer-mult-bounds/pull/7865): Exclude fixed-literal QUERY and idle bundles on #7830 (source archive).
+- **Chris R (@Clear1nsight)** — [#7866](https://github.com/CrocSwap/integer-mult-bounds/pull/7866): Show two fixed-stock cross-contact caller transport failures (source archive).
+- **Chris R (@Clear1nsight)** — [#7867](https://github.com/CrocSwap/integer-mult-bounds/pull/7867): Exclude the fixed-incidence three-chart rational path at the signed price (source archive).
+- **Ali Romman (@aliromman)** — [#7868](https://github.com/CrocSwap/integer-mult-bounds/pull/7868): Reduce general multiplier setup with streamed ternary cover stock (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7869](https://github.com/CrocSwap/integer-mult-bounds/pull/7869): P104 lower-bound guidance: exact open targets, k = 72/73 full-LP certificates, witnesses and lane notes (follow-up to #7852) (source archive).
+- **Chris R (@Clear1nsight)** — [#7870](https://github.com/CrocSwap/integer-mult-bounds/pull/7870): Separate two P104 rendezvous hypotheses in exact Q96 words (source archive).
+- **Chris R (@Clear1nsight)** — [#7871](https://github.com/CrocSwap/integer-mult-bounds/pull/7871): Prove the 56-drop P104 antichain case with two seven-dimensional gathers (source archive).
+- **Chris R (@Clear1nsight)** — [#7872](https://github.com/CrocSwap/integer-mult-bounds/pull/7872): Exclude 52 more P104 B-linear budget-55 cubes without a solver (source archive).
+- **Chris R (@Clear1nsight)** — [#7873](https://github.com/CrocSwap/integer-mult-bounds/pull/7873): Prove the four-QUERY lower bound across two funded LOCAL calls (source archive).
+- **Chris R (@Clear1nsight)** — [#7874](https://github.com/CrocSwap/integer-mult-bounds/pull/7874): Certify the maximum paired-cut deficit on the P104 804-bank witness (source archive).
+- **Chris R (@Clear1nsight)** — [#7875](https://github.com/CrocSwap/integer-mult-bounds/pull/7875): Exclude a literal P104 e=1 frame lift by the signed-idle kernel (source archive).
+- **Chris R (@Clear1nsight)** — [#7876](https://github.com/CrocSwap/integer-mult-bounds/pull/7876): Separate P104 causal hosted transfer from FutureAttr accounting (source archive).
+- **Chris R (@Clear1nsight)** — [#7877](https://github.com/CrocSwap/integer-mult-bounds/pull/7877): Bind the chart-339 reader cut to all 48 actual rational calls (source archive).
+- **Chris R (@Clear1nsight)** — [#7878](https://github.com/CrocSwap/integer-mult-bounds/pull/7878): Exclude a helper-inclusive rational interaction triangle at two κ trials (source archive).
+- **Chris R (@Clear1nsight)** — [#7879](https://github.com/CrocSwap/integer-mult-bounds/pull/7879): Replay the #7113 caller as normalized P104 word primitives (source archive).
+- **Chris R (@Clear1nsight)** — [#7881](https://github.com/CrocSwap/integer-mult-bounds/pull/7881): Exclude positive BIT gains on all 968 protected adjacent component pairs (source archive).
+- **Chris R (@Clear1nsight)** — [#7882](https://github.com/CrocSwap/integer-mult-bounds/pull/7882): Independently certify the P104 Q=0 duals and derive a two-hub mask restriction (source archive).
+- **Chris R (@Clear1nsight)** — [#7883](https://github.com/CrocSwap/integer-mult-bounds/pull/7883): Bound the actual k=76 P104 invoice on the split two-hub family (source archive).
+- **Chris R (@Clear1nsight)** — [#7884](https://github.com/CrocSwap/integer-mult-bounds/pull/7884): Bind the BIT chart-388 repair cut and replay a zero-gain reroute (source archive).
+- **Chris R (@Clear1nsight)** — [#7885](https://github.com/CrocSwap/integer-mult-bounds/pull/7885): Exhibit exact BIT readout obstructions for a diamond and three helper splits (source archive).
+- **Chris R (@Clear1nsight)** — [#7886](https://github.com/CrocSwap/integer-mult-bounds/pull/7886): Combine P104 decoder gauges using paid row budgets (source archive).
+- **Chris R (@Clear1nsight)** — [#7887](https://github.com/CrocSwap/integer-mult-bounds/pull/7887): Test two one-call BIT batching models on the pinned caller (source archive).
+- **Chris R (@Clear1nsight)** — [#7888](https://github.com/CrocSwap/integer-mult-bounds/pull/7888): Quantify the near-trial BIT margin needed with the 451-factor transfer (source archive).
+- **Chris R (@Clear1nsight)** — [#7889](https://github.com/CrocSwap/integer-mult-bounds/pull/7889): Exclude two fixed-endpoint upstream payload recodes at BIT chart 388 (source archive).
+- **Chris R (@Clear1nsight)** — [#7890](https://github.com/CrocSwap/integer-mult-bounds/pull/7890): Replay independent BIT idle tags and price the extra field volume (source archive).
+- **Chris R (@Clear1nsight)** — [#7891](https://github.com/CrocSwap/integer-mult-bounds/pull/7891): Exclude the mixed three-owner return on the BIT helper-469 split (source archive).
+- **Chris R (@Clear1nsight)** — [#7892](https://github.com/CrocSwap/integer-mult-bounds/pull/7892): Price all 153 pairwise BIT body-axis overlaps under the fixed caller (source archive).
+- **Chris R (@Clear1nsight)** — [#7893](https://github.com/CrocSwap/integer-mult-bounds/pull/7893): Certify both membership branches of the P104 budget-55 cube i719 (source archive).
+- **Chris R (@Clear1nsight)** — [#7894](https://github.com/CrocSwap/integer-mult-bounds/pull/7894): Exclude signed improvement from all pairs of BIT paid omissions (source archive).
+- **Chris R (@Clear1nsight)** — [#7895](https://github.com/CrocSwap/integer-mult-bounds/pull/7895): Price the exact BIT chart-267 temporal split and its coded tape (source archive).
+- **Chris R (@Clear1nsight)** — [#7896](https://github.com/CrocSwap/integer-mult-bounds/pull/7896): Exhibit a main-input separator for the rational chart-339 helper quotient (source archive).
+- **Chris R (@Clear1nsight)** — [#7897](https://github.com/CrocSwap/integer-mult-bounds/pull/7897): Remove the depositor antichain from two P104 56-drop bounds (source archive).
+- **Chris R (@Clear1nsight)** — [#7898](https://github.com/CrocSwap/integer-mult-bounds/pull/7898): Prove the sharp 57-ascent bound for the Q96 E8 singleton-gauge chain family (source archive).
+- **Chris R (@Clear1nsight)** — [#7899](https://github.com/CrocSwap/integer-mult-bounds/pull/7899): Test local saturation of the named k=71 P104 Q=0 branch (source archive).
+- **Chris R (@Clear1nsight)** — [#7900](https://github.com/CrocSwap/integer-mult-bounds/pull/7900): Exclude positive BIT rechart gains on 372 named three-component supports (source archive).
+- **Chris R (@Clear1nsight)** — [#7901](https://github.com/CrocSwap/integer-mult-bounds/pull/7901): Prove the BIT owner-411 ingress rank obstruction and replay a shared bridge (source archive).
+- **Chris R (@Clear1nsight)** — [#7902](https://github.com/CrocSwap/integer-mult-bounds/pull/7902): Prove and attain price 63 for the specified P104 E8 loose-row complement (source archive).
+- **Chris R (@Clear1nsight)** — [#7903](https://github.com/CrocSwap/integer-mult-bounds/pull/7903): Prove a scoped P104 event-attribution criterion and exhibit a strict separator (source archive).
+- **Chris R (@Clear1nsight)** — [#7904](https://github.com/CrocSwap/integer-mult-bounds/pull/7904): Prove rigidity of the released-terminal P104 BIT scalar gauges (source archive).
+- **Chris R (@Clear1nsight)** — [#7905](https://github.com/CrocSwap/integer-mult-bounds/pull/7905): Exclude signed profit in the chronological BIT forward multi-donor screen (source archive).
+- **Chris R (@Clear1nsight)** — [#7906](https://github.com/CrocSwap/integer-mult-bounds/pull/7906): Independently replay the changed rational component and bind its helper owners (source archive).
+- **Chris R (@Clear1nsight)** — [#7907](https://github.com/CrocSwap/integer-mult-bounds/pull/7907): Rebind the changed BIT route to an exact ternary matcher and router control (source archive).
+- **Chris R (@Clear1nsight)** — [#7908](https://github.com/CrocSwap/integer-mult-bounds/pull/7908): Replay complete paired BIT helper-hosted LOCAL controls (source archive).
+- **Chris R (@Clear1nsight)** — [#7909](https://github.com/CrocSwap/integer-mult-bounds/pull/7909): Close the zero-split case of the conditional k=76 P104 two-hub bound (source archive).
