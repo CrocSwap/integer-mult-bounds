@@ -6819,3 +6819,97 @@ Source archives preserve contributor attribution; scientific review remains open
 - **Chris R (@Clear1nsight)** — [#8008](https://github.com/CrocSwap/integer-mult-bounds/pull/8008): Classify the funded chart-268 contact topologies (source archive).
 - **Chris R (@Clear1nsight)** — [#8009](https://github.com/CrocSwap/integer-mult-bounds/pull/8009): Restore the five chart-268 exit values with an earlier paid return (source archive).
 - **Chris R (@Clear1nsight)** — [#8010](https://github.com/CrocSwap/integer-mult-bounds/pull/8010): Separate the chart-421 return from the old owner-203 demand (source archive).
+
+## Queue intake, 29 November 2026 (chunk K)
+
+Source archives preserve contributor attribution; scientific review remains open.
+
+- **Chris R (@Clear1nsight)** — [#8011](https://github.com/CrocSwap/integer-mult-bounds/pull/8011): Replay a paid chart-635 relay and locate its displaced owners (source archive).
+- **Chris R (@Clear1nsight)** — [#8012](https://github.com/CrocSwap/integer-mult-bounds/pull/8012): Replay forwarded x549 and bound the nine old feedback directions (source archive).
+- **Chris R (@Clear1nsight)** — [#8013](https://github.com/CrocSwap/integer-mult-bounds/pull/8013): Cut 1,642,253 paid contact pairs after restoring chart 268 (source archive).
+- **Chris R (@Clear1nsight)** — [#8014](https://github.com/CrocSwap/integer-mult-bounds/pull/8014): Exclude recoding on the funded 0→19 topology in named planes (source archive).
+- **Chris R (@Clear1nsight)** — [#8015](https://github.com/CrocSwap/integer-mult-bounds/pull/8015): Restrict owner 679 to seven paid packets in both orientations (source archive).
+- **Chris R (@Clear1nsight)** — [#8016](https://github.com/CrocSwap/integer-mult-bounds/pull/8016): Independently replay four chart-268 and chart-635 diagnostics (source archive).
+- **Chris R (@Clear1nsight)** — [#8017](https://github.com/CrocSwap/integer-mult-bounds/pull/8017): Restore the full chart-268 operator by rebinding owner 17 (source archive).
+- **Chris R (@Clear1nsight)** — [#8018](https://github.com/CrocSwap/integer-mult-bounds/pull/8018): Force an old input coefficient to change on the funded chart-268 graph (source archive).
+- **Chris R (@Clear1nsight)** — [#8019](https://github.com/CrocSwap/integer-mult-bounds/pull/8019): Find the exact chart-268 feedback minimum and replay all nine releases (source archive).
+- **Chris R (@Clear1nsight)** — [#8020](https://github.com/CrocSwap/integer-mult-bounds/pull/8020): Restore owner-221 stock before the original chart-635 cutoff (source archive).
+- **Chris R (@Clear1nsight)** — [#8021](https://github.com/CrocSwap/integer-mult-bounds/pull/8021): Prove the shared packet 3300 obstruction in the early chart-268 route (source archive).
+- **ToikY (@ToikY)** — [#8022](https://github.com/CrocSwap/integer-mult-bounds/pull/8022): Rule out 3,112 equal-mass helper destination swaps at a single frozen BIT chart (source archive).
+- **Chris R (@Clear1nsight)** — [#8023](https://github.com/CrocSwap/integer-mult-bounds/pull/8023): Prove the exact block broadcast cost at P104 packet 3300 (source archive).
+- **Chris R (@Clear1nsight)** — [#8024](https://github.com/CrocSwap/integer-mult-bounds/pull/8024): Separate whole paid fields across the 36 P104 binary calls (source archive).
+- **Chris R (@Clear1nsight)** — [#8025](https://github.com/CrocSwap/integer-mult-bounds/pull/8025): Find rank-compatible BIT grade exchanges and prove their address-mixing limits (source archive).
+- **ToikY (@ToikY)** — [#8026](https://github.com/CrocSwap/integer-mult-bounds/pull/8026): Bound small paid remainders on the original 451-factor supplier (source archive).
+- **Ali Romman (@aliromman)** — [#8027](https://github.com/CrocSwap/integer-mult-bounds/pull/8027): Conditional κ ≥ 0.00389011507650 (+0.26255722% over #8026) from paired P104 suppliers (source archive).
+- **ToikY (@ToikY)** — [#8029](https://github.com/CrocSwap/integer-mult-bounds/pull/8029): Conditional κ = .00389011527141 (+0.00000501039162510749% over #8027): bound paid moments on the paired supplier (source archive).
+- **Ali Romman (@aliromman)** — [#8030](https://github.com/CrocSwap/integer-mult-bounds/pull/8030): Reduce the native carrier, setup and complete activation exponents (source archive).
+- **Chris R (@Clear1nsight)** — [#8031](https://github.com/CrocSwap/integer-mult-bounds/pull/8031): Raise conditional κ to 0.00389011528360 using weighted source complements (source archive).
+- **Chris R (@Clear1nsight)** — [#8032](https://github.com/CrocSwap/integer-mult-bounds/pull/8032): Raise conditional κ to 0.00389011528633 with a 320-factor single-band supplier (source archive).
+- **Chris R (@Clear1nsight)** — [#8033](https://github.com/CrocSwap/integer-mult-bounds/pull/8033): Raise conditional κ to 0.003890115286352 with a 268-factor single band (source archive).
+- **Chris R (@Clear1nsight)** — [#8034](https://github.com/CrocSwap/integer-mult-bounds/pull/8034): Prove a tensor-stable support-pruning ceiling for the paired BIT word (source archive).
+- **Chris R (@Clear1nsight)** — [#8035](https://github.com/CrocSwap/integer-mult-bounds/pull/8035): Raise conditional κ to 0.0038901152865907 with a smaller signed margin (source archive).
+- **Chris R (@Clear1nsight)** — [#8036](https://github.com/CrocSwap/integer-mult-bounds/pull/8036): Prove the chart-510 price and the exact domain of a cheaper rewrite (source archive).
+- **Chris R (@Clear1nsight)** — [#8037](https://github.com/CrocSwap/integer-mult-bounds/pull/8037): Bound every single co-endpoint helper constraint on the paired BIT word (source archive).
+- **Chris R (@Clear1nsight)** — [#8038](https://github.com/CrocSwap/integer-mult-bounds/pull/8038): Bound fixed-clock rank-two shortcuts on the paired BIT word (source archive).
+- **Ali Romman (@aliromman)** — [#8040](https://github.com/CrocSwap/integer-mult-bounds/pull/8040): Count native grades and eliminate the expanded fixed epoch from the signed multiplier (source archive).
+- **Chris R (@Clear1nsight)** — [#8041](https://github.com/CrocSwap/integer-mult-bounds/pull/8041): Price a one-rank BIT saving and prove the chart-1 receiver cut (source archive).
+- **Ali Romman (@aliromman)** — [#8042](https://github.com/CrocSwap/integer-mult-bounds/pull/8042): Run unpowered native suppliers at smaller ranks and give an explicit signed-multiplier clock (source archive).
+- **Chris R (@Clear1nsight)** — [#8043](https://github.com/CrocSwap/integer-mult-bounds/pull/8043): P104: sharp upward rank floor and an all-input chart-531 relay repair (source archive).
+- **Chris R (@Clear1nsight)** — [#8044](https://github.com/CrocSwap/integer-mult-bounds/pull/8044): P104: attain and bound the final fixed six-stage reporting tick (source archive).
+- **Chris R (@Clear1nsight)** — [#8045](https://github.com/CrocSwap/integer-mult-bounds/pull/8045): P104: a certified zero loan in the powered epoch and its paid limit (source archive).
+- **Chris R (@Clear1nsight)** — [#8046](https://github.com/CrocSwap/integer-mult-bounds/pull/8046): P104: nine downward binary contacts are necessary and sufficient (source archive).
+- **Chris R (@Clear1nsight)** — [#8047](https://github.com/CrocSwap/integer-mult-bounds/pull/8047): P104: exclude 999 single-departure grade-seven return reroutes (source archive).
+- **Chris R (@Clear1nsight)** — [#8048](https://github.com/CrocSwap/integer-mult-bounds/pull/8048): P104: a seven-stage retimed price and the open all-size storage invariant (source archive).
+- **Chris R (@Clear1nsight)** — [#8049](https://github.com/CrocSwap/integer-mult-bounds/pull/8049): P104: a paid balanced fusion, its 36 independent errors and a target invoice (source archive).
+- **Chris R (@Clear1nsight)** — [#8050](https://github.com/CrocSwap/integer-mult-bounds/pull/8050): P104: attain the last reporting tick funded by the complete binary word (source archive).
+- **Ali Romman (@aliromman)** — [#8051](https://github.com/CrocSwap/integer-mult-bounds/pull/8051): Compile the signed Gaussian atlas with exact quadratic sums and lower fixed setup (source archive).
+- **SY (@SYLforge)** — [#8052](https://github.com/CrocSwap/integer-mult-bounds/pull/8052): P104: lift conditional κ to 0.003898171 via constructive 7-move binary reduction on the retimed multiplier (source archive).
+- **ToikY (@ToikY)** — [#8053](https://github.com/CrocSwap/integer-mult-bounds/pull/8053): Conditional κ = .0038981721342 (+0.00002909569641762765% over #8052): rebuild the fixed-carrier Gaussian coupling (source archive).
+- **ToikY (@ToikY)** — [#8054](https://github.com/CrocSwap/integer-mult-bounds/pull/8054): Conditional κ = .0038981730255 (+0.00002286456239785616% over #8053; +0.00005196026546808747% over #8052): unsplit two Gaussian returns (source archive).
+- **Ali Romman (@aliromman)** — [#8055](https://github.com/CrocSwap/integer-mult-bounds/pull/8055): Reach conditional κ = 0.0038982 with a 29-fold smaller maximum rank exponent (source archive).
+- **ToikY (@ToikY)** — [#8056](https://github.com/CrocSwap/integer-mult-bounds/pull/8056): Conditional κ = .0038982016137 (+0.0000413960289364322% over #8055; +0.0007333743220988280% over #8054): round unequal Gaussian packets (source archive).
+- **Ali Romman (@aliromman)** — [#8057](https://github.com/CrocSwap/integer-mult-bounds/pull/8057): Reach conditional κ = 0.00389821 with native heights at most 524,288 and setup below 2^113 (source archive).
+- **ToikY (@ToikY)** — [#8058](https://github.com/CrocSwap/integer-mult-bounds/pull/8058): Conditional κ = .00389821005 (+0.00000128263998% over #8057; +0.000216415179% over #8056): tighten the compact Gaussian debit (source archive).
+- **ToikY (@ToikY)** — [#8059](https://github.com/CrocSwap/integer-mult-bounds/pull/8059): Conditional κ = .00389821030 (+0.00000641319982% over #8058; +0.00000769583989% over #8057): use the exact weighted finite debit (source archive).
+- **ToikY (@ToikY)** — [#8060](https://github.com/CrocSwap/integer-mult-bounds/pull/8060): Conditional κ = .00389821033 (+0.00000076958393% over #8059; +0.00000846542387% over #8057): schedule integer-weighted births (source archive).
+- **ToikY (@ToikY)** — [#8061](https://github.com/CrocSwap/integer-mult-bounds/pull/8061): Conditional κ = .00389821034 (+0.00000025652797% over #8060; +0.00000872195187% over #8057): schedule 6-to-541 integer births (source archive).
+- **ToikY (@ToikY)** — [#8062](https://github.com/CrocSwap/integer-mult-bounds/pull/8062): Conditional κ = .00389821035 (+0.00000025652797% over #8061; +0.00000897847987% over #8057): schedule 5-to-451 integer births (source archive).
+- **ToikY (@ToikY)** — [#8063](https://github.com/CrocSwap/integer-mult-bounds/pull/8063): Conditional κ = .00389821040 (+0.00000128263987% over #8062; +0.00001026111985% over #8057): lower the signed Gaussian cutoff (source archive).
+- **ToikY (@ToikY)** — [#8064](https://github.com/CrocSwap/integer-mult-bounds/pull/8064): Conditional κ = .00389821053 (+0.00000333486361% over #8063; +0.00001359598380% over #8057): widen the signed Gaussian upper band (source archive).
+- **ToikY (@ToikY)** — [#8065](https://github.com/CrocSwap/integer-mult-bounds/pull/8065): Conditional κ = .00389821057 (+0.00000102611185% over #8064; +0.00001462209578% over #8057): transfer eight ordinary height levels (source archive).
+- **ToikY (@ToikY)** — [#8066](https://github.com/CrocSwap/integer-mult-bounds/pull/8066): Conditional κ = .00389821103 (+0.00001180028610% over #8065; +0.00002642238361% over #8057): sharpen the ordinary transmission debit (source archive).
+- **ToikY (@ToikY)** — [#8067](https://github.com/CrocSwap/integer-mult-bounds/pull/8067): Conditional κ = .00389821126 (+0.00000590014235% over #8066; +0.00003232252752% over #8057): lower the native K7 opening floor (source archive).
+- **ToikY (@ToikY)** — [#8068](https://github.com/CrocSwap/integer-mult-bounds/pull/8068): Conditional κ = .00389821380 (+0.00006515808997% over #8067; +0.00009748063855% over #8057): balance the capped supplier heights (source archive).
+- **ToikY (@ToikY)** — [#8069](https://github.com/CrocSwap/integer-mult-bounds/pull/8069): Conditional κ = .0038982141167032 (+0.00000812431581% over #8068; +0.00010560496228% over #8057): install the optimal capped allocation (source archive).
+- **ToikY (@ToikY)** — [#8070](https://github.com/CrocSwap/integer-mult-bounds/pull/8070): Conditional κ = .0038982141226643 (+0.00000015291874% over #8069; +0.00010575788118% over #8057): tighten the Gaussian debit booking (source archive).
+- **ToikY (@ToikY)** — [#8071](https://github.com/CrocSwap/integer-mult-bounds/pull/8071): Conditional κ = .00389821412325 (+0.00000001502483% over #8070; +0.00010577290603% over #8057): tighten the ordinary debit and transfer one height level (source archive).
+- **ToikY (@ToikY)** — [#8072](https://github.com/CrocSwap/integer-mult-bounds/pull/8072): Conditional κ = .003898214283192 (+0.00000410295574% over #8071; +0.00010987586610% over #8057): install the exact capped allocation crossing (source archive).
+- **ToikY (@ToikY)** — [#8073](https://github.com/CrocSwap/integer-mult-bounds/pull/8073): Conditional κ = .003898219753506 (+0.00014032871470% over #8072; +0.00025020473499% over #8057): tighten the K7 suffix charge (source archive).
+- **Chris R (@Clear1nsight)** — [#8074](https://github.com/CrocSwap/integer-mult-bounds/pull/8074): Gaussian receiver ranks certify 140,277 cheaper same-value reroute exclusions (source archive).
+- **Chris R (@Clear1nsight)** — [#8075](https://github.com/CrocSwap/integer-mult-bounds/pull/8075): Exact frame prices exclude 3,083,991,930 Gaussian assignments at κ = 0.0039 (source archive).
+- **ToikY (@ToikY)** — [#8076](https://github.com/CrocSwap/integer-mult-bounds/pull/8076): Conditional κ = .003898223617430 (+0.00009912022011% over #8073; +0.00034932520311% over #8057): charge the ordinary child tariff at 2401/1024 (source archive).
+- **Chris R (@Clear1nsight)** — [#8077](https://github.com/CrocSwap/integer-mult-bounds/pull/8077): Bracket the two-type Gaussian funding threshold and prove the 0.0039 scaling obstruction (source archive).
+- **Chris R (@Clear1nsight)** — [#8078](https://github.com/CrocSwap/integer-mult-bounds/pull/8078): Conditional κ = 0.00389834 with two fully priced expanded-budget signed profiles (source archive).
+- **Chris R (@Clear1nsight)** — [#8079](https://github.com/CrocSwap/integer-mult-bounds/pull/8079): Prove productive-mask split obstructions at all 4,776 Gaussian caller boundaries (source archive).
+- **floration (@floration)** — [#8080](https://github.com/CrocSwap/integer-mult-bounds/pull/8080): Retune the K7 ordinary floor for the charged suffix at conditional κ 0.003898224460300 (source archive).
+- **Chris R (@Clear1nsight)** — [#8081](https://github.com/CrocSwap/integer-mult-bounds/pull/8081): Conditional κ = 0.00389846 with a fully charged 25-bit Gaussian installation (source archive).
+- **floration (@floration)** — [#8082](https://github.com/CrocSwap/integer-mult-bounds/pull/8082): Drop the positive summation reserve from the ordinary K7 factor at conditional κ 0.003898230327195 (source archive).
+- **Chris R (@Clear1nsight)** — [#8083](https://github.com/CrocSwap/integer-mult-bounds/pull/8083): Conditional κ = 0.003898226579820971 at ToikY’s #8076 recurring budget (source archive).
+- **Chris R (@Clear1nsight)** — [#8084](https://github.com/CrocSwap/integer-mult-bounds/pull/8084): Prove a strict ordinary K7 component above 0.0039 with a charged 25-bit installer (source archive).
+- **ToikY (@ToikY)** — [#8085](https://github.com/CrocSwap/integer-mult-bounds/pull/8085): Tighten the Gaussian exterior-period debit at the expanded #8078 resource point (source archive).
+- **floration (@floration)** — [#8086](https://github.com/CrocSwap/integer-mult-bounds/pull/8086): Lift the recurring cap on the stacked K7 retune to the 20-bit height limit at conditional κ 0.003898348449639 (enlarged budget) (source archive).
+- **ToikY (@ToikY)** — [#8087](https://github.com/CrocSwap/integer-mult-bounds/pull/8087): Conditional κ = .003898460000505 (+0.00000001295383% over #8081): tighten the charged 25-bit exterior period (source archive).
+- **floration (@floration)** — [#8088](https://github.com/CrocSwap/integer-mult-bounds/pull/8088): Five Gaussian relay shortcuts with 20-bit heights at conditional κ 0.003899574328473 (source archive).
+- **Chris R (@Clear1nsight)** — [#8089](https://github.com/CrocSwap/integer-mult-bounds/pull/8089): conditional κ = 0.0039 with the five Gaussian shortcuts and the ordinary η-lift (source archive).
+- **floration (@floration)** — [#8090](https://github.com/CrocSwap/integer-mult-bounds/pull/8090): Five-shortcut Gaussian word with 25-bit heights, η = 1/256 and a 4-stage ordinary chain at conditional κ 0.003900826966095 (enlarged budget) (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#8091](https://github.com/CrocSwap/integer-mult-bounds/pull/8091): Audit retimed native packet conservation, historical owner backing and the actual stopping control (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#8092](https://github.com/CrocSwap/integer-mult-bounds/pull/8092): Construct the selected native and finite compiler instances jointly under three retained contracts (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#8093](https://github.com/CrocSwap/integer-mult-bounds/pull/8093): Prove explicit production precision for the direct circulant word, including partial-gate and cache bounds (source archive).
+- **floration (@floration)** — [#8094](https://github.com/CrocSwap/integer-mult-bounds/pull/8094): Five-shortcut Gaussian word with 27-bit heights, η = 1/256 and a 5-stage ordinary chain at conditional κ 0.003900857267786 (enlarged budget) (source archive).
+- **ToikY (@ToikY)** — [#8095](https://github.com/CrocSwap/integer-mult-bounds/pull/8095): Conditional κ = .003900857312000 (+0.000001133443% over #8094): tighten the K7 child tariff and Gaussian period (source archive).
+- **ToikY (@ToikY)** — [#8096](https://github.com/CrocSwap/integer-mult-bounds/pull/8096): Conditional κ = .003900857312674 (+0.000000017278% over #8095): charge the integral Gaussian fringe (source archive).
+- **SY (@SYLforge)** — [#8097](https://github.com/CrocSwap/integer-mult-bounds/pull/8097): Ten-shortcut 3-type Gaussian word and periodic-integral suffix (full 256/255 reserve) at 28-bit 6-stage conditional κ = 0.003900862325217 (enlarged budget) (source archive).
+- **ToikY (@ToikY)** — [#8098](https://github.com/CrocSwap/integer-mult-bounds/pull/8098): Conditional κ = .003900862349168 (+0.0000000001794475% over prior #8098 head, +0.0000006139924459% over #8097): exact K7 child tariff (source archive).
+- **josephbebel (@josephbebel)** — [#8099](https://github.com/CrocSwap/integer-mult-bounds/pull/8099): Conditional κ = .003900866113430 (+0.0000964982% over #8098): 30-bit K7 profile at datum width 2^40 and paid child sum 2925 (source archive).
+- **Chris R (@Clear1nsight)** — [#8101](https://github.com/CrocSwap/integer-mult-bounds/pull/8101): Conditional κ = .003900866740647 (+0.0000160789% over #8099): 31-bit K7 profile at datum width 2^41 and paid child sum 2925 (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#8103](https://github.com/CrocSwap/integer-mult-bounds/pull/8103): An explicit all-input overhead bound for integer multiplication on tapes (source archive).
