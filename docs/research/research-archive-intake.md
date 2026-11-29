@@ -441,3 +441,7 @@ The [exact-head delta](pr-intake-evidence/queue-nov10g-20261110.json) retains or
 ## November 29 delta intake, chunk A
 
 The [exact-head delta](pr-intake-evidence/queue-nov29a-20261129.json) records 100 decisions: {'archive': 97, 'waiting_revision': 2, 'reviewed_tooling': 1}. It retains original sources and attribution with explicit scientific obligations. See each entry for archive versus revision status. No scientific replay or selected-frontier change.
+
+## November 29 delta intake, chunk B
+
+The [exact-head delta](pr-intake-evidence/queue-nov29b-20261129.json) records 100 decisions: {'archive': 100}. It retains original sources and attribution with explicit scientific obligations. See each entry for archive versus revision status. No scientific replay or selected-frontier change.
