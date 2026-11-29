@@ -1,6 +1,6 @@
 # PR review and integration ledger
 
-The immutable starting snapshot contains **446 PRs**. Explicit later family rounds extend the current inventory to **6833**; unrelated arrivals remain outside the round.
+The immutable starting snapshot contains **446 PRs**. Explicit later family rounds extend the current inventory to **6933**; unrelated arrivals remain outside the round.
 
 [Machine-readable ledger](pr-ledger.json) · [Starting snapshot](../../research/pr-reconciliation-20261012/starting-snapshot.json)
 
@@ -9,7 +9,7 @@ The ledger separates historical review from integration. A prior snapshot or a m
 | Disposition | Count |
 |---|---:|
 | incorporated | 2205 |
-| partially reviewed | 4565 |
+| partially reviewed | 4665 |
 | superseded | 3 |
 | unreviewed | 60 |
 
@@ -6876,3 +6876,103 @@ Each evidence link leads to the original scoped assessment. The JSON records exa
 | [#7596](https://github.com/CrocSwap/integer-mult-bounds/pull/7596) | CubeJerry | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
 | [#7597](https://github.com/CrocSwap/integer-mult-bounds/pull/7597) | CubeJerry | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
 | [#7598](https://github.com/CrocSwap/integer-mult-bounds/pull/7598) | CubeJerry | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7599](https://github.com/CrocSwap/integer-mult-bounds/pull/7599) | CubeJerry | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7600](https://github.com/CrocSwap/integer-mult-bounds/pull/7600) | CubeJerry | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7601](https://github.com/CrocSwap/integer-mult-bounds/pull/7601) | DreamingOfClouds | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7602](https://github.com/CrocSwap/integer-mult-bounds/pull/7602) | FanPUYen | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7603](https://github.com/CrocSwap/integer-mult-bounds/pull/7603) | SYLforge | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7604](https://github.com/CrocSwap/integer-mult-bounds/pull/7604) | FanPUYen | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7605](https://github.com/CrocSwap/integer-mult-bounds/pull/7605) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7606](https://github.com/CrocSwap/integer-mult-bounds/pull/7606) | DreamingOfClouds | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7607](https://github.com/CrocSwap/integer-mult-bounds/pull/7607) | DreamingOfClouds | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7608](https://github.com/CrocSwap/integer-mult-bounds/pull/7608) | DreamingOfClouds | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7609](https://github.com/CrocSwap/integer-mult-bounds/pull/7609) | DreamingOfClouds | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7610](https://github.com/CrocSwap/integer-mult-bounds/pull/7610) | DreamingOfClouds | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7611](https://github.com/CrocSwap/integer-mult-bounds/pull/7611) | DreamingOfClouds | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7612](https://github.com/CrocSwap/integer-mult-bounds/pull/7612) | Clear1nsight | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7613](https://github.com/CrocSwap/integer-mult-bounds/pull/7613) | DreamingOfClouds | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7614](https://github.com/CrocSwap/integer-mult-bounds/pull/7614) | FanPUYen | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7615](https://github.com/CrocSwap/integer-mult-bounds/pull/7615) | DreamingOfClouds | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7616](https://github.com/CrocSwap/integer-mult-bounds/pull/7616) | SYLforge | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7617](https://github.com/CrocSwap/integer-mult-bounds/pull/7617) | DreamingOfClouds | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7618](https://github.com/CrocSwap/integer-mult-bounds/pull/7618) | DreamingOfClouds | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7619](https://github.com/CrocSwap/integer-mult-bounds/pull/7619) | DreamingOfClouds | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7620](https://github.com/CrocSwap/integer-mult-bounds/pull/7620) | SYLforge | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7621](https://github.com/CrocSwap/integer-mult-bounds/pull/7621) | DreamingOfClouds | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7622](https://github.com/CrocSwap/integer-mult-bounds/pull/7622) | Clear1nsight | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7623](https://github.com/CrocSwap/integer-mult-bounds/pull/7623) | DreamingOfClouds | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7624](https://github.com/CrocSwap/integer-mult-bounds/pull/7624) | SYLforge | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7625](https://github.com/CrocSwap/integer-mult-bounds/pull/7625) | Clear1nsight | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7626](https://github.com/CrocSwap/integer-mult-bounds/pull/7626) | Clear1nsight | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7627](https://github.com/CrocSwap/integer-mult-bounds/pull/7627) | Clear1nsight | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7628](https://github.com/CrocSwap/integer-mult-bounds/pull/7628) | fluorine | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7629](https://github.com/CrocSwap/integer-mult-bounds/pull/7629) | jacobalansussman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7630](https://github.com/CrocSwap/integer-mult-bounds/pull/7630) | DreamingOfClouds | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7631](https://github.com/CrocSwap/integer-mult-bounds/pull/7631) | Clear1nsight | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7632](https://github.com/CrocSwap/integer-mult-bounds/pull/7632) | DreamingOfClouds | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7633](https://github.com/CrocSwap/integer-mult-bounds/pull/7633) | Clear1nsight | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7634](https://github.com/CrocSwap/integer-mult-bounds/pull/7634) | DreamingOfClouds | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7635](https://github.com/CrocSwap/integer-mult-bounds/pull/7635) | fluorine | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7636](https://github.com/CrocSwap/integer-mult-bounds/pull/7636) | DreamingOfClouds | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7637](https://github.com/CrocSwap/integer-mult-bounds/pull/7637) | SYLforge | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7638](https://github.com/CrocSwap/integer-mult-bounds/pull/7638) | fluorine | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7639](https://github.com/CrocSwap/integer-mult-bounds/pull/7639) | fluorine | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7640](https://github.com/CrocSwap/integer-mult-bounds/pull/7640) | fluorine | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7641](https://github.com/CrocSwap/integer-mult-bounds/pull/7641) | DreamingOfClouds | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7642](https://github.com/CrocSwap/integer-mult-bounds/pull/7642) | ToikY | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7643](https://github.com/CrocSwap/integer-mult-bounds/pull/7643) | ToikY | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7644](https://github.com/CrocSwap/integer-mult-bounds/pull/7644) | ToikY | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7645](https://github.com/CrocSwap/integer-mult-bounds/pull/7645) | Clear1nsight | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7646](https://github.com/CrocSwap/integer-mult-bounds/pull/7646) | mihir-s-05 | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7647](https://github.com/CrocSwap/integer-mult-bounds/pull/7647) | ToikY | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7648](https://github.com/CrocSwap/integer-mult-bounds/pull/7648) | petalas | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7649](https://github.com/CrocSwap/integer-mult-bounds/pull/7649) | petalas | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7650](https://github.com/CrocSwap/integer-mult-bounds/pull/7650) | petalas | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7651](https://github.com/CrocSwap/integer-mult-bounds/pull/7651) | petalas | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7652](https://github.com/CrocSwap/integer-mult-bounds/pull/7652) | petalas | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7653](https://github.com/CrocSwap/integer-mult-bounds/pull/7653) | petalas | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7654](https://github.com/CrocSwap/integer-mult-bounds/pull/7654) | petalas | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7655](https://github.com/CrocSwap/integer-mult-bounds/pull/7655) | petalas | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7656](https://github.com/CrocSwap/integer-mult-bounds/pull/7656) | DreamingOfClouds | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7657](https://github.com/CrocSwap/integer-mult-bounds/pull/7657) | Clear1nsight | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7658](https://github.com/CrocSwap/integer-mult-bounds/pull/7658) | DreamingOfClouds | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7659](https://github.com/CrocSwap/integer-mult-bounds/pull/7659) | DreamingOfClouds | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7660](https://github.com/CrocSwap/integer-mult-bounds/pull/7660) | Clear1nsight | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7661](https://github.com/CrocSwap/integer-mult-bounds/pull/7661) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7662](https://github.com/CrocSwap/integer-mult-bounds/pull/7662) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7663](https://github.com/CrocSwap/integer-mult-bounds/pull/7663) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7664](https://github.com/CrocSwap/integer-mult-bounds/pull/7664) | Clear1nsight | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7665](https://github.com/CrocSwap/integer-mult-bounds/pull/7665) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7666](https://github.com/CrocSwap/integer-mult-bounds/pull/7666) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7667](https://github.com/CrocSwap/integer-mult-bounds/pull/7667) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7668](https://github.com/CrocSwap/integer-mult-bounds/pull/7668) | DreamingOfClouds | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7669](https://github.com/CrocSwap/integer-mult-bounds/pull/7669) | SYLforge | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7670](https://github.com/CrocSwap/integer-mult-bounds/pull/7670) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7671](https://github.com/CrocSwap/integer-mult-bounds/pull/7671) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7672](https://github.com/CrocSwap/integer-mult-bounds/pull/7672) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7673](https://github.com/CrocSwap/integer-mult-bounds/pull/7673) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7674](https://github.com/CrocSwap/integer-mult-bounds/pull/7674) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7675](https://github.com/CrocSwap/integer-mult-bounds/pull/7675) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7676](https://github.com/CrocSwap/integer-mult-bounds/pull/7676) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7677](https://github.com/CrocSwap/integer-mult-bounds/pull/7677) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7678](https://github.com/CrocSwap/integer-mult-bounds/pull/7678) | DreamingOfClouds | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7679](https://github.com/CrocSwap/integer-mult-bounds/pull/7679) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7680](https://github.com/CrocSwap/integer-mult-bounds/pull/7680) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7681](https://github.com/CrocSwap/integer-mult-bounds/pull/7681) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7682](https://github.com/CrocSwap/integer-mult-bounds/pull/7682) | Clear1nsight | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7683](https://github.com/CrocSwap/integer-mult-bounds/pull/7683) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7684](https://github.com/CrocSwap/integer-mult-bounds/pull/7684) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7685](https://github.com/CrocSwap/integer-mult-bounds/pull/7685) | DreamingOfClouds | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7686](https://github.com/CrocSwap/integer-mult-bounds/pull/7686) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7687](https://github.com/CrocSwap/integer-mult-bounds/pull/7687) | SYLforge | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7688](https://github.com/CrocSwap/integer-mult-bounds/pull/7688) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7689](https://github.com/CrocSwap/integer-mult-bounds/pull/7689) | DreamingOfClouds | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7690](https://github.com/CrocSwap/integer-mult-bounds/pull/7690) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7691](https://github.com/CrocSwap/integer-mult-bounds/pull/7691) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7692](https://github.com/CrocSwap/integer-mult-bounds/pull/7692) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7693](https://github.com/CrocSwap/integer-mult-bounds/pull/7693) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7694](https://github.com/CrocSwap/integer-mult-bounds/pull/7694) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7695](https://github.com/CrocSwap/integer-mult-bounds/pull/7695) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7696](https://github.com/CrocSwap/integer-mult-bounds/pull/7696) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7697](https://github.com/CrocSwap/integer-mult-bounds/pull/7697) | Clear1nsight | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |
+| [#7698](https://github.com/CrocSwap/integer-mult-bounds/pull/7698) | aliromman | partially reviewed | [record 1](../../docs/research/pr-intake-decisions.json) |

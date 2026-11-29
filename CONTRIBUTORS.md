@@ -6399,3 +6399,108 @@ Source archives preserve contributor attribution; scientific review remains open
 - **Jerry Jiaheng Chen (@CubeJerry)** — [#7596](https://github.com/CrocSwap/integer-mult-bounds/pull/7596): Close the current CRT raw arithmetic interface with literal comparison, addition, subtraction and division (source archive).
 - **Jerry Jiaheng Chen (@CubeJerry)** — [#7597](https://github.com/CrocSwap/integer-mult-bounds/pull/7597): Prove diagonal-gauge and inverse-error bounds for symmetry cycles of physical fine-prime Gaussian blocks (source archive).
 - **Jerry Jiaheng Chen (@CubeJerry)** — [#7598](https://github.com/CrocSwap/integer-mult-bounds/pull/7598): Retain physical phase and chirp in all-order binary Stein-rank bounds at a positive density of source indices (source archive).
+
+## Queue intake, 29 November 2026 (chunk G)
+
+Source archives preserve contributor attribution; scientific review remains open.
+
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7599](https://github.com/CrocSwap/integer-mult-bounds/pull/7599): Prove a uniform rounding margin for all 24 orders of two selected source factors (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7600](https://github.com/CrocSwap/integer-mult-bounds/pull/7600): Produce the selected extremal Gaussian tables through four existing encoded scalar calls (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7601](https://github.com/CrocSwap/integer-mult-bounds/pull/7601): P104: token-settled helper drops on #7546 — κ 0.00364902130539 (source archive).
+- **Hao Yan (@FanPUYen)** — [#7602](https://github.com/CrocSwap/integer-mult-bounds/pull/7602): Audit PR6334 on POSIX with materialized path and alias controls (source archive).
+- **SY (@SYLforge)** — [#7603](https://github.com/CrocSwap/integer-mult-bounds/pull/7603): P104: two additional chart contractions over #7601 (conditional κ 0.003650000454083) (source archive).
+- **Hao Yan (@FanPUYen)** — [#7604](https://github.com/CrocSwap/integer-mult-bounds/pull/7604): Conditional κ = 0.0036502223357 (+>2.21881616e-7 over #7603) (source archive).
+- **Ali Romman (@aliromman)** — [#7605](https://github.com/CrocSwap/integer-mult-bounds/pull/7605): Conditional κ = 0.0036504442446 (+>2.219087727e-7 over #7604) (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7606](https://github.com/CrocSwap/integer-mult-bounds/pull/7606): P104: the odd unit, paid per grading — one cost behind the decoder wall and the t = −1 park (no κ) (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7607](https://github.com/CrocSwap/integer-mult-bounds/pull/7607): P104 toolkit v3: token-settled drop engine, frame-perp duality, fast exact replay, κ(k) caller law (no κ) (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7608](https://github.com/CrocSwap/integer-mult-bounds/pull/7608): P104: hosted main 902 skips F595 on #7605 — conditional κ 0.00365074956598 (CLEAR-content premise) (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7609](https://github.com/CrocSwap/integer-mult-bounds/pull/7609): P104 follow-up: κ(k) caller law, cut/pocket lemmas, radix-3 and spec-challenge results, CLEAR-content freedom (no κ) (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7610](https://github.com/CrocSwap/integer-mult-bounds/pull/7610): P104: hosted main 46 merges its final unit hop on #7608, conditional kappa 0.00365097153936 (CLEAR-content premise) (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7611](https://github.com/CrocSwap/integer-mult-bounds/pull/7611): P104: four stay drops on #7608 (mains 185, 82 at F1062; main 46 at F914+F245), conditional kappa 0.00365242381187 (CLEAR-content premise) (source archive).
+- **Chris R (@Clear1nsight)** — [#7612](https://github.com/CrocSwap/integer-mult-bounds/pull/7612): Conditional κ = 0.003652740309 (+>3.16496849e-7 over #7611) (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7613](https://github.com/CrocSwap/integer-mult-bounds/pull/7613): P104: contact 902/1091 rechart on #7612 (618→373), conditional kappa 0.00365305686569 (CLEAR-content premise) (source archive).
+- **Hao Yan (@FanPUYen)** — [#7614](https://github.com/CrocSwap/integer-mult-bounds/pull/7614): P104: audit +0.001 κ target with contact-frame and BIT bounds (no gain) (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7615](https://github.com/CrocSwap/integer-mult-bounds/pull/7615): P104: four courier (funded-return) moves on #7613, conditional kappa 0.00365455370060 (CLEAR-content premise) (source archive).
+- **SY (@SYLforge)** — [#7616](https://github.com/CrocSwap/integer-mult-bounds/pull/7616): P104: W2 stationary-lifetime composition (conditional κ 0.003656628302607) (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7617](https://github.com/CrocSwap/integer-mult-bounds/pull/7617): P104: two courier moves on #7616, conditional kappa 0.00365760025222 (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7618](https://github.com/CrocSwap/integer-mult-bounds/pull/7618): P104 tooling: lift the input-lift and BIT-pin gate ceilings (signed curvature + admitted BIT pin), Lean lemma (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7619](https://github.com/CrocSwap/integer-mult-bounds/pull/7619): P104 findings (Nov 15): caller dying-role proofs, native lock laws, spec ledger (source archive).
+- **SY (@SYLforge)** — [#7620](https://github.com/CrocSwap/integer-mult-bounds/pull/7620): P104: stationary primal/dual composition with 167 CLEAR certificates (conditional κ 0.003661102618151) (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7621](https://github.com/CrocSwap/integer-mult-bounds/pull/7621): P104: 1445/1461 courier + helper re-stop on #7620, conditional kappa 0.0036614625547 (source archive).
+- **Chris R (@Clear1nsight)** — [#7622](https://github.com/CrocSwap/integer-mult-bounds/pull/7622): Conditional κ = 0.003661727792 (+>6.25173848e-7 over #7620, common U) (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7623](https://github.com/CrocSwap/integer-mult-bounds/pull/7623): P104: loan + stationary-snapshot engine (14 instances on #7621), conditional kappa 0.0036624027915 (source archive).
+- **SY (@SYLforge)** — [#7624](https://github.com/CrocSwap/integer-mult-bounds/pull/7624): P104: 204-CLEAR candidate κ 0.003665051802188; extra exact-Q erasure applicability unresolved (source archive).
+- **Chris R (@Clear1nsight)** — [#7625](https://github.com/CrocSwap/integer-mult-bounds/pull/7625): Conditional κ = 0.003663028410 (+>6.256184e-7 over #7623, common U) (source archive).
+- **Chris R (@Clear1nsight)** — [#7626](https://github.com/CrocSwap/integer-mult-bounds/pull/7626): Conditional κ ≥ 0.003665370499 (+3.18696811e-7 over #7624, common U) (source archive).
+- **Chris R (@Clear1nsight)** — [#7627](https://github.com/CrocSwap/integer-mult-bounds/pull/7627): Conditional κ ≥ 0.003665731276 (+>3.607758e-7 over #7626, common U) (source archive).
+- **Joseph Anglada (@fluorine)** — [#7628](https://github.com/CrocSwap/integer-mult-bounds/pull/7628): Independent recount of the #7612 word, paid invoice and moment signs (no κ) (source archive).
+- **Jacob Sussman (@jacobalansussman)** — [#7629](https://github.com/CrocSwap/integer-mult-bounds/pull/7629): Research: one shared call at block 3, which two-term parts finish, which remove (no new κ) (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7630](https://github.com/CrocSwap/integer-mult-bounds/pull/7630): P104: seven stop edits + joint hub re-settle on #7623, conditional kappa 0.0036667343458 (source archive).
+- **Chris R (@Clear1nsight)** — [#7631](https://github.com/CrocSwap/integer-mult-bounds/pull/7631): Conditional κ ≥ 0.003666272802 (>5.415246e-7 over #7627, common U) (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7632](https://github.com/CrocSwap/integer-mult-bounds/pull/7632): P104: Lean-only floors package (class-K floor, JB bridge, Lemma PG, R25 kill) (source archive).
+- **Chris R (@Clear1nsight)** — [#7633](https://github.com/CrocSwap/integer-mult-bounds/pull/7633): Conditional κ ≥ 0.003667193194322 (>9.20391293e-7 over #7631, common U) (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7634](https://github.com/CrocSwap/integer-mult-bounds/pull/7634): P104: Lean-only package 2 (kernel V2 cover, structural laws, caller-borrowing and spec-break lemmas) (source archive).
+- **Joseph Anglada (@fluorine)** — [#7635](https://github.com/CrocSwap/integer-mult-bounds/pull/7635): Independent recount of the #7630 word, paid and target invoices (no κ) (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7636](https://github.com/CrocSwap/integer-mult-bounds/pull/7636): P104: 22 swap-then-delete composites on #7630, conditional kappa 0.0036807241001 (source archive).
+- **SY (@SYLforge)** — [#7637](https://github.com/CrocSwap/integer-mult-bounds/pull/7637): P104: portable 233-CLEAR conditional κ ≥ 0.0037 (source archive).
+- **Joseph Anglada (@fluorine)** — [#7638](https://github.com/CrocSwap/integer-mult-bounds/pull/7638): Independent recount of the #7631 and #7633 words and invoices (finite audit) (source archive).
+- **Joseph Anglada (@fluorine)** — [#7639](https://github.com/CrocSwap/integer-mult-bounds/pull/7639): Independent recount of the #7636 word and invoices (finite audit) (source archive).
+- **Joseph Anglada (@fluorine)** — [#7640](https://github.com/CrocSwap/integer-mult-bounds/pull/7640): Independent recount of the #7637 word and invoices (finite audit) (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7641](https://github.com/CrocSwap/integer-mult-bounds/pull/7641): P104: 20 swap-then-delete composites on #7637, conditional kappa 0.0037136318149 (source archive).
+- **ToikY (@ToikY)** — [#7642](https://github.com/CrocSwap/integer-mult-bounds/pull/7642): Conditional κ = .003650666180757 (+0.0060797027% over #7605): main-46 final-hop merge (source archive).
+- **ToikY (@ToikY)** — [#7643](https://github.com/CrocSwap/integer-mult-bounds/pull/7643): Conditional κ = .003650982374396 (+0.0086612586% over #7642; +0.0147414879% over #7605): rechart the 134/329 contact (source archive).
+- **ToikY (@ToikY)** — [#7644](https://github.com/CrocSwap/integer-mult-bounds/pull/7644): Conditional κ = .0036512866636 (+0.0083344474% over #7643; +0.0230771639% over #7605): bypass chart 1062 (source archive).
+- **Chris R (@Clear1nsight)** — [#7645](https://github.com/CrocSwap/integer-mult-bounds/pull/7645): Conditional κ ≥ 0.0036521182092 (+8.315456e-7 over #7644) with 74 erasures (source archive).
+- **mihir-s-05 (@mihir-s-05)** — [#7646](https://github.com/CrocSwap/integer-mult-bounds/pull/7646): Independently recount the ordinary-work bills for the role-457 edit in #7633 (source archive).
+- **ToikY (@ToikY)** — [#7647](https://github.com/CrocSwap/integer-mult-bounds/pull/7647): Compose the original-74 chart-373 and chart-1062 edits (conditional κ = 0.0036518250428) (source archive).
+- **Nick Petalas (@petalas)** — [#7648](https://github.com/CrocSwap/integer-mult-bounds/pull/7648): Exhibit a nonsymmetric width-eight BIT projector link (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7649](https://github.com/CrocSwap/integer-mult-bounds/pull/7649): Prove exact kind A last-call finishability (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7650](https://github.com/CrocSwap/integer-mult-bounds/pull/7650): Fuse negation into the signed half in 4W+1 transitions (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7651](https://github.com/CrocSwap/integer-mult-bounds/pull/7651): Certify the exact forward Gaussian rounding threshold through radius 24 (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7652](https://github.com/CrocSwap/integer-mult-bounds/pull/7652): Prove a forward slack floor for exact-sum Gaussian rounding (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7653](https://github.com/CrocSwap/integer-mult-bounds/pull/7653): Compute the 44-dimensional centre block characteristic polynomial (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7654](https://github.com/CrocSwap/integer-mult-bounds/pull/7654): Prove the exact correction rank for paired support maps (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7655](https://github.com/CrocSwap/integer-mult-bounds/pull/7655): Classify rectangular Gaussian monomial symmetries (no κ) (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7656](https://github.com/CrocSwap/integer-mult-bounds/pull/7656): P104 Lean package 3: conditional ceilings (.0204 for nested Priced words, class K .00602), word structure and duality, spec-break lemmas (no κ) (source archive).
+- **Chris R (@Clear1nsight)** — [#7657](https://github.com/CrocSwap/integer-mult-bounds/pull/7657): Conditional κ ≥ 0.0036524238117 with the original 74 erasures (+0.0000003056025 over #7645) (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7658](https://github.com/CrocSwap/integer-mult-bounds/pull/7658): P104: large-neighbourhood search on #7641, conditional kappa 0.0037167669978 (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7659](https://github.com/CrocSwap/integer-mult-bounds/pull/7659): P104: a conditional ceiling κ ≤ .0136564 covering the current frontier words (Lean, no κ) (source archive).
+- **Chris R (@Clear1nsight)** — [#7660](https://github.com/CrocSwap/integer-mult-bounds/pull/7660): Conditional κ ≥ 0.0037170835567 by contracting helper 379 on the 234-erasure word (source archive).
+- **Ali Romman (@aliromman)** — [#7661](https://github.com/CrocSwap/integer-mult-bounds/pull/7661): Derive the fixed paid and target residuals of the 17-stage caller (source archive).
+- **Ali Romman (@aliromman)** — [#7662](https://github.com/CrocSwap/integer-mult-bounds/pull/7662): Bind current rounded half-ADD and prove isolated native-return error (source archive).
+- **Ali Romman (@aliromman)** — [#7663](https://github.com/CrocSwap/integer-mult-bounds/pull/7663): Conditional κ ≥ 0.0037194530062 (+0.06374% over #7660) with full-extent private banks (source archive).
+- **Chris R (@Clear1nsight)** — [#7664](https://github.com/CrocSwap/integer-mult-bounds/pull/7664): Conditional κ ≥ 0.0036813560186 for 180 erasures (+3.214928e-7 over #7660’s 180-erasure upper) (source archive).
+- **Ali Romman (@aliromman)** — [#7665](https://github.com/CrocSwap/integer-mult-bounds/pull/7665): Construct all 2270 current native rounded scalar tables (source archive).
+- **Ali Romman (@aliromman)** — [#7666](https://github.com/CrocSwap/integer-mult-bounds/pull/7666): Charge selection and return for current native private banks (source archive).
+- **Ali Romman (@aliromman)** — [#7667](https://github.com/CrocSwap/integer-mult-bounds/pull/7667): Produce, consume and retire the native flat guide on fixed tapes (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7668](https://github.com/CrocSwap/integer-mult-bounds/pull/7668): P104: tiered ceilings for words meeting the native-class hypotheses (incl. the frontier words), Lean only (source archive).
+- **SY (@SYLforge)** — [#7669](https://github.com/CrocSwap/integer-mult-bounds/pull/7669): P104: conditional κ ≥ 0.0037218793483 via compatible EARLY and bypass edits (source archive).
+- **Ali Romman (@aliromman)** — [#7670](https://github.com/CrocSwap/integer-mult-bounds/pull/7670): Share one physical guide across current native reset banks (source archive).
+- **Ali Romman (@aliromman)** — [#7671](https://github.com/CrocSwap/integer-mult-bounds/pull/7671): Prove the current triangle scalar core’s exact floor-rounding law (source archive).
+- **Ali Romman (@aliromman)** — [#7672](https://github.com/CrocSwap/integer-mult-bounds/pull/7672): Bound all native and scalar error sites in the current triangle (source archive).
+- **Ali Romman (@aliromman)** — [#7673](https://github.com/CrocSwap/integer-mult-bounds/pull/7673): Raise the exact-sum Gaussian rounding slack floor to sqrt(13)-3 (no kappa) (source archive).
+- **Ali Romman (@aliromman)** — [#7674](https://github.com/CrocSwap/integer-mult-bounds/pull/7674): Conditional κ ≥ 0.0037260455556 (+0.11194% over #7669) with fifteen banked transfer pivots (source archive).
+- **Ali Romman (@aliromman)** — [#7675](https://github.com/CrocSwap/integer-mult-bounds/pull/7675): Prove an unbounded field-to-dyadic correction rank gap (no kappa) (source archive).
+- **Ali Romman (@aliromman)** — [#7676](https://github.com/CrocSwap/integer-mult-bounds/pull/7676): Classify all fresh-factor links on two fixed binary blocks (no κ) (source archive).
+- **Ali Romman (@aliromman)** — [#7677](https://github.com/CrocSwap/integer-mult-bounds/pull/7677): Prove all-width kind A removability and the separate-call conflict (no κ) (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7678](https://github.com/CrocSwap/integer-mult-bounds/pull/7678): P104: node-partition refinement of the frontier-word ceiling, κ ≤ .0116750 (Lean, conditional, no κ claim) (source archive).
+- **Ali Romman (@aliromman)** — [#7679](https://github.com/CrocSwap/integer-mult-bounds/pull/7679): Prove the all-width kind B frame-swap removal criterion (no κ) (source archive).
+- **Ali Romman (@aliromman)** — [#7680](https://github.com/CrocSwap/integer-mult-bounds/pull/7680): Certify the minimum product and snapshot grids of the banked native DAG (source archive).
+- **Ali Romman (@aliromman)** — [#7681](https://github.com/CrocSwap/integer-mult-bounds/pull/7681): Certify a 2425-bank minimum for the fixed native snapshot schedule (source archive).
+- **Chris R (@Clear1nsight)** — [#7682](https://github.com/CrocSwap/integer-mult-bounds/pull/7682): Conditional κ ≥ 0.0037261023899 by rerouting role 230 on the #7674 banked caller (source archive).
+- **Ali Romman (@aliromman)** — [#7683](https://github.com/CrocSwap/integer-mult-bounds/pull/7683): Prove that nonplain kind B parts cannot finish by one last call at any width (source archive).
+- **Ali Romman (@aliromman)** — [#7684](https://github.com/CrocSwap/integer-mult-bounds/pull/7684): Prove that a common free post-map cannot rescue kind B finishing (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7685](https://github.com/CrocSwap/integer-mult-bounds/pull/7685): P104: per-reader endpoint charge, κ ≤ .0115428 for words meeting its hypotheses (Lean, conditional, no κ claim) (source archive).
+- **Ali Romman (@aliromman)** — [#7686](https://github.com/CrocSwap/integer-mult-bounds/pull/7686): Prove the irreducible image-basis bound and equality classification (no κ) (source archive).
+- **SY (@SYLforge)** — [#7687](https://github.com/CrocSwap/integer-mult-bounds/pull/7687): Implement exact-validity flags and clean reversible rational CLEAR witnesses (no kappa claim) (source archive).
+- **Ali Romman (@aliromman)** — [#7688](https://github.com/CrocSwap/integer-mult-bounds/pull/7688): Construct complete no-edge pools without irreducible image bases (no κ) (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7689](https://github.com/CrocSwap/integer-mult-bounds/pull/7689): P104: a class junk floor |J| ≥ 4166 at owned mass 56 and κ ≤ .0122445 for the C = 56 flag class (Lean + certificate, conditional, no κ claim) (source archive).
+- **Ali Romman (@aliromman)** — [#7690](https://github.com/CrocSwap/integer-mult-bounds/pull/7690): Prove sharp no-edge total-image bounds for every pattern dimension (no κ) (source archive).
+- **Ali Romman (@aliromman)** — [#7691](https://github.com/CrocSwap/integer-mult-bounds/pull/7691): Classify every irreducible seven-image pattern-five pool (no κ) (source archive).
+- **Ali Romman (@aliromman)** — [#7692](https://github.com/CrocSwap/integer-mult-bounds/pull/7692): Prove sharp edge-matching image bounds at every pattern dimension (no κ) (source archive).
+- **Ali Romman (@aliromman)** — [#7693](https://github.com/CrocSwap/integer-mult-bounds/pull/7693): Classify all maximal irreducible binary edge pools (no κ) (source archive).
+- **Ali Romman (@aliromman)** — [#7694](https://github.com/CrocSwap/integer-mult-bounds/pull/7694): Exclude rank saving in extremal binary cores at k relations (no κ) (source archive).
+- **Ali Romman (@aliromman)** — [#7695](https://github.com/CrocSwap/integer-mult-bounds/pull/7695): Exclude rank saving for an arbitrary orthogonal basis and one bridge (no κ) (source archive).
+- **Ali Romman (@aliromman)** — [#7696](https://github.com/CrocSwap/integer-mult-bounds/pull/7696): Prove the sharp global exact-sum Gaussian radial optimum (no kappa) (source archive).
+- **Chris R (@Clear1nsight)** — [#7697](https://github.com/CrocSwap/integer-mult-bounds/pull/7697): Conditional κ ≥ 0.0037266288 (+0.0000005264099 over #7682’s upper) by splitting one helper at chart 595 (source archive).
+- **Ali Romman (@aliromman)** — [#7698](https://github.com/CrocSwap/integer-mult-bounds/pull/7698): Bind sharp radial phase-covariant Gaussian rounding to complete ports (no kappa) (source archive).
