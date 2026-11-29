@@ -5770,3 +5770,106 @@ Source archives preserve contributor attribution; scientific review remains open
 - **Jerry Jiaheng Chen (@CubeJerry)** — [#7000](https://github.com/CrocSwap/integer-mult-bounds/pull/7000): Conditional κ = 0.00363005817 (+0.0838% over #6936): shared wires and two helper splits (source archive).
 - **Jerry Jiaheng Chen (@CubeJerry)** — [#7001](https://github.com/CrocSwap/integer-mult-bounds/pull/7001): Remove empty-root credits from the paired BIT supplier at 0.00385248 (no new κ) (source archive).
 - **Jerry Jiaheng Chen (@CubeJerry)** — [#7002](https://github.com/CrocSwap/integer-mult-bounds/pull/7002): Construct a connected 18-stage root and bound its native completion (no new κ) (source archive).
+
+## Queue intake, 29 November 2026 (chunk A)
+
+Source archives preserve contributor attribution; scientific review remains open.
+
+- **ToikY (@ToikY)** — [#4187](https://github.com/CrocSwap/integer-mult-bounds/pull/4187): Audit conditional CRT last-K two-slice streaming tariff (source archive).
+- **ToikY (@ToikY)** — [#4192](https://github.com/CrocSwap/integer-mult-bounds/pull/4192): Audit uniform Beneš compiler with charged sequential arena scans (source archive).
+- **ToikY (@ToikY)** — [#6357](https://github.com/CrocSwap/integer-mult-bounds/pull/6357): Repair PR6319 pinned-byte reads for multiline paths and Git context (reviewed tooling).
+- **ToikY (@ToikY)** — [#7003](https://github.com/CrocSwap/integer-mult-bounds/pull/7003): Conditional κ = 0.00363166992 (+0.00000161175 over #7000): five MOVE fusions (source archive).
+- **ToikY (@ToikY)** — [#7004](https://github.com/CrocSwap/integer-mult-bounds/pull/7004): Conditional κ = 0.00363206219 (+0.00000039227 over #7003): peer MOVE retiming (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7005](https://github.com/CrocSwap/integer-mult-bounds/pull/7005): Prove consecutive paired-star words need thin rank at least g q. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7006](https://github.com/CrocSwap/integer-mult-bounds/pull/7006): Record a partial F4 census of two thin maps on the three-leaf paired star (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7007](https://github.com/CrocSwap/integer-mult-bounds/pull/7007): Record the P112 punctured frame code's weight-16 set equality. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7008](https://github.com/CrocSwap/integer-mult-bounds/pull/7008): Prove the c=1 ++ 216-space is reducible under its signed normalizer. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7009](https://github.com/CrocSwap/integer-mult-bounds/pull/7009): Split the c=1 sign characters that g and t move (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7010](https://github.com/CrocSwap/integer-mult-bounds/pull/7010): Prove that adjacent paired-star halves need ceil(g/2) thin maps. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7011](https://github.com/CrocSwap/integer-mult-bounds/pull/7011): Record that three F2 thin maps meet total rank 6 on the three-leaf paired star (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7012](https://github.com/CrocSwap/integer-mult-bounds/pull/7012): Record a 25-shear two-scale zero-swap word for helper-462. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7013](https://github.com/CrocSwap/integer-mult-bounds/pull/7013): Prove the (0,2,1,1) three-frame profile admits no seven-call word. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7014](https://github.com/CrocSwap/integer-mult-bounds/pull/7014): Exhibit a 104 by 13 factorisation of the P104 window over F_5. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7015](https://github.com/CrocSwap/integer-mult-bounds/pull/7015): Record that rank 3 blocks a universal length-30 singleton word (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7016](https://github.com/CrocSwap/integer-mult-bounds/pull/7016): Prove one off-diagonal pair cannot finish the c=7 weight-3 count. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7017](https://github.com/CrocSwap/integer-mult-bounds/pull/7017): Record the reflected P112 frame's transported weight-16 equality. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7018](https://github.com/CrocSwap/integer-mult-bounds/pull/7018): Record geometric multiplicity 24 for eigenvalue 0 on the pinned 216-by-216 matrix (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7019](https://github.com/CrocSwap/integer-mult-bounds/pull/7019): Record the characteristic polynomial of one 8-dimensional c=1 joint eigenspace (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7020](https://github.com/CrocSwap/integer-mult-bounds/pull/7020): Prove degree-881 payload involutions split a sector-3 joint space (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7021](https://github.com/CrocSwap/integer-mult-bounds/pull/7021): Record the characteristic polynomial of one weight-4 c=3 summand. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7022](https://github.com/CrocSwap/integer-mult-bounds/pull/7022): Record the c=1 stabilizer action outside the {g,t} normalizer. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7023](https://github.com/CrocSwap/integer-mult-bounds/pull/7023): Record that the 8-dimensional c=1 isotypic summand is reducible under… (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7024](https://github.com/CrocSwap/integer-mult-bounds/pull/7024): Prove five once-each rank-one frames miss the five-call endpoint. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7025](https://github.com/CrocSwap/integer-mult-bounds/pull/7025): Prove one internal paired-star gap still needs thin rank at least q(g… (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7026](https://github.com/CrocSwap/integer-mult-bounds/pull/7026): Prove one internal gap misses the g=13, q=8 paired star. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7027](https://github.com/CrocSwap/integer-mult-bounds/pull/7027): Record a valuation-1 factor outside the paired-star T-commutant (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7028](https://github.com/CrocSwap/integer-mult-bounds/pull/7028): Prove one F8 nullity-7 paired-star class has rank sum at least 8. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7029](https://github.com/CrocSwap/integer-mult-bounds/pull/7029): Classify c=6 separation-3 pairs and price the mask at (0, 9). (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7030](https://github.com/CrocSwap/integer-mult-bounds/pull/7030): Record a 29-shear one-scale zero-swap word for helper-462. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7031](https://github.com/CrocSwap/integer-mult-bounds/pull/7031): Host one P104 frame-indicator row and charge its new monomials. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7032](https://github.com/CrocSwap/integer-mult-bounds/pull/7032): Prove two off-diagonal pairs do not finish the c=7 weight-3 count. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7033](https://github.com/CrocSwap/integer-mult-bounds/pull/7033): Prove no D-exponent-0 owner index clears the x1 block (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7034](https://github.com/CrocSwap/integer-mult-bounds/pull/7034): Record that the intersection-counter engine refuses the P112 36-generator basis. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7035](https://github.com/CrocSwap/integer-mult-bounds/pull/7035): Prove the (2,0,1,1) three-frame profile admits no seven-call word. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7036](https://github.com/CrocSwap/integer-mult-bounds/pull/7036): Record the characteristic polynomial of one 48-dimensional eigenspace of s (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7037](https://github.com/CrocSwap/integer-mult-bounds/pull/7037): Record the non-weight-3 masks missed by the c=7 witness. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7038](https://github.com/CrocSwap/integer-mult-bounds/pull/7038): Record the c=5 centre freeze and the gap to the depth-two exclusion. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7039](https://github.com/CrocSwap/integer-mult-bounds/pull/7039): Prove no constant insertion makes the valuation-1 e coefficient I (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7040](https://github.com/CrocSwap/integer-mult-bounds/pull/7040): Record the idempotent triples after rows (1, 1, 0, 0) (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7041](https://github.com/CrocSwap/integer-mult-bounds/pull/7041): Record one c=7 floor word that realizes both missed masks. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7042](https://github.com/CrocSwap/integer-mult-bounds/pull/7042): Exhibit c=6 floor words that keep the multiset (6,6,6,7,7,7). (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7043](https://github.com/CrocSwap/integer-mult-bounds/pull/7043): Record that the (0, 15) weight-3 shape forces no 12 at (18, 21). (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7044](https://github.com/CrocSwap/integer-mult-bounds/pull/7044): Prove the c=5 adjacent centre on sum 13 freezes no coordinate. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7045](https://github.com/CrocSwap/integer-mult-bounds/pull/7045): Prove non-complement c=7 pairs (10, 14) and (11, 13) have cover 3. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7046](https://github.com/CrocSwap/integer-mult-bounds/pull/7046): Host P104 frame 1 and intersect its new monomials with the recorded forty. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7047](https://github.com/CrocSwap/integer-mult-bounds/pull/7047): Prove no F2 sum of letters hosts the P104 frame-0 indicator. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7048](https://github.com/CrocSwap/integer-mult-bounds/pull/7048): Record that the 40 frame-0 monomials are not selected-invoice primitives. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7049](https://github.com/CrocSwap/integer-mult-bounds/pull/7049): Prove the next F8 nullity-7 paired-star class has rank sum at least 8. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7050](https://github.com/CrocSwap/integer-mult-bounds/pull/7050): Prove every-stage internal gaps need thin rank at least q g / 2 (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7051](https://github.com/CrocSwap/integer-mult-bounds/pull/7051): Prove the (1,1,0,2) three-frame profile admits no seven-call word. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7052](https://github.com/CrocSwap/integer-mult-bounds/pull/7052): Prove a D-exponent (0,-1) owner index leaves the x1 residual (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7053](https://github.com/CrocSwap/integer-mult-bounds/pull/7053): Prove one rank-q internal map raises the paired-star external bound to q(g-1) (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7054](https://github.com/CrocSwap/integer-mult-bounds/pull/7054): Record a 26-shear one-scale zero-swap word for helper-462. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7055](https://github.com/CrocSwap/integer-mult-bounds/pull/7055): Prove one-scale zero-swap helper-462 words need at least 9 shears. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7056](https://github.com/CrocSwap/integer-mult-bounds/pull/7056): Prove D1^4 = I leaves the residual x1 monomial nonzero (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7057](https://github.com/CrocSwap/integer-mult-bounds/pull/7057): Record geometric multiplicity 10 for eigenvalue 0 on the pinned 48-by-48 matrix (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7058](https://github.com/CrocSwap/integer-mult-bounds/pull/7058): Record separate c=5 weight-2-family and all-ones-window centre counterexamples (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7059](https://github.com/CrocSwap/integer-mult-bounds/pull/7059): Record that c=1 movers miss the 8-dimensional dihedral summand. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7060](https://github.com/CrocSwap/integer-mult-bounds/pull/7060): Record the characteristic polynomial over Q(i) of one eigenvalue-i 48-space (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7061](https://github.com/CrocSwap/integer-mult-bounds/pull/7061): Record the characteristic polynomial of A_1 on the 80-dimensional isotypic summand (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7062](https://github.com/CrocSwap/integer-mult-bounds/pull/7062): Record the characteristic polynomial of one weight-3 c=3 joint space. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7063](https://github.com/CrocSwap/integer-mult-bounds/pull/7063): Record equal degree-8 factors for odd-sign weight-4 pairs. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7064](https://github.com/CrocSwap/integer-mult-bounds/pull/7064): Record geometric multiplicity 12 for eigenvalue 2 on the pinned 216-by-216 matrix (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7065](https://github.com/CrocSwap/integer-mult-bounds/pull/7065): Record the characteristic polynomial of A_1 on the 128-dimensional dihedral isotypic component (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7066](https://github.com/CrocSwap/integer-mult-bounds/pull/7066): Record geometric multiplicity 24 for eigenvalue 0 on the other three 216 joint sign spaces (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7067](https://github.com/CrocSwap/integer-mult-bounds/pull/7067): Classify length-6 support for five frames plus one old projector (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7068](https://github.com/CrocSwap/integer-mult-bounds/pull/7068): Record the characteristic polynomial of the 84-dimensional X_3=+1 subspace (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7069](https://github.com/CrocSwap/integer-mult-bounds/pull/7069): Prove odd signs on u keep the X_3 trace -48 (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7070](https://github.com/CrocSwap/integer-mult-bounds/pull/7070): Record that one length-27 P112 generating set returns the eight-word intersection stream. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7071](https://github.com/CrocSwap/integer-mult-bounds/pull/7071): Record a c=1 stabilizer transporter of one 8-dimensional joint basis (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7072](https://github.com/CrocSwap/integer-mult-bounds/pull/7072): Record the next moving P112 simple root's transported weight-16 equality. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7073](https://github.com/CrocSwap/integer-mult-bounds/pull/7073): Record that a dimension-36 intersection-counter copy returns the P112 eight-word set (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7074](https://github.com/CrocSwap/integer-mult-bounds/pull/7074): Record that one added route does not save a dirty one-move G20 failure (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7075](https://github.com/CrocSwap/integer-mult-bounds/pull/7075): Record that low_weight_words matches the reflected P112 transported supports (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7076](https://github.com/CrocSwap/integer-mult-bounds/pull/7076): Classify six once-each signed frames: support, but no word (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7077](https://github.com/CrocSwap/integer-mult-bounds/pull/7077): Record the ordinary bill of the witness F1=Q, F2=C1 Q (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7078](https://github.com/CrocSwap/integer-mult-bounds/pull/7078): Prove no second after-cover keeps the one-weight gap and equals C (no κ) (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7079](https://github.com/CrocSwap/integer-mult-bounds/pull/7079): Record that two moved corrections do not emit on length-6 G20 intervals (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7080](https://github.com/CrocSwap/integer-mult-bounds/pull/7080): Record that the intersection-counter engine returns the D6 16-word set (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7081](https://github.com/CrocSwap/integer-mult-bounds/pull/7081): Record that one reflected D6 anchor pair keeps the transported support set (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7082](https://github.com/CrocSwap/integer-mult-bounds/pull/7082): Cut one moved 48-eigenspace by a 12-dimensional A_1 subspace (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7083](https://github.com/CrocSwap/integer-mult-bounds/pull/7083): Prove four rank-one frames plus one old call miss length-5 support (no κ) (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7084](https://github.com/CrocSwap/integer-mult-bounds/pull/7084): Record nested and crossed pure products for the g=31, q=26 paired star. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7085](https://github.com/CrocSwap/integer-mult-bounds/pull/7085): Prove one interleaved g=31, q=26 word misses the endpoint. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7086](https://github.com/CrocSwap/integer-mult-bounds/pull/7086): Record that one unsplit call per stage still needs thin rank 8 (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7087](https://github.com/CrocSwap/integer-mult-bounds/pull/7087): Witness a characteristic-3 rank-32 pattern on P120. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7088](https://github.com/CrocSwap/integer-mult-bounds/pull/7088): Record the length-28 flat-step budget forcing a rank-7 arc (no κ) (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7089](https://github.com/CrocSwap/integer-mult-bounds/pull/7089): Record that saved bank bridge_query2:0 autonomizes the query-4 row (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7090](https://github.com/CrocSwap/integer-mult-bounds/pull/7090): Prove that one thin map misses the three-leaf paired star for every q. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7091](https://github.com/CrocSwap/integer-mult-bounds/pull/7091): Prove one nullity-32 paired-star class has Schur rank at least 4 (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7092](https://github.com/CrocSwap/integer-mult-bounds/pull/7092): Record that the helper-462 landing permutation needs 18 odd-denominator shears (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7093](https://github.com/CrocSwap/integer-mult-bounds/pull/7093): Record that a rank-4 length-30 sojourn needs at least 17 layer-0 points (no κ) (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7094](https://github.com/CrocSwap/integer-mult-bounds/pull/7094): Show a no-edge pattern-dimension-4 pool has irreducible joint image 5. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7095](https://github.com/CrocSwap/integer-mult-bounds/pull/7095): Record that three or more moved corrections do not emit on length-5 G20 intervals. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7096](https://github.com/CrocSwap/integer-mult-bounds/pull/7096): Prove the g=13 leaf-2 block stays nonzero when stage 0 is not first. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7097](https://github.com/CrocSwap/integer-mult-bounds/pull/7097): Prove an after-stage-0 leaf correction misses the g=13 block. (source archive).
