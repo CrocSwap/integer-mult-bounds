@@ -6504,3 +6504,108 @@ Source archives preserve contributor attribution; scientific review remains open
 - **Ali Romman (@aliromman)** — [#7696](https://github.com/CrocSwap/integer-mult-bounds/pull/7696): Prove the sharp global exact-sum Gaussian radial optimum (no kappa) (source archive).
 - **Chris R (@Clear1nsight)** — [#7697](https://github.com/CrocSwap/integer-mult-bounds/pull/7697): Conditional κ ≥ 0.0037266288 (+0.0000005264099 over #7682’s upper) by splitting one helper at chart 595 (source archive).
 - **Ali Romman (@aliromman)** — [#7698](https://github.com/CrocSwap/integer-mult-bounds/pull/7698): Bind sharp radial phase-covariant Gaussian rounding to complete ports (no kappa) (source archive).
+
+## Queue intake, 29 November 2026 (chunk H)
+
+Source archives preserve contributor attribution; scientific review remains open.
+
+- **Ali Romman (@aliromman)** — [#7699](https://github.com/CrocSwap/integer-mult-bounds/pull/7699): Classify optimal Gaussian rounder orders and sharpen the fourth-power boundary (no kappa) (source archive).
+- **SY (@SYLforge)** — [#7700](https://github.com/CrocSwap/integer-mult-bounds/pull/7700): Archive a cf6a-based nine-swap WORD with finite replay and a conditional invoice crossing (source archive).
+- **Ali Romman (@aliromman)** — [#7701](https://github.com/CrocSwap/integer-mult-bounds/pull/7701): Audit both factor-seven input columns in the chart-595 native graph (source archive).
+- **Ali Romman (@aliromman)** — [#7702](https://github.com/CrocSwap/integer-mult-bounds/pull/7702): Evaluate chart-595 rows at scale 161280 with W+20-bit integer arithmetic (source archive).
+- **Ali Romman (@aliromman)** — [#7703](https://github.com/CrocSwap/integer-mult-bounds/pull/7703): Classify edge-matching equality and sharp odd-difference image maxima (no κ) (source archive).
+- **Chris R (@Clear1nsight)** — [#7704](https://github.com/CrocSwap/integer-mult-bounds/pull/7704): Conditional κ ≥ 0.0037300417 by contracting the role-1256 relay on the cf6a word (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7705](https://github.com/CrocSwap/integer-mult-bounds/pull/7705): Conditional κ ≥ 0.0037291618601 (+0.0680% over #7697) by hub reroutes on the chart-595 banked circuit (source archive).
+- **Ali Romman (@aliromman)** — [#7706](https://github.com/CrocSwap/integer-mult-bounds/pull/7706): Classify middle factors after an idempotent of any rank (no κ) (source archive).
+- **Ali Romman (@aliromman)** — [#7707](https://github.com/CrocSwap/integer-mult-bounds/pull/7707): Prove sharp even-difference image maxima and the small exception (no κ) (source archive).
+- **Ali Romman (@aliromman)** — [#7708](https://github.com/CrocSwap/integer-mult-bounds/pull/7708): Conditional κ ≥ 0.00374039009039 (+0.27743% over #7704) by recoding the role-1256 relay cuts (source archive).
+- **Ali Romman (@aliromman)** — [#7709](https://github.com/CrocSwap/integer-mult-bounds/pull/7709): Prove sharp scalar ranges for the fixed role-1256 graph (source archive).
+- **Ali Romman (@aliromman)** — [#7710](https://github.com/CrocSwap/integer-mult-bounds/pull/7710): Exclude rank saving for orthogonal fresh-bridge families (source archive).
+- **Ali Romman (@aliromman)** — [#7711](https://github.com/CrocSwap/integer-mult-bounds/pull/7711): Classify full-endpoint words on the shared-hub six-projector pool (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7712](https://github.com/CrocSwap/integer-mult-bounds/pull/7712): Conditional κ ≥ 0.0037427697512 (+0.0636% over #7708) by three causal helper splits on the cf6a banked circuit (source archive).
+- **Ali Romman (@aliromman)** — [#7713](https://github.com/CrocSwap/integer-mult-bounds/pull/7713): Conditional κ ≥ 0.00376154487703 (+0.56558% over #7708) by removing helper returns with their paid transfers (source archive).
+- **Ali Romman (@aliromman)** — [#7714](https://github.com/CrocSwap/integer-mult-bounds/pull/7714): Prove sharp Gaussian radial budgets for every finite iterate identity (source archive).
+- **Ali Romman (@aliromman)** — [#7715](https://github.com/CrocSwap/integer-mult-bounds/pull/7715): Audit all 33 helper restrictions with exact entrance bases and complete target debits (source archive).
+- **Ali Romman (@aliromman)** — [#7716](https://github.com/CrocSwap/integer-mult-bounds/pull/7716): Compose two causal helper splits with the fixed quotient graph (source archive).
+- **Ali Romman (@aliromman)** — [#7717](https://github.com/CrocSwap/integer-mult-bounds/pull/7717): Conditional κ ≥ 0.00376313686053 (+1.59198341e-6 over #7713) (source archive).
+- **Ali Romman (@aliromman)** — [#7718](https://github.com/CrocSwap/integer-mult-bounds/pull/7718): Use the minimal physical odd scale; reduce one scalar-rate bound 128-fold (source archive).
+- **Ali Romman (@aliromman)** — [#7719](https://github.com/CrocSwap/integer-mult-bounds/pull/7719): Audit all 46 relay recodings with exact bank bases and complete signed delta (source archive).
+- **Ali Romman (@aliromman)** — [#7720](https://github.com/CrocSwap/integer-mult-bounds/pull/7720): Exclude single cocharted BIT helper relations with complete causal-bank and target accounting (source archive).
+- **Nick Petalas (@petalas)** — [#7721](https://github.com/CrocSwap/integer-mult-bounds/pull/7721): Reduce the 1076-bit half-sum CLEAR to 93,811 reversible gates (source archive).
+- **Ali Romman (@aliromman)** — [#7722](https://github.com/CrocSwap/integer-mult-bounds/pull/7722): Exclude all joint helper-relation subspaces in each current BIT boundary group (source archive).
+- **Ali Romman (@aliromman)** — [#7723](https://github.com/CrocSwap/integer-mult-bounds/pull/7723): Prove the attained causal single-delivery rank floor for every original BIT arrival (source archive).
+- **Nick Petalas (@petalas)** — [#7724](https://github.com/CrocSwap/integer-mult-bounds/pull/7724): Reduce the forward native snapshot pool from 2,425 banks to 2,106 (source archive).
+- **Nick Petalas (@petalas)** — [#7725](https://github.com/CrocSwap/integer-mult-bounds/pull/7725): Prove the sharp physical prefix range on the role-1256 graph (source archive).
+- **Ali Romman (@aliromman)** — [#7726](https://github.com/CrocSwap/integer-mult-bounds/pull/7726): Conditional κ ≥ 0.00378751509478 (+0.64782% over #7717) with interleaved helper bases (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7727](https://github.com/CrocSwap/integer-mult-bounds/pull/7727): P104 banked-circuit toolkit: exact pricer, circuit certifier, word screens and hub/split builders (tooling, no κ claim) (source archive).
+- **Ali Romman (@aliromman)** — [#7728](https://github.com/CrocSwap/integer-mult-bounds/pull/7728): Execute the half-sum CLEAR on fixed tapes with a complete scan bill (source archive).
+- **Ali Romman (@aliromman)** — [#7729](https://github.com/CrocSwap/integer-mult-bounds/pull/7729): Audit three interleaved helper bases with direct residual certificates (source archive).
+- **Ali Romman (@aliromman)** — [#7730](https://github.com/CrocSwap/integer-mult-bounds/pull/7730): Use the minimum physical odd scale in the interleaved construction (source archive).
+- **Ali Romman (@aliromman)** — [#7731](https://github.com/CrocSwap/integer-mult-bounds/pull/7731): Prove the sharp physical prefix range for every active tensor repetition (source archive).
+- **Ali Romman (@aliromman)** — [#7732](https://github.com/CrocSwap/integer-mult-bounds/pull/7732): Prove 1507-bank lower bound and exact single-row rank ceiling (source archive).
+- **alephnan (@alephnan)** — [#7733](https://github.com/CrocSwap/integer-mult-bounds/pull/7733): Prove the global ceiling for simultaneous helper restrictions on the selected BIT word (source archive).
+- **Ali Romman (@aliromman)** — [#7734](https://github.com/CrocSwap/integer-mult-bounds/pull/7734): Prove optimal linear-bit canonical rotation switch queries (source archive).
+- **Ali Romman (@aliromman)** — [#7735](https://github.com/CrocSwap/integer-mult-bounds/pull/7735): Implement canonical switch queries in linear tape transitions (source archive).
+- **Nick Petalas (@petalas)** — [#7736](https://github.com/CrocSwap/integer-mult-bounds/pull/7736): Prove exact rank-capped Coxeter tariffs for common-order targets (source archive).
+- **Nick Petalas (@petalas)** — [#7737](https://github.com/CrocSwap/integer-mult-bounds/pull/7737): Prove the sharp rank cost for a fixed binary stage factor (source archive).
+- **Nick Petalas (@petalas)** — [#7738](https://github.com/CrocSwap/integer-mult-bounds/pull/7738): Prove the symbolic agreement core of the two-target compact switch (source archive).
+- **Nick Petalas (@petalas)** — [#7739](https://github.com/CrocSwap/integer-mult-bounds/pull/7739): Prove a two-delivery price floor for the selected BIT word (source archive).
+- **Ali Romman (@aliromman)** — [#7740](https://github.com/CrocSwap/integer-mult-bounds/pull/7740): Prove sharp three-rectangle canonical rows and optimal output work (source archive).
+- **Ali Romman (@aliromman)** — [#7741](https://github.com/CrocSwap/integer-mult-bounds/pull/7741): Prove an all-bundle direct-delivery price floor for the selected BIT word (source archive).
+- **Nick Petalas (@petalas)** — [#7742](https://github.com/CrocSwap/integer-mult-bounds/pull/7742): Rule out interleaving in six nonzero shared-hub calls (source archive).
+- **Nick Petalas (@petalas)** — [#7743](https://github.com/CrocSwap/integer-mult-bounds/pull/7743): Attain the sharp Gaussian rounding budget at exact least period (source archive).
+- **Nick Petalas (@petalas)** — [#7744](https://github.com/CrocSwap/integer-mult-bounds/pull/7744): Prove Hadamard column completion for two-prime odd alphabets (source archive).
+- **Nick Petalas (@petalas)** — [#7745](https://github.com/CrocSwap/integer-mult-bounds/pull/7745): Prove an integral quaternion channel gap (source archive).
+- **Nick Petalas (@petalas)** — [#7746](https://github.com/CrocSwap/integer-mult-bounds/pull/7746): Construct a table-free reversible draw for the paired denominator-13 sampler (source archive).
+- **Nick Petalas (@petalas)** — [#7747](https://github.com/CrocSwap/integer-mult-bounds/pull/7747): Prove the exact four-qubit Clifford Gram rank at width nine (source archive).
+- **Nick Petalas (@petalas)** — [#7748](https://github.com/CrocSwap/integer-mult-bounds/pull/7748): Reduce fixed-flag P104 junk from 45 to 44 with a signed split gather (source archive).
+- **Nick Petalas (@petalas)** — [#7749](https://github.com/CrocSwap/integer-mult-bounds/pull/7749): Construct an inequivalent one-edge binary maximizer (source archive).
+- **Ali Romman (@aliromman)** — [#7750](https://github.com/CrocSwap/integer-mult-bounds/pull/7750): Exclude arbitrary fixed-chart relays at nine rank-seven BIT deadlines (source archive).
+- **Ali Romman (@aliromman)** — [#7751](https://github.com/CrocSwap/integer-mult-bounds/pull/7751): Retain nine BIT arrival price floors with arbitrary rational relay charts (source archive).
+- **Ali Romman (@aliromman)** — [#7752](https://github.com/CrocSwap/integer-mult-bounds/pull/7752): Build an owned canonical row with literal address generation (source archive).
+- **Ali Romman (@aliromman)** — [#7753](https://github.com/CrocSwap/integer-mult-bounds/pull/7753): Construct rank-exact dyadic quaternion response factors (source archive).
+- **Ali Romman (@aliromman)** — [#7754](https://github.com/CrocSwap/integer-mult-bounds/pull/7754): Classify all 386 complete width-four one-matching projector actions (source archive).
+- **Ali Romman (@aliromman)** — [#7755](https://github.com/CrocSwap/integer-mult-bounds/pull/7755): Serve all 144 runtime residue pairs with one reversible DDG circuit (source archive).
+- **Ali Romman (@aliromman)** — [#7756](https://github.com/CrocSwap/integer-mult-bounds/pull/7756): Conditional κ ≥ 0.00382063778168 (+0.00003312268681 over #7726) with grouped P104 helpers (source archive).
+- **Ali Romman (@aliromman)** — [#7757](https://github.com/CrocSwap/integer-mult-bounds/pull/7757): Prove exact phase entries for 2,304 denominator-52 tails (source archive).
+- **Ali Romman (@aliromman)** — [#7758](https://github.com/CrocSwap/integer-mult-bounds/pull/7758): Audit both coupled P104 helper observations in edit 26 (source archive).
+- **Ali Romman (@aliromman)** — [#7759](https://github.com/CrocSwap/integer-mult-bounds/pull/7759): Audit one mixed P104 root’s common head and both view charges (source archive).
+- **Ali Romman (@aliromman)** — [#7760](https://github.com/CrocSwap/integer-mult-bounds/pull/7760): Serve all 384 nonunit denominator-52 tails with one reversible circuit (source archive).
+- **Chris R (@Clear1nsight)** — [#7761](https://github.com/CrocSwap/integer-mult-bounds/pull/7761): Conditional κ ≥ 0.00382069832557 from one fewer P104 batch boundary (source archive).
+- **Ali Romman (@aliromman)** — [#7762](https://github.com/CrocSwap/integer-mult-bounds/pull/7762): Exclude eight-row fifteenth-root partial matrices and the full q+3 family (source archive).
+- **Ali Romman (@aliromman)** — [#7763](https://github.com/CrocSwap/integer-mult-bounds/pull/7763): Exclude seven-call shared-hub interleaving without an exponent-relation limit (source archive).
+- **Ali Romman (@aliromman)** — [#7764](https://github.com/CrocSwap/integer-mult-bounds/pull/7764): Classify all three-relation words on the four-projector maximizer (source archive).
+- **Ali Romman (@aliromman)** — [#7765](https://github.com/CrocSwap/integer-mult-bounds/pull/7765): Certify the exact rational split optimum for fixed P104 flags (source archive).
+- **Ali Romman (@aliromman)** — [#7766](https://github.com/CrocSwap/integer-mult-bounds/pull/7766): Prove the sharp four-qubit Clifford tensor threshold T(4)=13 (source archive).
+- **Chris R (@Clear1nsight)** — [#7767](https://github.com/CrocSwap/integer-mult-bounds/pull/7767): Conditional κ ≥ 0.00382815604908 from seventeen paid edits on the P104 caller (source archive).
+- **Ali Romman (@aliromman)** — [#7768](https://github.com/CrocSwap/integer-mult-bounds/pull/7768): Prove a strict column-defect bound for mixed-cycle matrices (source archive).
+- **Ali Romman (@aliromman)** — [#7769](https://github.com/CrocSwap/integer-mult-bounds/pull/7769): Prove exact four-column capacity over fifteenth roots (source archive).
+- **Ali Romman (@aliromman)** — [#7770](https://github.com/CrocSwap/integer-mult-bounds/pull/7770): Determine exact four-qubit width-twelve Gram nullity (source archive).
+- **Ali Romman (@aliromman)** — [#7771](https://github.com/CrocSwap/integer-mult-bounds/pull/7771): Determine exact four-qubit width-ten Clifford Gram nullity (source archive).
+- **Ali Romman (@aliromman)** — [#7772](https://github.com/CrocSwap/integer-mult-bounds/pull/7772): Determine sharp four-qubit Clifford threshold conditioning (source archive).
+- **Ali Romman (@aliromman)** — [#7773](https://github.com/CrocSwap/integer-mult-bounds/pull/7773): Build a clean finite-window sampler for all denominator-52 pairs (source archive).
+- **Chris R (@Clear1nsight)** — [#7774](https://github.com/CrocSwap/integer-mult-bounds/pull/7774): Conditional κ ≥ 0.00385068874146 (+0.00002253269229 over #7767) (source archive).
+- **Ali Romman (@aliromman)** — [#7775](https://github.com/CrocSwap/integer-mult-bounds/pull/7775): Prove higher-power phase descent and exact eight-row capacity four (source archive).
+- **Ali Romman (@aliromman)** — [#7776](https://github.com/CrocSwap/integer-mult-bounds/pull/7776): Conditional κ ≥ 0.00385896148992 (+0.00000827274837 over #7774) (source archive).
+- **Ali Romman (@aliromman)** — [#7777](https://github.com/CrocSwap/integer-mult-bounds/pull/7777): Audit the P104 substitution and prove its repair is necessary (source archive).
+- **Ali Romman (@aliromman)** — [#7778](https://github.com/CrocSwap/integer-mult-bounds/pull/7778): Classify two-prime phase blocks and prove capacity invariance (source archive).
+- **Ali Romman (@aliromman)** — [#7779](https://github.com/CrocSwap/integer-mult-bounds/pull/7779): Audit both final P104 bank cuts and their paid moment (source archive).
+- **Ali Romman (@aliromman)** — [#7780](https://github.com/CrocSwap/integer-mult-bounds/pull/7780): Audit eight binary senders and their unique correction pattern (source archive).
+- **Chris R (@Clear1nsight)** — [#7781](https://github.com/CrocSwap/integer-mult-bounds/pull/7781): Conditional κ ≥ 0.00386969949992 from paid helper subdivisions on #7776 (source archive).
+- **Ali Romman (@aliromman)** — [#7782](https://github.com/CrocSwap/integer-mult-bounds/pull/7782): Reduce exact sampler clean work with optimal block checkpoints (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7783](https://github.com/CrocSwap/integer-mult-bounds/pull/7783): P104 banked-class banner in Lean: κ < .009526828 for banked natives on #7761's invoice; #7761 supplies every premise except Valid (no κ claim) (source archive).
+- **Ali Romman (@aliromman)** — [#7784](https://github.com/CrocSwap/integer-mult-bounds/pull/7784): Audit the final P104 helper and its uniquely required pulse weights (source archive).
+- **Ali Romman (@aliromman)** — [#7785](https://github.com/CrocSwap/integer-mult-bounds/pull/7785): Bind the packed Lean recipe to the exact P104 source graph (source archive).
+- **Chris R (@Clear1nsight)** — [#7786](https://github.com/CrocSwap/integer-mult-bounds/pull/7786): Conditional κ ≥ 0.00387944011068 from four additional rational returns (source archive).
+- **Ali Romman (@aliromman)** — [#7787](https://github.com/CrocSwap/integer-mult-bounds/pull/7787): Bind the complete formal P104 invoice and prove a nonempty valid interval (source archive).
+- **Ali Romman (@aliromman)** — [#7788](https://github.com/CrocSwap/integer-mult-bounds/pull/7788): Prove exact Clifford Gram endpoints at every odd width (source archive).
+- **Ali Romman (@aliromman)** — [#7789](https://github.com/CrocSwap/integer-mult-bounds/pull/7789): Prove exact Clifford spectrum in the Bell central sector (source archive).
+- **Ali Romman (@aliromman)** — [#7790](https://github.com/CrocSwap/integer-mult-bounds/pull/7790): Prove fixed-port optimum for the rooted binary repair (source archive).
+- **Ali Romman (@aliromman)** — [#7791](https://github.com/CrocSwap/integer-mult-bounds/pull/7791): Audit final rational bypass and prove receiving-bank separation (source archive).
+- **Ali Romman (@aliromman)** — [#7792](https://github.com/CrocSwap/integer-mult-bounds/pull/7792): Prove odd-division obstruction for canonical Clifford decoding (source archive).
+- **Ali Romman (@aliromman)** — [#7793](https://github.com/CrocSwap/integer-mult-bounds/pull/7793): Prove exact nested broadcast cost with arbitrary auxiliary charts (source archive).
+- **Chris R (@Clear1nsight)** — [#7795](https://github.com/CrocSwap/integer-mult-bounds/pull/7795): Bound six paid-slot repairs and 73 linked chart cones on #7786 (source archive).
+- **DreamingOfClouds (@DreamingOfClouds)** — [#7796](https://github.com/CrocSwap/integer-mult-bounds/pull/7796): P104 unified banked banner in Lean: κ < .00952721 for every caller of the per-call family × every banked graph with a unified descent layout (#7761 instance up to Valid; no κ claim) (source archive).
+- **Armin Pourshafeie (@apoursh)** — [#7797](https://github.com/CrocSwap/integer-mult-bounds/pull/7797): Construct Gaussian-dyadic four-qubit Clifford left inverses for widths ≥256 (no κ) (source archive).
+- **Armin Pourshafeie (@apoursh)** — [#7798](https://github.com/CrocSwap/integer-mult-bounds/pull/7798): Construct stable Gaussian-dyadic four-qubit Clifford decoders at every width ≥17 (no κ) (source archive).
+- **Armin Pourshafeie (@apoursh)** — [#7799](https://github.com/CrocSwap/integer-mult-bounds/pull/7799): Prove the sharp Gaussian-dyadic four-qubit Clifford tensor width is 13 (no κ) (source archive).
