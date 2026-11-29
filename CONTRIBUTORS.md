@@ -6714,3 +6714,108 @@ Source archives preserve contributor attribution; scientific review remains open
 - **Chris R (@Clear1nsight)** — [#7907](https://github.com/CrocSwap/integer-mult-bounds/pull/7907): Rebind the changed BIT route to an exact ternary matcher and router control (source archive).
 - **Chris R (@Clear1nsight)** — [#7908](https://github.com/CrocSwap/integer-mult-bounds/pull/7908): Replay complete paired BIT helper-hosted LOCAL controls (source archive).
 - **Chris R (@Clear1nsight)** — [#7909](https://github.com/CrocSwap/integer-mult-bounds/pull/7909): Close the zero-split case of the conditional k=76 P104 two-hub bound (source archive).
+
+## Queue intake, 29 November 2026 (chunk J)
+
+Source archives preserve contributor attribution; scientific review remains open.
+
+- **Chris R (@Clear1nsight)** — [#7910](https://github.com/CrocSwap/integer-mult-bounds/pull/7910): Bound the signed BIT invoice for all fresh ninth-axis assignments (source archive).
+- **Chris R (@Clear1nsight)** — [#7911](https://github.com/CrocSwap/integer-mult-bounds/pull/7911): Specify and test an 18-place BIT transfer above the first higher grid point (source archive).
+- **Chris R (@Clear1nsight)** — [#7912](https://github.com/CrocSwap/integer-mult-bounds/pull/7912): Check adjoint BIT multi-donor prices and replay a lower-work zero-net word (source archive).
+- **Chris R (@Clear1nsight)** — [#7913](https://github.com/CrocSwap/integer-mult-bounds/pull/7913): Replay and price individual and coded BIT chart-267 receiver exchanges (source archive).
+- **Ali Romman (@aliromman)** — [#7914](https://github.com/CrocSwap/integer-mult-bounds/pull/7914): Reduce live matrix stock and activate all six stages inside the fast multiplier (source archive).
+- **Chris R (@Clear1nsight)** — [#7915](https://github.com/CrocSwap/integer-mult-bounds/pull/7915): Audit a fractional row-basis certificate on residual P104 tight cubes (source archive).
+- **Chris R (@Clear1nsight)** — [#7916](https://github.com/CrocSwap/integer-mult-bounds/pull/7916): Prove the sharp four-drop cut for two six-dimensional P104 depositors (source archive).
+- **Chris R (@Clear1nsight)** — [#7917](https://github.com/CrocSwap/integer-mult-bounds/pull/7917): Classify 64 exchanged P104 eight-root complements for the f22 loose row (source archive).
+- **Chris R (@Clear1nsight)** — [#7918](https://github.com/CrocSwap/integer-mult-bounds/pull/7918): Prove mask attribution from invariant one- and two-dimensional caller blocks (source archive).
+- **Chris R (@Clear1nsight)** — [#7919](https://github.com/CrocSwap/integer-mult-bounds/pull/7919): Bound the actual k=76 invoice for the near-hub exceptional leaf-host branch (source archive).
+- **Chris R (@Clear1nsight)** — [#7920](https://github.com/CrocSwap/integer-mult-bounds/pull/7920): Derive hub-cell capacity constraints for the named k=71 P104 branch (source archive).
+- **Chris R (@Clear1nsight)** — [#7921](https://github.com/CrocSwap/integer-mult-bounds/pull/7921): Check real relay stocks for the pinned BIT rank-21 return triple (source archive).
+- **Chris R (@Clear1nsight)** — [#7922](https://github.com/CrocSwap/integer-mult-bounds/pull/7922): Price the scoped two-direction E8 gauge chain on Q96 (source archive).
+- **Chris R (@Clear1nsight)** — [#7923](https://github.com/CrocSwap/integer-mult-bounds/pull/7923): Replay and price the paid exterior edge exchange at BIT packet 2947 (source archive).
+- **Chris R (@Clear1nsight)** — [#7924](https://github.com/CrocSwap/integer-mult-bounds/pull/7924): Replay and price two funded BIT chart-388 relay constructions (source archive).
+- **Chris R (@Clear1nsight)** — [#7925](https://github.com/CrocSwap/integer-mult-bounds/pull/7925): Price and test funded BIT observations for the helper-469 windows (source archive).
+- **Chris R (@Clear1nsight)** — [#7926](https://github.com/CrocSwap/integer-mult-bounds/pull/7926): Check fixed-bank pulse relations after the 679-owner BIT specialization (source archive).
+- **Chris R (@Clear1nsight)** — [#7927](https://github.com/CrocSwap/integer-mult-bounds/pull/7927): Rebind and price single-helper retargets at the BIT sink (source archive).
+- **Chris R (@Clear1nsight)** — [#7928](https://github.com/CrocSwap/integer-mult-bounds/pull/7928): Check compensated BIT shear cuts and a complete q-gauge control (source archive).
+- **Chris R (@Clear1nsight)** — [#7929](https://github.com/CrocSwap/integer-mult-bounds/pull/7929): Rebind finite BIT tags and cutoff roles for the 679-owner control (source archive).
+- **Chris R (@Clear1nsight)** — [#7930](https://github.com/CrocSwap/integer-mult-bounds/pull/7930): Price coupled old and fresh BIT line occupancy changes (source archive).
+- **Chris R (@Clear1nsight)** — [#7931](https://github.com/CrocSwap/integer-mult-bounds/pull/7931): Exclude single-route and fixed two-direction BIT repairs for packet 971 (source archive).
+- **Chris R (@Clear1nsight)** — [#7932](https://github.com/CrocSwap/integer-mult-bounds/pull/7932): Check finite precision obligations for the changed rational helper owner (source archive).
+- **Chris R (@Clear1nsight)** — [#7933](https://github.com/CrocSwap/integer-mult-bounds/pull/7933): Check role-code separation for the pinned two-contact BIT product (source archive).
+- **Chris R (@Clear1nsight)** — [#7934](https://github.com/CrocSwap/integer-mult-bounds/pull/7934): Prove a five-bit stock obstruction to one-ingress BIT spectator repair (source archive).
+- **Chris R (@Clear1nsight)** — [#7935](https://github.com/CrocSwap/integer-mult-bounds/pull/7935): Exclude direct second-owner omission gains after the 679-owner BIT control (source archive).
+- **Chris R (@Clear1nsight)** — [#7936](https://github.com/CrocSwap/integer-mult-bounds/pull/7936): Classify all 784 two-root exchanges for the P104 f22 loose row (source archive).
+- **Chris R (@Clear1nsight)** — [#7937](https://github.com/CrocSwap/integer-mult-bounds/pull/7937): Exclude single outgoing omissions across all BIT chart-267 payload bases (source archive).
+- **Chris R (@Clear1nsight)** — [#7938](https://github.com/CrocSwap/integer-mult-bounds/pull/7938): Exclude the fixed-clock two-relay repair for the BIT rank-21 triple (source archive).
+- **Chris R (@Clear1nsight)** — [#7939](https://github.com/CrocSwap/integer-mult-bounds/pull/7939): Exclude three funded repair families for the BIT packet-971 candidate (source archive).
+- **Chris R (@Clear1nsight)** — [#7941](https://github.com/CrocSwap/integer-mult-bounds/pull/7941): Prove rank-three mask attribution through four stages (source archive).
+- **Chris R (@Clear1nsight)** — [#7942](https://github.com/CrocSwap/integer-mult-bounds/pull/7942): Prove the sharp six-drop cut for three 6D P104 depositors (source archive).
+- **Chris R (@Clear1nsight)** — [#7943](https://github.com/CrocSwap/integer-mult-bounds/pull/7943): Separate labelled k=71 placements with a two-stage deletion cut (source archive).
+- **Chris R (@Clear1nsight)** — [#7944](https://github.com/CrocSwap/integer-mult-bounds/pull/7944): Attain and bound one restored Q96 hot-port relay at R=58 (source archive).
+- **Chris R (@Clear1nsight)** — [#7945](https://github.com/CrocSwap/integer-mult-bounds/pull/7945): Check the 451-factor finite schedule against the live balanced receiver (source archive).
+- **Chris R (@Clear1nsight)** — [#7946](https://github.com/CrocSwap/integer-mult-bounds/pull/7946): Bound the actual k=76 invoice for an exceptional degree-two nonleaf HOST (source archive).
+- **Chris R (@Clear1nsight)** — [#7947](https://github.com/CrocSwap/integer-mult-bounds/pull/7947): Audit eight cross-port branches on residual P104 cubes i3 and i5 (source archive).
+- **Chris R (@Clear1nsight)** — [#7948](https://github.com/CrocSwap/integer-mult-bounds/pull/7948): Exclude one exterior arrival as the sole restoration of six chart-283 exits (source archive).
+- **Chris R (@Clear1nsight)** — [#7949](https://github.com/CrocSwap/integer-mult-bounds/pull/7949): Construct a reversible finite below-floor zero for the 679-owner control (source archive).
+- **Chris R (@Clear1nsight)** — [#7950](https://github.com/CrocSwap/integer-mult-bounds/pull/7950): Compile the literal two-hole BIT control and identify the erasure bill (source archive).
+- **Chris R (@Clear1nsight)** — [#7951](https://github.com/CrocSwap/integer-mult-bounds/pull/7951): Bound every three-node line exchange in the seeded BIT component family (source archive).
+- **Chris R (@Clear1nsight)** — [#7952](https://github.com/CrocSwap/integer-mult-bounds/pull/7952): Compile and replay a 324-event paired binary P104 caller (source archive).
+- **Chris R (@Clear1nsight)** — [#7953](https://github.com/CrocSwap/integer-mult-bounds/pull/7953): Prove the sharp cost of replacing all 537 BIT sink ingresses (source archive).
+- **Chris R (@Clear1nsight)** — [#7954](https://github.com/CrocSwap/integer-mult-bounds/pull/7954): Independently replay the P104 supplier, paired caller and terminal sink (source archive).
+- **Chris R (@Clear1nsight)** — [#7955](https://github.com/CrocSwap/integer-mult-bounds/pull/7955): Exhibit an above-bar k=71 placement failing a three-stage deletion (source archive).
+- **Chris R (@Clear1nsight)** — [#7956](https://github.com/CrocSwap/integer-mult-bounds/pull/7956): Bound the k=76 caller with a degree-three exceptional HOST (source archive).
+- **Chris R (@Clear1nsight)** — [#7957](https://github.com/CrocSwap/integer-mult-bounds/pull/7957): Raise two 28-port tight-cube projection lower bounds to 44 (source archive).
+- **Chris R (@Clear1nsight)** — [#7958](https://github.com/CrocSwap/integer-mult-bounds/pull/7958): Price one restored Q96 public write serving two hot takers (source archive).
+- **Chris R (@Clear1nsight)** — [#7959](https://github.com/CrocSwap/integer-mult-bounds/pull/7959): Exclude the seven paired BIT packet-971 exchanges at arbitrary strict clocks (source archive).
+- **Chris R (@Clear1nsight)** — [#7960](https://github.com/CrocSwap/integer-mult-bounds/pull/7960): Replay a funded chart-267 contact and the two-terminal rank cut (source archive).
+- **Chris R (@Clear1nsight)** — [#7961](https://github.com/CrocSwap/integer-mult-bounds/pull/7961): Exclude every induced four-component exchange for eight inherited BIT line patterns (source archive).
+- **Chris R (@Clear1nsight)** — [#7962](https://github.com/CrocSwap/integer-mult-bounds/pull/7962): Prove four downstream stock separators after a BIT chart-388 recode (source archive).
+- **Chris R (@Clear1nsight)** — [#7963](https://github.com/CrocSwap/integer-mult-bounds/pull/7963): Restore one dirty 679-owner scalar in both orientations and price its receipt (source archive).
+- **Chris R (@Clear1nsight)** — [#7964](https://github.com/CrocSwap/integer-mult-bounds/pull/7964): Bound QUERY savings from two paid idles on different binary caller arms (source archive).
+- **Chris R (@Clear1nsight)** — [#7965](https://github.com/CrocSwap/integer-mult-bounds/pull/7965): Prove the P104 two-drop threshold per six-dimensional depositor (source archive).
+- **Chris R (@Clear1nsight)** — [#7966](https://github.com/CrocSwap/integer-mult-bounds/pull/7966): Test two upstream pulses and replay a funded chart-552 sink repair (source archive).
+- **Chris R (@Clear1nsight)** — [#7967](https://github.com/CrocSwap/integer-mult-bounds/pull/7967): Realize a ternary two-coordinate cell on a labelled 451-factor path (source archive).
+- **Chris R (@Clear1nsight)** — [#7968](https://github.com/CrocSwap/integer-mult-bounds/pull/7968): Bound fresh cross-bank bridges for three BIT returns (source archive).
+- **Chris R (@Clear1nsight)** — [#7969](https://github.com/CrocSwap/integer-mult-bounds/pull/7969): Exclude two retimed chart-564 ingress replacements preserving the fixed first readers (source archive).
+- **Chris R (@Clear1nsight)** — [#7970](https://github.com/CrocSwap/integer-mult-bounds/pull/7970): Reprice a two-helper basis change and nonsink terminal exchange on 679 owners (source archive).
+- **Chris R (@Clear1nsight)** — [#7971](https://github.com/CrocSwap/integer-mult-bounds/pull/7971): Classify 3,136 f22 decoder complements and lift all 744 survivors (source archive).
+- **Chris R (@Clear1nsight)** — [#7972](https://github.com/CrocSwap/integer-mult-bounds/pull/7972): Prove rank-three mask attribution through five active stages (source archive).
+- **Chris R (@Clear1nsight)** — [#7973](https://github.com/CrocSwap/integer-mult-bounds/pull/7973): Independently replay the 451-factor consumer and Round 6 P104 controls (source archive).
+- **Chris R (@Clear1nsight)** — [#7974](https://github.com/CrocSwap/integer-mult-bounds/pull/7974): Prove a sharp BIT closure bound for 457 optional owners (source archive).
+- **Chris R (@Clear1nsight)** — [#7975](https://github.com/CrocSwap/integer-mult-bounds/pull/7975): Prove six-stage rate thresholds for the finer P104 finite transfer (source archive).
+- **Chris R (@Clear1nsight)** — [#7976](https://github.com/CrocSwap/integer-mult-bounds/pull/7976): Replay mixed native orientations and split owner 411 in P104 (source archive).
+- **Chris R (@Clear1nsight)** — [#7977](https://github.com/CrocSwap/integer-mult-bounds/pull/7977): Check two changed-contact P104 braids and a partial port (source archive).
+- **Chris R (@Clear1nsight)** — [#7978](https://github.com/CrocSwap/integer-mult-bounds/pull/7978): Exclude single coded repairs after two or three BIT omissions (source archive).
+- **Chris R (@Clear1nsight)** — [#7979](https://github.com/CrocSwap/integer-mult-bounds/pull/7979): Bound all single-port releases in the fixed BIT chart quotient (source archive).
+- **Chris R (@Clear1nsight)** — [#7980](https://github.com/CrocSwap/integer-mult-bounds/pull/7980): Check zero-grade chart moves and expose empty-helper compiler failures (source archive).
+- **Ali Romman (@aliromman)** — [#7981](https://github.com/CrocSwap/integer-mult-bounds/pull/7981): Remove the full native matrix bank and reduce complete multiplier storage over 3,500-fold (source archive).
+- **Chris R (@Clear1nsight)** — [#7982](https://github.com/CrocSwap/integer-mult-bounds/pull/7982): Exclude two cheaper BIT sink receipts after fixed-slot paired pulses (source archive).
+- **Chris R (@Clear1nsight)** — [#7983](https://github.com/CrocSwap/integer-mult-bounds/pull/7983): Prove the global anchored BIT regrading bound (source archive).
+- **Chris R (@Clear1nsight)** — [#7984](https://github.com/CrocSwap/integer-mult-bounds/pull/7984): Prove the exact regrading bound on the rebuilt 677-owner BIT graph (source archive).
+- **Chris R (@Clear1nsight)** — [#7985](https://github.com/CrocSwap/integer-mult-bounds/pull/7985): Bound changed BIT terminal decoders and fresh helper returns (source archive).
+- **Chris R (@Clear1nsight)** — [#7986](https://github.com/CrocSwap/integer-mult-bounds/pull/7986): Exclude 6,105 two-packet BIT deletions with recoded ingress senders (source archive).
+- **Chris R (@Clear1nsight)** — [#7987](https://github.com/CrocSwap/integer-mult-bounds/pull/7987): Price all 510 collective BIT owner-release profiles (source archive).
+- **Chris R (@Clear1nsight)** — [#7988](https://github.com/CrocSwap/integer-mult-bounds/pull/7988): Exclude three-scalar BIT repair for two lifted carriers (source archive).
+- **Chris R (@Clear1nsight)** — [#7989](https://github.com/CrocSwap/integer-mult-bounds/pull/7989): Prove sharp BIT bounds for same-chart helper specialization (source archive).
+- **Chris R (@Clear1nsight)** — [#7990](https://github.com/CrocSwap/integer-mult-bounds/pull/7990): Bound priced P104 contact re-pairings across two stages (source archive).
+- **Chris R (@Clear1nsight)** — [#7991](https://github.com/CrocSwap/integer-mult-bounds/pull/7991): Check funded intermediate-chart splits of the BIT word (source archive).
+- **Chris R (@Clear1nsight)** — [#7992](https://github.com/CrocSwap/integer-mult-bounds/pull/7992): Exclude funded scalar recoding after one to three BIT omissions (source archive).
+- **Chris R (@Clear1nsight)** — [#7993](https://github.com/CrocSwap/integer-mult-bounds/pull/7993): Derive and check a causal three-send BIT rewrite solver (source archive).
+- **Chris R (@Clear1nsight)** — [#7994](https://github.com/CrocSwap/integer-mult-bounds/pull/7994): Prove exact first-reader stock limits for BIT receipt replacement (source archive).
+- **Chris R (@Clear1nsight)** — [#7995](https://github.com/CrocSwap/integer-mult-bounds/pull/7995): Exclude two funded chart-388 BIT bypasses with seven mutable sends (source archive).
+- **Chris R (@Clear1nsight)** — [#7996](https://github.com/CrocSwap/integer-mult-bounds/pull/7996): Exclude 851,968 coupled earlier-sender branches for the 2418 BIT seed (source archive).
+- **Chris R (@Clear1nsight)** — [#7997](https://github.com/CrocSwap/integer-mult-bounds/pull/7997): Bound new independent BIT owners and replay a 681-owner control (source archive).
+- **Chris R (@Clear1nsight)** — [#7998](https://github.com/CrocSwap/integer-mult-bounds/pull/7998): Price a conditional mixed supplier and obstruct its rank-two adapter (source archive).
+- **Chris R (@Clear1nsight)** — [#7999](https://github.com/CrocSwap/integer-mult-bounds/pull/7999): Prove a chart-388 obstruction with all twelve exterior sends mutable (source archive).
+- **Chris R (@Clear1nsight)** — [#8000](https://github.com/CrocSwap/integer-mult-bounds/pull/8000): Prove whole-word BIT scalar cuts and least-price island repairs (source archive).
+- **Chris R (@Clear1nsight)** — [#8001](https://github.com/CrocSwap/integer-mult-bounds/pull/8001): Check paid adjoint island retargets and their causal limits (source archive).
+- **Chris R (@Clear1nsight)** — [#8002](https://github.com/CrocSwap/integer-mult-bounds/pull/8002): Exclude funded single and disjoint double BIT endpoint exchanges (source archive).
+- **Chris R (@Clear1nsight)** — [#8003](https://github.com/CrocSwap/integer-mult-bounds/pull/8003): Determine addresswise complex-to-BIT adapter call counts (source archive).
+- **Chris R (@Clear1nsight)** — [#8004](https://github.com/CrocSwap/integer-mult-bounds/pull/8004): Replay the packet-3410 bypass and bound funded owner restoration (source archive).
+- **Chris R (@Clear1nsight)** — [#8005](https://github.com/CrocSwap/integer-mult-bounds/pull/8005): Prove exact P104 BIT receipt prices with free original history (source archive).
+- **Chris R (@Clear1nsight)** — [#8006](https://github.com/CrocSwap/integer-mult-bounds/pull/8006): Replay chart-268 BIT repairs and prove their missing information (source archive).
+- **Chris R (@Clear1nsight)** — [#8007](https://github.com/CrocSwap/integer-mult-bounds/pull/8007): Price early BIT feedback for all 63 old packet-3410 readers (source archive).
+- **Chris R (@Clear1nsight)** — [#8008](https://github.com/CrocSwap/integer-mult-bounds/pull/8008): Classify the funded chart-268 contact topologies (source archive).
+- **Chris R (@Clear1nsight)** — [#8009](https://github.com/CrocSwap/integer-mult-bounds/pull/8009): Restore the five chart-268 exit values with an earlier paid return (source archive).
+- **Chris R (@Clear1nsight)** — [#8010](https://github.com/CrocSwap/integer-mult-bounds/pull/8010): Separate the chart-421 return from the old owner-203 demand (source archive).
