@@ -5979,3 +5979,109 @@ Source archives preserve contributor attribution; scientific review remains open
 - **Nick Petalas (@petalas)** — [#7197](https://github.com/CrocSwap/integer-mult-bounds/pull/7197): Prove the sharp five-translation minimum for a two-target switch (no κ) (source archive).
 - **Nick Petalas (@petalas)** — [#7198](https://github.com/CrocSwap/integer-mult-bounds/pull/7198): Prove exact minimum persistent stock for query streams (no κ) (source archive).
 - **Nick Petalas (@petalas)** — common CI-sync repair carried by 66 branches in this chunk (commit 47bcd9da8: docs/ci-verification.md and the historical-selected-replay-gap verifier), reviewed once as tooling.
+
+## Queue intake, 29 November 2026 (chunk C)
+
+Source archives preserve contributor attribution; scientific review remains open.
+
+- **Nick Petalas (@petalas)** — [#7199](https://github.com/CrocSwap/integer-mult-bounds/pull/7199): Sharpen prime-power cyclotomic gap exponents (no κ) (source archive).
+- **ToikY (@ToikY)** — [#7200](https://github.com/CrocSwap/integer-mult-bounds/pull/7200): Exclude cached strict-prefix BIT donors (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7201](https://github.com/CrocSwap/integer-mult-bounds/pull/7201): Bound paired BIT volume across cover labels (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7202](https://github.com/CrocSwap/integer-mult-bounds/pull/7202): Bound BIT middle-bank volume by cover orbit (0% κ change) (source archive).
+- **Nick Petalas (@petalas)** — [#7203](https://github.com/CrocSwap/integer-mult-bounds/pull/7203): Prove the unique pair of active feedback operators (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7204](https://github.com/CrocSwap/integer-mult-bounds/pull/7204): Prove the exact four-source uniform clean-row tariff (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7205](https://github.com/CrocSwap/integer-mult-bounds/pull/7205): Prove the first central Schur state collision at pivot size four (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7206](https://github.com/CrocSwap/integer-mult-bounds/pull/7206): Realize the exact 140-call two-source GF(8) connector (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7207](https://github.com/CrocSwap/integer-mult-bounds/pull/7207): Prove fixed common bases cannot improve idle coalescing (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7208](https://github.com/CrocSwap/integer-mult-bounds/pull/7208): Prove the sharp fixed-line Whitehead crossing floor (no κ) (source archive).
+- **ToikY (@ToikY)** — [#7209](https://github.com/CrocSwap/integer-mult-bounds/pull/7209): Bound BIT main-terminal transfer stock (0% κ change) (source archive).
+- **Nick Petalas (@petalas)** — [#7210](https://github.com/CrocSwap/integer-mult-bounds/pull/7210): Certify a filled three-dimensional mode shadow with 103,333 points (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7211](https://github.com/CrocSwap/integer-mult-bounds/pull/7211): Lower rounded-MOVE component width to h+2ceil(rf/2)+1 (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7212](https://github.com/CrocSwap/integer-mult-bounds/pull/7212): Construct sharp balanced rank-one recovery cycles (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7213](https://github.com/CrocSwap/integer-mult-bounds/pull/7213): Prove exact diagonal rank cost for every group and field (no κ) (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7214](https://github.com/CrocSwap/integer-mult-bounds/pull/7214): Record a length-7 support witness for three old signed frames. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7215](https://github.com/CrocSwap/integer-mult-bounds/pull/7215): Classify constant insertions after stage-0 E_22 and stage-1 E_11. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7216](https://github.com/CrocSwap/integer-mult-bounds/pull/7216): Prove the one-way Y-exit move is not a retained endpoint. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7217](https://github.com/CrocSwap/integer-mult-bounds/pull/7217): Classify the c=5 adjacent centre on sum 43. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7218](https://github.com/CrocSwap/integer-mult-bounds/pull/7218): Exhibit an irreducible weight-1 no-edge pool of image dimension 4. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7219](https://github.com/CrocSwap/integer-mult-bounds/pull/7219): Prove no retained warp opcode in the #7102 alphabet changes dimension. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7220](https://github.com/CrocSwap/integer-mult-bounds/pull/7220): Exhibit a transposition that cancels the after-stage-0 leaf block. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7221](https://github.com/CrocSwap/integer-mult-bounds/pull/7221): Show two dimension-6 no-edge pools outside the three printed coordina… (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7222](https://github.com/CrocSwap/integer-mult-bounds/pull/7222): Prove no insertion beside the non-idempotent factor N has coefficient I. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7223](https://github.com/CrocSwap/integer-mult-bounds/pull/7223): Classify the 296 middle factors after rows (1, 1, 0, 0). (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7224](https://github.com/CrocSwap/integer-mult-bounds/pull/7224): Count intermediate carries of the frame-506 inverse elimination (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7225](https://github.com/CrocSwap/integer-mult-bounds/pull/7225): Record that weight-3 at (0, 3) coexists with (0, 9) on the T2 window. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7226](https://github.com/CrocSwap/integer-mult-bounds/pull/7226): Inventory the other 61 masks on the #7041 block word. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7227](https://github.com/CrocSwap/integer-mult-bounds/pull/7227): Record that the (1, 14) shape (7, 6, 1, 1, 0, 0) forces a 12 at (18, … (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7228](https://github.com/CrocSwap/integer-mult-bounds/pull/7228): Prove the g=13 two-prefix leaf block is still (D0+1) B. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7229](https://github.com/CrocSwap/integer-mult-bounds/pull/7229): Prove no D-exponent (0,1) correction clears the sharp x1 column. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7230](https://github.com/CrocSwap/integer-mult-bounds/pull/7230): Record that a different-mask c=7 pair has weight-3 cover 3 or 4. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7231](https://github.com/CrocSwap/integer-mult-bounds/pull/7231): Record the characteristic polynomial of one exhibited 12-dimensional … (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7232](https://github.com/CrocSwap/integer-mult-bounds/pull/7232): Prove two constant thin maps miss one g=5 paired-star word at q=1. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7233](https://github.com/CrocSwap/integer-mult-bounds/pull/7233): Prove leaf-to-core blocks raise the every-stage thin-rank bound to 2q… (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7234](https://github.com/CrocSwap/integer-mult-bounds/pull/7234): Record that a second missing edge does not save a dirty one-move G20 … (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7235](https://github.com/CrocSwap/integer-mult-bounds/pull/7235): Prove excluded clique X0 has Boolean host charge exactly 7 (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7236](https://github.com/CrocSwap/integer-mult-bounds/pull/7236): Prove the six-call orbit O5 is character-excluded. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7237](https://github.com/CrocSwap/integer-mult-bounds/pull/7237): Exhibit an irreducible no-edge image of dimension 7 at pattern dimens… (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7238](https://github.com/CrocSwap/integer-mult-bounds/pull/7238): Record that two moved corrections do not emit on length-7 G20 intervals. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7239](https://github.com/CrocSwap/integer-mult-bounds/pull/7239): Prove rational 2I splittings fail the length-6 character count (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7240](https://github.com/CrocSwap/integer-mult-bounds/pull/7240): Cursor/two rank q same gap cb2d (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7241](https://github.com/CrocSwap/integer-mult-bounds/pull/7241): Prove integral four-odd-c labels miss length-6 support. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7242](https://github.com/CrocSwap/integer-mult-bounds/pull/7242): Show that the weight-2 family plus the weight-6 mask admits no legal … (source archive).
+- **ToikY (@ToikY)** — [#7243](https://github.com/CrocSwap/integer-mult-bounds/pull/7243): Bound existing-paid complex cross-chart split stock (0% κ change) (source archive).
+- **Chris R (@Clear1nsight)** — [#7244](https://github.com/CrocSwap/integer-mult-bounds/pull/7244): Propose conditional κ 0.003645372367832 from two funded cuts (source archive).
+- **ToikY (@ToikY)** — [#7245](https://github.com/CrocSwap/integer-mult-bounds/pull/7245): Bound fixed-output complex child consolidation (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7246](https://github.com/CrocSwap/integer-mult-bounds/pull/7246): Bound finite monomial decoder stock on #7244 (0% κ change) (source archive).
+- **Nick Petalas (@petalas)** — [#7247](https://github.com/CrocSwap/integer-mult-bounds/pull/7247): Prove the exact rounded tensor-image block minimum (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7248](https://github.com/CrocSwap/integer-mult-bounds/pull/7248): Prove four independent full guards beat their product over every field (source archive).
+- **Nick Petalas (@petalas)** — [#7249](https://github.com/CrocSwap/integer-mult-bounds/pull/7249): Prove the sharp rectangular native-fusion approximation floor (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7250](https://github.com/CrocSwap/integer-mult-bounds/pull/7250): Prove exact sparse tensor-annihilator coefficient valuations (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7251](https://github.com/CrocSwap/integer-mult-bounds/pull/7251): Prove sharp mixed-width CRT active-row extrema (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7252](https://github.com/CrocSwap/integer-mult-bounds/pull/7252): Prove exact square-zero tensor determinant images (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7253](https://github.com/CrocSwap/integer-mult-bounds/pull/7253): Prove the smallest two-pass width-budget obstruction (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7254](https://github.com/CrocSwap/integer-mult-bounds/pull/7254): Construct polynomial two-capacity sampling without prescribed images (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7255](https://github.com/CrocSwap/integer-mult-bounds/pull/7255): Prove the exact full forward carried-frame optimum (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7256](https://github.com/CrocSwap/integer-mult-bounds/pull/7256): Prove a sharp dense-bypass rank floor for Gaussian fusion (no κ) (source archive).
+- **Chris R (@Clear1nsight)** — [#7257](https://github.com/CrocSwap/integer-mult-bounds/pull/7257): Pin the historical selected replay to its inspected commit (reviewed tooling).
+- **ToikY (@ToikY)** — [#7258](https://github.com/CrocSwap/integer-mult-bounds/pull/7258): Bound endpoint-preserving BIT terminal stock (0% κ change) (source archive).
+- **Chris R (@Clear1nsight)** — [#7259](https://github.com/CrocSwap/integer-mult-bounds/pull/7259): Archive fixed-output validation of #7244 (source archive).
+- **ToikY (@ToikY)** — [#7260](https://github.com/CrocSwap/integer-mult-bounds/pull/7260): Bound altered BIT terminal donor stock and split charges (0% κ change) (source archive).
+- **Nick Petalas (@petalas)** — [#7261](https://github.com/CrocSwap/integer-mult-bounds/pull/7261): Prove sharp bounded-reserve contraction for two types (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7262](https://github.com/CrocSwap/integer-mult-bounds/pull/7262): Prove exact four-versus-five rank-three completion (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7263](https://github.com/CrocSwap/integer-mult-bounds/pull/7263): Attain exact factor-one Stein bounds with at most 2r terms (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7264](https://github.com/CrocSwap/integer-mult-bounds/pull/7264): Prove sharp two-for-one terminal rank capacity (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7265](https://github.com/CrocSwap/integer-mult-bounds/pull/7265): Prove sharp twelve-ADD single-insertion cost for four Boolean demands (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7266](https://github.com/CrocSwap/integer-mult-bounds/pull/7266): Exclude rank 15 in the fixed P120 quadratic space (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7267](https://github.com/CrocSwap/integer-mult-bounds/pull/7267): Relax normalized Gaussian forward accuracy by 2Gamma bits (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7268](https://github.com/CrocSwap/integer-mult-bounds/pull/7268): Reduce compact rounded-ADD residue control to linear size (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7269](https://github.com/CrocSwap/integer-mult-bounds/pull/7269): Prove exact helper capacity under odd-denominator budgets (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7270](https://github.com/CrocSwap/integer-mult-bounds/pull/7270): Encode local Frobenius automorphisms without a full table (no κ) (source archive).
+- **ToikY (@ToikY)** — [#7271](https://github.com/CrocSwap/integer-mult-bounds/pull/7271): Bound funded BIT terminal ingress stock (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7272](https://github.com/CrocSwap/integer-mult-bounds/pull/7272): Certify fixed-suffix BIT exterior injectivity (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7273](https://github.com/CrocSwap/integer-mult-bounds/pull/7273): Exclude fixed-prebirth BIT gains with late exterior correction (0% κ change) (source archive).
+- **Chris R (@Clear1nsight)** — [#7274](https://github.com/CrocSwap/integer-mult-bounds/pull/7274): Conditional κ = 0.003645473221716 (+1.00853884e-7 over #7244): shorter donor return (source archive).
+- **ToikY (@ToikY)** — [#7275](https://github.com/CrocSwap/integer-mult-bounds/pull/7275): Bound first-observer BIT corrections (0% κ change) (source archive).
+- **Dennys (@antunishdPursuit)** — [#7276](https://github.com/CrocSwap/integer-mult-bounds/pull/7276): fix: repair selected replay navigation and historical audit CI (reviewed tooling).
+- **rohanarun (@rohanarun)** — [#7277](https://github.com/CrocSwap/integer-mult-bounds/pull/7277): Conditional κ = 0.003645669928698 (+1.96706982e-7 over #7274): terminal-cut rechart (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7278](https://github.com/CrocSwap/integer-mult-bounds/pull/7278): Prove one-scale helper-462 words need at least 10 shears (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7279](https://github.com/CrocSwap/integer-mult-bounds/pull/7279): Certify the dimension-1 clean support minimum is 41 (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7280](https://github.com/CrocSwap/integer-mult-bounds/pull/7280): Prove the t=1/2 net-tax tie sits before the midpoint. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7281](https://github.com/CrocSwap/integer-mult-bounds/pull/7281): Show odd-fresh hub links give further irreducible no-edge images of d… (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7282](https://github.com/CrocSwap/integer-mult-bounds/pull/7282): Prove five weight-(2,2,2) column-column orbits and infinitude beyond … (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7283](https://github.com/CrocSwap/integer-mult-bounds/pull/7283): Prove the zero-to-D helper-split rank bill is maximized at an endpoint. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7284](https://github.com/CrocSwap/integer-mult-bounds/pull/7284): Reconcile the V02 imported-decoder receipts on one child digest. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7285](https://github.com/CrocSwap/integer-mult-bounds/pull/7285): Record opcode 1's dimension-8 images of the 112 Y exits (no κ). (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7286](https://github.com/CrocSwap/integer-mult-bounds/pull/7286): Prove the sharp n-axis monomial elimination record count. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7287](https://github.com/CrocSwap/integer-mult-bounds/pull/7287): Classify constant insertions after stage-1 E_22 and stage-2 E_11. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7288](https://github.com/CrocSwap/integer-mult-bounds/pull/7288): Record that the V02 public replay does not bind the 56 assumptions (source archive).
+- **ToikY (@ToikY)** — [#7289](https://github.com/CrocSwap/integer-mult-bounds/pull/7289): Bound balanced BIT chart retargeting (0% κ change) (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7290](https://github.com/CrocSwap/integer-mult-bounds/pull/7290): Cursor/e7 quadratic omission ranks e68a (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7291](https://github.com/CrocSwap/integer-mult-bounds/pull/7291): Prove adjacent swaps of the #7041 block word miss mask (4). (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7292](https://github.com/CrocSwap/integer-mult-bounds/pull/7292): Classify constant insertions after stage-2 E_22 and the leaf gate. (source archive).
+- **ToikY (@ToikY)** — [#7293](https://github.com/CrocSwap/integer-mult-bounds/pull/7293): Bound fixed BIT destination-chart reuse (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7294](https://github.com/CrocSwap/integer-mult-bounds/pull/7294): Bound coupled BIT chart relabeling (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7295](https://github.com/CrocSwap/integer-mult-bounds/pull/7295): Bound fixed-contact P104 idle lane capacity (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7296](https://github.com/CrocSwap/integer-mult-bounds/pull/7296): Bound one-child volume for a signed Type-B idle pair (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7297](https://github.com/CrocSwap/integer-mult-bounds/pull/7297): Bound independently relabeled P104 owned contacts (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7298](https://github.com/CrocSwap/integer-mult-bounds/pull/7298): Exclude adjacent changed-chart ADD swaps in the retained words (0% κ change) (source archive).
+- **Clear1nsight (@Clear1nsight)** — [#7257](https://github.com/CrocSwap/integer-mult-bounds/pull/7257) is the original source of the historical-snapshot verifier pin installed with the chunk B CI-sync repair.

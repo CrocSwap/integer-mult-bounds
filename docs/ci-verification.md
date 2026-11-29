@@ -6,16 +6,16 @@ The [selected record](../certificates/selected-result.json) binds conditional
 κ = 0.00363005817 to the [application review](research/pr-intake-evidence/pr7000-application/PROOF-REVIEW.md),
 [validation receipts](research/pr-intake-evidence/pr7000-application/VALIDATION.json),
 and [explicit source closure](../certificates/frontier7000-source.json).
-`make frontier7000-verify` follows that exact-source selected replay. The review
-reuses eleven authenticated preceding executions and records seven fresh serial
-application, scalar and complete native-catalogue executions. The earlier
-monolithic timeout is retained separately and is not completed coverage.
-Consult the receipts for exact commands, source heads and limits.
+`make frontier7000-verify` authenticates that closure and runs the complete
+isolated selected replay serially. The admission review combines eleven retained
+exact-source executions with seven fresh application, scalar and native-catalogue
+executions. Consult its receipts for exact commands, source heads and limits;
+the #6030 and #5599 checkpoints below retain their historical replay details.
 
-The five inherited framework assumptions remain. No complete uniform word,
-literal multiplier execution, independent human proof or formal-kernel proof
-is asserted. Routine research submissions do not need to rerun this
-selected-family replay. The sections below preserve historical checkpoints.
+The five inherited framework assumptions remain. Neither the full uniform word
+nor a complete rounded multiplier is materialized. A source/metadata check is
+not an operator replay or a formal theorem proof. Routine research submissions
+do not need to rerun this selected-family replay.
 
 ## Historical selected-family replay: #6030
 
