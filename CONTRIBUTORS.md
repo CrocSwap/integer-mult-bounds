@@ -6085,3 +6085,108 @@ Source archives preserve contributor attribution; scientific review remains open
 - **ToikY (@ToikY)** — [#7297](https://github.com/CrocSwap/integer-mult-bounds/pull/7297): Bound independently relabeled P104 owned contacts (0% κ change) (source archive).
 - **ToikY (@ToikY)** — [#7298](https://github.com/CrocSwap/integer-mult-bounds/pull/7298): Exclude adjacent changed-chart ADD swaps in the retained words (0% κ change) (source archive).
 - **Clear1nsight (@Clear1nsight)** — [#7257](https://github.com/CrocSwap/integer-mult-bounds/pull/7257) is the original source of the historical-snapshot verifier pin installed with the chunk B CI-sync repair.
+
+## Queue intake, 29 November 2026 (chunk D)
+
+Source archives preserve contributor attribution; scientific review remains open.
+
+- **unpaidmoon (@unpaidmoon)** — [#7299](https://github.com/CrocSwap/integer-mult-bounds/pull/7299): Prove rank-dependent target-fee optima and halving tests (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7300](https://github.com/CrocSwap/integer-mult-bounds/pull/7300): Census length-28 all-ones placements of the two double sources. (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7301](https://github.com/CrocSwap/integer-mult-bounds/pull/7301): Record the F9 K_G matrix elements off the zero address (source archive).
+- **unpaidmoon (@unpaidmoon)** — [#7302](https://github.com/CrocSwap/integer-mult-bounds/pull/7302): Prove the length-28 all-ones case-II body-sumset obligation. (source archive).
+- **ToikY (@ToikY)** — [#7303](https://github.com/CrocSwap/integer-mult-bounds/pull/7303): Exclude fixed-word singleton P104 helper splits (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7304](https://github.com/CrocSwap/integer-mult-bounds/pull/7304): Exclude fixed-bank BIT productive helper splits (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7305](https://github.com/CrocSwap/integer-mult-bounds/pull/7305): Exclude arbitrary-slot single-role BIT idle fusion (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7306](https://github.com/CrocSwap/integer-mult-bounds/pull/7306): Exclude one-chart BIT retag donors (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7307](https://github.com/CrocSwap/integer-mult-bounds/pull/7307): Exclude direct deletion of paid P104 owned MOVEs (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7308](https://github.com/CrocSwap/integer-mult-bounds/pull/7308): Exclude live destination-bank reuse for P104 owned MOVEs (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7309](https://github.com/CrocSwap/integer-mult-bounds/pull/7309): Exclude fixed signed-caller QUERY and odd-idle edits (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7310](https://github.com/CrocSwap/integer-mult-bounds/pull/7310): Exclude rank-two Type A QUERY replacements (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7311](https://github.com/CrocSwap/integer-mult-bounds/pull/7311): Exclude adjacent P104 ADD/SCALE exchanges (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7312](https://github.com/CrocSwap/integer-mult-bounds/pull/7312): Bound P104 public MOVE fusion contacts (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7313](https://github.com/CrocSwap/integer-mult-bounds/pull/7313): Bound charged rank-six P104 split support (0% κ change) (source archive).
+- **Chris R (@Clear1nsight)** — [#7314](https://github.com/CrocSwap/integer-mult-bounds/pull/7314): Conditional κ = 0.003646221436446 (+5.51507748e-7 over #7277): funded helper 863 return (source archive).
+- **ToikY (@ToikY)** — [#7315](https://github.com/CrocSwap/integer-mult-bounds/pull/7315): Exclude one-slot Type B even-idle fusion (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7316](https://github.com/CrocSwap/integer-mult-bounds/pull/7316): Exclude Type A rank-137 productive root splits (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7317](https://github.com/CrocSwap/integer-mult-bounds/pull/7317): Exclude fixed-clock Type B central-phase transfers (0% κ change) (source archive).
+- **Nick Petalas (@petalas)** — [#7318](https://github.com/CrocSwap/integer-mult-bounds/pull/7318): Classify the six-source centre in every characteristic (no κ) (source archive).
+- **ToikY (@ToikY)** — [#7319](https://github.com/CrocSwap/integer-mult-bounds/pull/7319): Exclude literal P104 helper entrance raises (0% κ change) (source archive).
+- **Nick Petalas (@petalas)** — [#7320](https://github.com/CrocSwap/integer-mult-bounds/pull/7320): Price an exact three-term Gram-class design on A_3 (no kappa) (source archive).
+- **Nick Petalas (@petalas)** — [#7321](https://github.com/CrocSwap/integer-mult-bounds/pull/7321): Bound distinct adjacent pairs of a length-28 universal word (no kappa change) (source archive).
+- **Nick Petalas (@petalas)** — [#7322](https://github.com/CrocSwap/integer-mult-bounds/pull/7322): Prove the P104 weighted star program is exactly optimal at 5/6 (no κ) (source archive).
+- **ToikY (@ToikY)** — [#7323](https://github.com/CrocSwap/integer-mult-bounds/pull/7323): Exclude two simultaneous Type B phase transfers (0% κ change) (source archive).
+- **Nick Petalas (@petalas)** — [#7324](https://github.com/CrocSwap/integer-mult-bounds/pull/7324): Price one connector reset at eleven five-source queries (exact 63, no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7325](https://github.com/CrocSwap/integer-mult-bounds/pull/7325): Bound signed invoice classes by a polarized extreme (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7326](https://github.com/CrocSwap/integer-mult-bounds/pull/7326): Bound the paid-fusion moment ceiling exactly (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7327](https://github.com/CrocSwap/integer-mult-bounds/pull/7327): Exclude shared length-two S3 transposition words (no κ) (source archive).
+- **Nick Petalas (@petalas)** — [#7328](https://github.com/CrocSwap/integer-mult-bounds/pull/7328): Exclude common image or kernel lines from the diagonal pair (no κ) (source archive).
+- **ToikY (@ToikY)** — [#7329](https://github.com/CrocSwap/integer-mult-bounds/pull/7329): Exclude fixed-chart P104 ADD contractions (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7330](https://github.com/CrocSwap/integer-mult-bounds/pull/7330): Exclude funded P104 first-read entrance raises (0% κ change) (source archive).
+- **Nick Petalas (@petalas)** — [#7331](https://github.com/CrocSwap/integer-mult-bounds/pull/7331): Prove one crossing path keeps the proper-terminal rank-bill maximum and four break it (no κ) (source archive).
+- **ToikY (@ToikY)** — [#7332](https://github.com/CrocSwap/integer-mult-bounds/pull/7332): Exclude fixed-paid P104 chart-240 rank-four splits (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7333](https://github.com/CrocSwap/integer-mult-bounds/pull/7333): Exclude guarded P104 owned-capture deletions (0% κ change) (source archive).
+- **Chris R (@Clear1nsight)** — [#7334](https://github.com/CrocSwap/integer-mult-bounds/pull/7334): Conditional κ = 0.00364665195644: fuse helper 319’s paid lifts (source archive).
+- **ToikY (@ToikY)** — [#7335](https://github.com/CrocSwap/integer-mult-bounds/pull/7335): Exclude funded P104 donor fusion (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7336](https://github.com/CrocSwap/integer-mult-bounds/pull/7336): Exclude funded P104 donor source banks (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7337](https://github.com/CrocSwap/integer-mult-bounds/pull/7337): Exclude mixed P104 four-MOVE recharts (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7338](https://github.com/CrocSwap/integer-mult-bounds/pull/7338): Exclude compensated P104 fusion readouts (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7339](https://github.com/CrocSwap/integer-mult-bounds/pull/7339): Exclude retimed P104 chart-207 splits (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7340](https://github.com/CrocSwap/integer-mult-bounds/pull/7340): Exclude P104 multiple-low fusion banks (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7341](https://github.com/CrocSwap/integer-mult-bounds/pull/7341): Exclude Type A QUERY cache pairs (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7342](https://github.com/CrocSwap/integer-mult-bounds/pull/7342): Certify a fixed-cut Type A QUERY pair correction (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7343](https://github.com/CrocSwap/integer-mult-bounds/pull/7343): Exclude paired Type A QUERY demotions into a rank-two J host (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7344](https://github.com/CrocSwap/integer-mult-bounds/pull/7344): Exclude retained Type A J phase-response top-ups (0% κ change) (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7345](https://github.com/CrocSwap/integer-mult-bounds/pull/7345): Generate exact chronological compiler library tables with product aggregation and explicit binary and tape cost bounds (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7346](https://github.com/CrocSwap/integer-mult-bounds/pull/7346): Construct exact Pascal occurrence and owner addresses without materializing compiler classes (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7347](https://github.com/CrocSwap/integer-mult-bounds/pull/7347): Index every replicated compiler source row using polynomially many chronological states (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7348](https://github.com/CrocSwap/integer-mult-bounds/pull/7348): Map every source row to its whole complement invocation and child input slot without expanding replicas (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7349](https://github.com/CrocSwap/integer-mult-bounds/pull/7349): Generate the selected rank-one recursion on fixed tapes with paid cutoff comparison and two-sided remainder hooks (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7350](https://github.com/CrocSwap/integer-mult-bounds/pull/7350): Construct the selected complex stopping cutoff from Gamma headers with paid unary arithmetic and preserved caller tapes (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7351](https://github.com/CrocSwap/integer-mult-bounds/pull/7351): Execute the complete balanced CRT address-state endpoint from encoded source with a paid 79-role commit lifecycle (no new kappa) (source archive).
+- **Jerry Jiaheng Chen (@CubeJerry)** — [#7352](https://github.com/CrocSwap/integer-mult-bounds/pull/7352): Drive the padded balanced CRT inverse from encoded source and retain all 79 role histories across precision changes (source archive).
+- **ToikY (@ToikY)** — [#7353](https://github.com/CrocSwap/integer-mult-bounds/pull/7353): Exclude fixed-paid P104 chart-1089 splits (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7354](https://github.com/CrocSwap/integer-mult-bounds/pull/7354): Exclude fixed owned MOVE chronology contractions (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7355](https://github.com/CrocSwap/integer-mult-bounds/pull/7355): Exclude same-chart donor-span replacements for owned ADDs (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7356](https://github.com/CrocSwap/integer-mult-bounds/pull/7356): Exclude three and four simultaneous Type B phase transfers (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7357](https://github.com/CrocSwap/integer-mult-bounds/pull/7357): Exclude fixed-clock Type B odd/even idle fusions (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7358](https://github.com/CrocSwap/integer-mult-bounds/pull/7358): Exclude inherited P104 public four-MOVE recharts (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7359](https://github.com/CrocSwap/integer-mult-bounds/pull/7359): Bound fixed-paid P104 rank-four and rank-five banks (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7360](https://github.com/CrocSwap/integer-mult-bounds/pull/7360): Exclude fixed-clock Type B same-mask idle squares (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7361](https://github.com/CrocSwap/integer-mult-bounds/pull/7361): Exclude inherited P104 multi-ADD public recharts (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7362](https://github.com/CrocSwap/integer-mult-bounds/pull/7362): Exclude funded P104 rank-two virtual cuts (0% κ change) (source archive).
+- **ToikY (@ToikY)** — [#7363](https://github.com/CrocSwap/integer-mult-bounds/pull/7363): Conditional κ = 0.00364665195644 (0% over #7334): bound fixed-paid rank-eight chart-245 banks (source archive).
+- **ToikY (@ToikY)** — [#7364](https://github.com/CrocSwap/integer-mult-bounds/pull/7364): Conditional κ = 0.00364665195644 (0% over #7334): exclude empty retimed rank-two banks (source archive).
+- **ToikY (@ToikY)** — [#7365](https://github.com/CrocSwap/integer-mult-bounds/pull/7365): Conditional κ = 0.00364665195644 (0% over #7334): bound changed-public MOVE contractions (source archive).
+- **ToikY (@ToikY)** — [#7366](https://github.com/CrocSwap/integer-mult-bounds/pull/7366): Conditional κ = 0.00364665195644 (0% over #7334): bound original-source retiming and late public donors (source archive).
+- **ToikY (@ToikY)** — [#7367](https://github.com/CrocSwap/integer-mult-bounds/pull/7367): Bound fixed-paid rank-seven prefix banks (source archive).
+- **ToikY (@ToikY)** — [#7368](https://github.com/CrocSwap/integer-mult-bounds/pull/7368): Bound source-side retiming and crossed reads (source archive).
+- **ToikY (@ToikY)** — [#7369](https://github.com/CrocSwap/integer-mult-bounds/pull/7369): Exclude shared midpoint recharts on changed P104 helper paths (source archive).
+- **ToikY (@ToikY)** — [#7370](https://github.com/CrocSwap/integer-mult-bounds/pull/7370): Check rank-five P104 split catalogue and selected prefix banks (source archive).
+- **ToikY (@ToikY)** — [#7371](https://github.com/CrocSwap/integer-mult-bounds/pull/7371): Exclude fixed-peer two-ADD P104 retiming windows (source archive).
+- **ToikY (@ToikY)** — [#7372](https://github.com/CrocSwap/integer-mult-bounds/pull/7372): Exclude fixed-clock source synthesis in paired P104 donor banks (source archive).
+- **ToikY (@ToikY)** — [#7373](https://github.com/CrocSwap/integer-mult-bounds/pull/7373): Exclude fixed-paid rank-five P104 prefix banks on chart 3→238 (source archive).
+- **Chris R (@Clear1nsight)** — [#7374](https://github.com/CrocSwap/integer-mult-bounds/pull/7374): No κ gain: close the 29 remaining fixed-paid P104 rank-eight cuts (source archive).
+- **ToikY (@ToikY)** — [#7375](https://github.com/CrocSwap/integer-mult-bounds/pull/7375): Exclude fixed-paid rank-five P104 prefix banks on chart 3→233 (source archive).
+- **ToikY (@ToikY)** — [#7376](https://github.com/CrocSwap/integer-mult-bounds/pull/7376): Exclude shared P104 banks funded by two paid subdivisions (source archive).
+- **ToikY (@ToikY)** — [#7377](https://github.com/CrocSwap/integer-mult-bounds/pull/7377): Bound the common coframe for two chart-32 P104 exchange triads (source archive).
+- **ToikY (@ToikY)** — [#7378](https://github.com/CrocSwap/integer-mult-bounds/pull/7378): Exclude two fixed endpoint banks for the owned P104 write aggregate (source archive).
+- **Chris R (@Clear1nsight)** — [#7379](https://github.com/CrocSwap/integer-mult-bounds/pull/7379): Price restored fixed-port connectors at 67 operations (no κ) (source archive).
+- **ToikY (@ToikY)** — [#7380](https://github.com/CrocSwap/integer-mult-bounds/pull/7380): Exclude fixed-clock simultaneous Type B signed idle unions (source archive).
+- **ToikY (@ToikY)** — [#7381](https://github.com/CrocSwap/integer-mult-bounds/pull/7381): Bound stationary chart-242 temporal corrections (source archive).
+- **ToikY (@ToikY)** — [#7382](https://github.com/CrocSwap/integer-mult-bounds/pull/7382): Bound chart-118 pivot635 pairing under the fixed paid itinerary (source archive).
+- **ToikY (@ToikY)** — [#7383](https://github.com/CrocSwap/integer-mult-bounds/pull/7383): Bound fixed-partner two-ADD retiming across three public MOVEs (source archive).
+- **ToikY (@ToikY)** — [#7384](https://github.com/CrocSwap/integer-mult-bounds/pull/7384): Exclude public donor aggregates for P104 role 532 (source archive).
+- **ToikY (@ToikY)** — [#7385](https://github.com/CrocSwap/integer-mult-bounds/pull/7385): Exclude fixed-paid rank-five singleton prefix banks (source archive).
+- **ToikY (@ToikY)** — [#7386](https://github.com/CrocSwap/integer-mult-bounds/pull/7386): Bound chart-207 terminal helper retargets (source archive).
+- **ToikY (@ToikY)** — [#7387](https://github.com/CrocSwap/integer-mult-bounds/pull/7387): Bound owned MOVE reconstruction at first use and after private writes (source archive).
+- **Chris R (@Clear1nsight)** — [#7388](https://github.com/CrocSwap/integer-mult-bounds/pull/7388): Route one marked CRT payload fiber from encoded source (source archive).
+- **ToikY (@ToikY)** — [#7389](https://github.com/CrocSwap/integer-mult-bounds/pull/7389): Exclude zero initialization at one or two owned MOVEs (source archive).
+- **Chris R (@Clear1nsight)** — [#7390](https://github.com/CrocSwap/integer-mult-bounds/pull/7390): Fuse two encoded CRT payload sorts into one (source archive).
+- **ToikY (@ToikY)** — [#7391](https://github.com/CrocSwap/integer-mult-bounds/pull/7391): Bound fixed-paid P104 endpoint exchanges for role 1481 (source archive).
+- **ToikY (@ToikY)** — [#7392](https://github.com/CrocSwap/integer-mult-bounds/pull/7392): Bound paid carrier loans for owned lifts (source archive).
+- **ToikY (@ToikY)** — [#7393](https://github.com/CrocSwap/integer-mult-bounds/pull/7393): Bound temporal outer banks for the owned write aggregate (source archive).
+- **ToikY (@ToikY)** — [#7394](https://github.com/CrocSwap/integer-mult-bounds/pull/7394): Exclude distinct-mask Type B odd-idle unions (source archive).
+- **ToikY (@ToikY)** — [#7395](https://github.com/CrocSwap/integer-mult-bounds/pull/7395): Bound role-1454 three-row P104 endpoint exchanges (source archive).
+- **ToikY (@ToikY)** — [#7396](https://github.com/CrocSwap/integer-mult-bounds/pull/7396): Bound quiet terminal lifts of productive public helpers (source archive).
+- **ToikY (@ToikY)** — [#7397](https://github.com/CrocSwap/integer-mult-bounds/pull/7397): Bound fixed Type B two-return providers (source archive).
+- **ToikY (@ToikY)** — [#7398](https://github.com/CrocSwap/integer-mult-bounds/pull/7398): Bound fixed-paid Type A rank-17 root splits at two caller windows (source archive).
