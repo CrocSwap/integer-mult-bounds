@@ -157,7 +157,7 @@ Run from the repository root with CPython 3.12 and the standard library.
 
 ```sh
 python3.12 -IB scripts/research_package.py --package research/packed-masked-transposition
-python3.12 -IB scripts/check_research_commit.py --package research/packed-masked-transposition --check-source-history
+python3.12 -B scripts/check_research_commit.py --package research/packed-masked-transposition --check-source-history
 python3.12 -W error -IB research/packed-masked-transposition/verify.py
 ```
 
