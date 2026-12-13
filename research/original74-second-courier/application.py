@@ -11,6 +11,7 @@ import runpy
 import shutil
 import sys
 import subprocess
+import os
 
 HERE = Path(__file__).resolve().parent
 PARENT = HERE.parent / 'original74-deep46-chart373'
@@ -147,7 +148,9 @@ def verify(stage, work):
         prepare(work)
         app = work/'application'
         driver = app/'producer54/validation_native/grid.py'
-        subprocess.run([sys.executable, '-I', '-B', str(driver)], cwd=app, check=True)
+        isolated = app/'isolated'
+        subprocess.run([sys.executable, '-I', '-B', '-X', 'pycache_prefix=' + str(isolated/'pycache'),
+                        str(driver)], cwd=app, env=dict(os.environ, TMPDIR=str(isolated)), check=True)
         receipt = driver.with_name('GRID.json')
         custody = read(work/'CUSTODY.json')
         custody['prepared'][str(receipt.relative_to(app))] = digest(receipt)
