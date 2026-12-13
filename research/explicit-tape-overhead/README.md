@@ -18,6 +18,8 @@ The proof builds on [OpenAI's November 24 development](https://github.com/openai
 
 Put $x=\log(1+\log n)$. Dividing the logarithm of the extra factor by $x$ gives $C(\log x)^{1/3}/x^{1/6}$, which tends to zero. In particular, for every fixed $\varepsilon>0$ the ratio to $n(1+\log n)^{1/2+\varepsilon}$ tends to zero. This compares upper bounds only. The result leaves the exact square-root endpoint open.
 
+[PR #8102](https://github.com/CrocSwap/integer-mult-bounds/pull/8102) applies the fixed-exponent guarantee. [CubeJerry's PR #8103](https://github.com/CrocSwap/integer-mult-bounds/pull/8103) gives a stronger written estimate with logarithmic overhead $O(x^{2/3}(\log x)^{1/3})$. Its author describes the full multiplier argument as a written proof. The contribution here is an end-to-end Lean theorem at the weaker $5/6$ rate.
+
 The formalization constructs tape procedures for address interchange and Walsh transforms and accounts for the costs of the recursive calls, rounding and storage. It derives the uniform comparator statement from the explicit theorem. The proof is independent of the selected fixed-$\kappa$ certificate in this repository.
 
 ## Reproduction
