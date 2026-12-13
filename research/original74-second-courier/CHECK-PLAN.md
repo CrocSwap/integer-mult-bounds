@@ -1,0 +1,9 @@
+# Independent verification plan
+
+Use the two frozen words, the supplied #7113 caller and its original signed invoice. Record their hashes. Use standard-library CPython 3.12 with assertions enabled. The coordinator runs the verifier.
+
+1. Confirm the schema and compare all non-program fields, including public initial and return charts, live ports, hosted data and ownership bounds. Align the edits from the two streams and compare their shared instructions.
+2. Check chart transitions and field lifetimes throughout both words. Derive ranks by exact binary elimination on the supplied frame generators. Derive paid rank bins from the legal MOVE transitions, accounting for increases and decreases in the respective original and candidate streams. Verify unchanged caller targets and preserve the signed rank delta in full.
+3. Prove exact public row equality for arbitrary inputs. Use the common prefix and suffix and propagate the differences across the changed interval. Where a common-prefix relationship is necessary, derive it from the prefix. Audit the first common read of each changed value and its return, including a public return used as the first exterior observation. Compare every private read, COPY and erased value with ownership in force. Certify the changed path in reverse by composing elementary transposes and checking the corresponding exact identities.
+4. Add negative checks that change the action while preserving the derived price and that omit a real debit while retaining the action. Require rejection for the intended reason.
+5. Establish the direction at the supplied original crossing with a rigorous bound and a monotonicity argument. Separate the independently derived word delta from residual caller charges carried from the supplied invoice. Keep absolute signed accounting, physical forward and adjoint columns including phase, precision, fixed tape and compiler checks outstanding for the coordinator's registered application.
