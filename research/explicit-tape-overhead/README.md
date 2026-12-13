@@ -35,8 +35,8 @@ lake env lean Submission.lean
 
 The package pins Lean 4.34.1. Inspect `intmult/SharpSpec.lean` for the quantifiers and `intmult/SharpRate.lean` for the time envelope. In `Submission.lean`, `Race.bound` and `sharp_bound` state the explicit result, and `uniform_bound` states the comparison theorem. The local axiom reports for all three list only `propext`, `Classical.choice` and `Quot.sound`.
 
-## Open questions
+## Independent verification
 
-Independent review of the statement and reproduction on the pinned source are welcome. A next mathematical question is whether the overhead can be reduced further. One place to start is the width-dependent cost estimate in `SharpRate.lean` and the bounds on the recursive work that it must absorb.
+Please check the machine specification against the reference and reproduce the three axiom reports from the pinned source.
 
 The research and Lean formalization used substantial AI assistance.
