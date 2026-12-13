@@ -242,3 +242,48 @@ def adapt(text, candidate_sha):
     change('native=N,courier_operand_versions=', """native=N,second_courier_status='PASS_SHARED_STOP_ON_7848_NATIVE',parent_7848_canonical_sha256='"""+PARENT+"""',second_courier_native_paid_delta=COURIER_FEE,second_courier_operands=second_operands,original_7848_operand_clocks=len(immediate_owned),original_7848_clear_rows=len(immediate_forward[2]),courier_operand_versions=""")
     compile(text,'<shared-stop native application>','exec')
     return text
+
+
+def split_native(text):
+    """Run the unchanged grid and its dependent fault checks in a separate process."""
+    def offset(anchor):
+        assert text.count(anchor) == 1, anchor
+        return text.index(anchor)
+
+    start = offset('        oldN,peerN,baselineN,N=map(')
+    grid = offset('        derived,_=derive(new)')
+    caller = offset("        caller_path=rank9/'dyadic/CALLER.json'")
+    controls = offset('        controls=support.negatives(')
+    later = offset('        for name,event in(')
+    assert start < grid < caller < controls < later
+    first = text[:start] + text[grid:caller] + text[controls:later] + """
+        need(all(controls.values()), 'Grid and route controls')
+        return normalized(dict(word=EXPECTED, grid=grid, derived=derived, controls=controls,
+            second_operands=second_operands, courier_versions=courier_versions,
+            forward=forward_receipt, patches=PATCHES,
+            counts=[len(immediate_owned),len(immediate_forward[2]),len(prior_owned),
+                    len(prior_forward[2]),len(protected),len(base_forward[2])]))
+
+if __name__=='__main__':
+    STARTED=time.time()
+    (HERE/'GRID.json').write_text(json.dumps(run(), sort_keys=True))
+    print('PASS_SHARED_STOP_GRID_CONTROLS',flush=True)
+"""
+    join = """
+        part=read(HERE/'GRID.json')
+        need(part['word']==EXPECTED and part['patches'][:-1]==PATCHES, 'Same word and adapters')
+        PATCHES.append(part['patches'][-1])
+        grid,derived,forward_receipt=part['grid'],part['derived'],part['forward']
+        second_operands,courier_versions=part['second_operands'],part['courier_versions']
+        controls=part['controls']
+"""
+    tail = text[later:]
+    for index, expr in enumerate(('immediate_owned','immediate_forward[2]','prior_owned',
+                                  'prior_forward[2]','protected','base_forward[2]')):
+        key = 'len(' + expr + ')'
+        assert tail.count(key) == 1
+        tail = tail.replace(key, "part['counts'][%d]" % index)
+    second = text[:grid] + join + text[caller:controls] + tail
+    for script in (first, second):
+        compile(script, '<split native>', 'exec')
+    return first, second

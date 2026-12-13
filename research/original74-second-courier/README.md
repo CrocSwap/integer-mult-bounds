@@ -31,7 +31,9 @@ python3.12 -I -B scripts/research_package.py --package research/original74-secon
 python3.12 -I -B scripts/research_package.py --package research/original74-second-courier
 ```
 
-The registered driver regenerates the word, runs independent replacement and full-invoice checks, and performs a fresh physical and signed application with a private handoff between stages. [VERIFY.json](VERIFY.json) lists the four commands. [SOURCES.json](SOURCES.json) pins the parent package as live inputs. [AUTH.json](receipts/AUTH.json) records historical evidence and [FREEZE.json](receipts/FREEZE.json) identifies the immutable verifier inputs. The clean run compares regenerated payloads, including the full [native](receipts/native-science.json) and [signed](receipts/signed-science.json) receipts. Scratch data is removed after successful completion.
+The first hosted native replay timed out after 590 seconds. The grid and its dependent controls now run in a separate bounded command. Their fresh digest is part of native custody. Both portions must pass and the joined scientific receipts are unchanged.
+
+The registered driver regenerates the word, runs independent replacement and full-invoice checks, and performs a fresh physical and signed application with a private handoff between stages. [VERIFY.json](VERIFY.json) lists the five commands. [SOURCES.json](SOURCES.json) pins the parent package as live inputs. [AUTH.json](receipts/AUTH.json) records historical evidence and [FREEZE.json](receipts/FREEZE.json) identifies the immutable verifier inputs. The clean run compares regenerated payloads, including the full [native](receipts/native-science.json) and [signed](receipts/signed-science.json) receipts. Scratch data is removed after successful completion.
 
 ## Predecessors and limits
 

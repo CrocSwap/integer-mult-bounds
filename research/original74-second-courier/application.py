@@ -10,6 +10,7 @@ from pathlib import Path
 import runpy
 import shutil
 import sys
+import subprocess
 
 HERE = Path(__file__).resolve().parent
 PARENT = HERE.parent / 'original74-deep46-chart373'
@@ -132,14 +133,26 @@ def prepare(work):
     for path, adapt in [(app/'producer54/validation_native/run.py', lambda text: native(text,WORD)),
                          (app/'producer54/validation_signed/run.py', signed), (app/'final_application.py',final)]:
         path.write_text(adapt(path.read_text()))
+    driver = app/'producer54/validation_native/run.py'
+    first, second = runpy.run_path(str(HERE/'native.py'))['split_native'](driver.read_text())
+    driver.with_name('grid.py').write_text(first)
+    driver.write_text(second)
     pins = {str(p.relative_to(app)):digest(p) for p in sorted(app.rglob('*')) if p.is_file()}
     save(work/'CUSTODY.json',dict(candidate=WORD,prepared=pins))
     print('PASS_PREPARED_SHARED_STOP', WORD, ordinary, flush=True)
 
 
 def verify(stage, work):
-    if stage == 'native':
+    if stage == 'grid':
         prepare(work)
+        app = work/'application'
+        driver = app/'producer54/validation_native/grid.py'
+        subprocess.run([sys.executable, '-I', '-B', str(driver)], cwd=app, check=True)
+        receipt = driver.with_name('GRID.json')
+        custody = read(work/'CUSTODY.json')
+        custody['prepared'][str(receipt.relative_to(app))] = digest(receipt)
+        save(work/'CUSTODY.json', custody)
+        return
     engine = parent_engine()
     engine.CANDIDATE = WORD
     engine.A.CLAIM = CLAIM
@@ -154,7 +167,7 @@ def verify(stage, work):
 if __name__ == '__main__':
     assert __debug__ and sys.version_info[:2] == (3,12) and sys.dont_write_bytecode
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('stage', choices=('prepare','native','signed'))
+    parser.add_argument('stage', choices=('prepare','grid','native','signed'))
     parser.add_argument('work',type=Path)
     args = parser.parse_args()
     if args.stage == 'prepare':

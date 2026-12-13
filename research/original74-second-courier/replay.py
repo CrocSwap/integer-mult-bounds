@@ -74,7 +74,7 @@ def application(stage):
     scratch = Path(tempfile.gettempdir()).resolve() / ('croc-746-' + cookie)
     marker = scratch / 'owner.json'
     identity = {'candidate': WORD, 'package': str(PACKAGE)}
-    if stage == 'native':
+    if stage == 'grid':
         scratch.mkdir(mode=0o700)
         with marker.open('x') as stream:
             json.dump(identity, stream)
@@ -85,6 +85,9 @@ def application(stage):
         assert marker.is_file() and not marker.is_symlink() and read(marker) == identity
     work = scratch / 'work'
     execute('application.py', stage, work)
+    if stage == 'grid':
+        print('PASS_SHARED_STOP_REGISTERED_GRID', flush=True)
+        return
     expected = [stage + '-science.json']
     if stage == 'signed':
         expected += ['DIRECTED-PRICE.json', 'FINAL.json']
@@ -100,7 +103,7 @@ if __name__ == '__main__':
     if not __debug__ or sys.version_info[:2] != (3, 12):
         raise RuntimeError('CPython 3.12 with assertions required')
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('stage', choices=('gate', 'independent', 'native', 'signed'))
+    parser.add_argument('stage', choices=('gate', 'independent', 'grid', 'native', 'signed'))
     stage = parser.parse_args().stage
     if stage == 'gate':
         gate()
