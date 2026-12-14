@@ -54,3 +54,5 @@ The closest mechanism precedent, #7615, reports 0.00365455370060 with a differen
 ## Open next questions
 
 Can 7 and 779 share chart 743 before candidate clock 41320, letting 7 skip 922? Check the 185 reads at 43620–43623, the 453 and 779 updates at 45399–45401, both returns and physical 743→245 admission first. Any change must still preserve all original erased forms and pay its full signed invoice. This transfer remains untested here.
+
+The split grid replay also hit its 360-second hosted limit. The first #7605 comparison still runs the original grid audit on both words. Repeated traces use a row GCD for the two extrema. For a nonempty row of nonzero integer coefficients with positive GCD d and grid G, the LCM of G/gcd(G,x) over all x is G/gcd(G,d), prime by prime. The smallest binary valuation is v₂(d). Empty rows contribute nothing. Every absolute coefficient, product remainder, observation and fault check is still evaluated. The native step reconstructs and checks the repeated adapter recorded in the sealed grid handoff.

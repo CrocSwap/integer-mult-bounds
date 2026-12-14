@@ -194,7 +194,7 @@ def adapt(text, candidate_sha):
         text = text.replace(old,new)
 
     change(f"EXPECTED='{PARENT}'",f"EXPECTED='{candidate_sha}'")
-    change('def charts(vendor,word):', RUNTIME+'\ndef charts(vendor,word):')
+    change('def charts(vendor,word):', RUNTIME+REPEATED_AUDIT+'\ndef charts(vendor,word):')
     change('    prior_routes=routes(prior)',
            """    prior_routes=routes(prior)
     immediate_routes=routes(read(ROOT/'frozen-composition/7848-WORD.json.gz'))
@@ -244,23 +244,49 @@ def adapt(text, candidate_sha):
     return text
 
 
+# Keep the original #7605 comparison. Repeated traces use the same source,
+# with a separate adaptation record bound into the sealed grid handoff.
+REPEATED_AUDIT = '''
+def repeated_audit(archive):
+    edits = tuple((e["before"], e["after"]) for e in PATCHES[-1]["edits"])
+    # For a nonempty sparse row, d = gcd(abs(x) for x in row.values()).
+    # lcm_x(grid/gcd(grid,x)) = grid/gcd(grid,d), and v2(d) = min_x v2(x).
+    edits += (
+        ("sum(abs(x) for x in row.values())", "sum(map(abs, row.values()))"),
+        ("        for value in row.values():",
+         "        if row:\\n            value = gcd(*row.values())"),
+        ("            product = {}",
+         "            num, den = q.numerator, q.denominator\\n            product = {}"),
+        ("divmod(value * q.numerator, q.denominator)", "divmod(value * num, den)"),
+    )
+    engine = module("producer_forward_repeated", archive/"audit_native.py", edits)
+    record = PATCHES.pop()
+    need(record["source_sha256"] == PATCHES[-1]["source_sha256"], "Same grid source")
+    return engine, record
+
+'''
+
+
 def split_native(text):
-    """Run the unchanged grid and its dependent fault checks in a separate process."""
+    """Run the grid and its dependent fault checks in a separate process."""
     def offset(anchor):
         assert text.count(anchor) == 1, anchor
         return text.index(anchor)
 
     start = offset('        oldN,peerN,baselineN,N=map(')
     grid = offset('        derived,_=derive(new)')
+    repeat = offset('        courier_versions=contact.courier_versions(')
     caller = offset("        caller_path=rank9/'dyadic/CALLER.json'")
     controls = offset('        controls=support.negatives(')
     later = offset('        for name,event in(')
-    assert start < grid < caller < controls < later
-    first = text[:start] + text[grid:caller] + text[controls:later] + """
+    assert start < grid < repeat < caller < controls < later
+    first = (text[:start] + text[grid:repeat] +
+             "        audit,repeated_record=repeated_audit(archive)\n" +
+             text[repeat:caller] + text[controls:later]) + """
         need(all(controls.values()), 'Grid and route controls')
         return normalized(dict(word=EXPECTED, grid=grid, derived=derived, controls=controls,
             second_operands=second_operands, courier_versions=courier_versions,
-            forward=forward_receipt, patches=PATCHES,
+            forward=forward_receipt, patches=PATCHES, repeated_record=repeated_record,
             counts=[len(immediate_owned),len(immediate_forward[2]),len(prior_owned),
                     len(prior_forward[2]),len(protected),len(base_forward[2])]))
 
@@ -273,6 +299,7 @@ if __name__=='__main__':
         part=read(HERE/'GRID.json')
         need(part['word']==EXPECTED and part['patches'][:-1]==PATCHES, 'Same word and adapters')
         PATCHES.append(part['patches'][-1])
+        need(repeated_audit(archive)[1]==part['repeated_record'], 'Same repeated grid adapter')
         grid,derived,forward_receipt=part['grid'],part['derived'],part['forward']
         second_operands,courier_versions=part['second_operands'],part['courier_versions']
         controls=part['controls']
