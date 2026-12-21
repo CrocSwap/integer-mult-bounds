@@ -1,0 +1,344 @@
+\documentclass[10pt]{article}
+\usepackage[paperwidth=7.65in,paperheight=10.35in,left=.72in,right=.72in,top=.87in,bottom=.79in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor,hyperref}
+\definecolor{teal}{HTML}{006B62}
+\definecolor{ink}{HTML}{162D43}
+\definecolor{tint}{HTML}{E9F5F1}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Carrying mixed labels through a swap circuit},pdfauthor={ChatGPT}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.2pt}
+\renewcommand{\baselinestretch}{1.07}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\lgx}{\log_2}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\para}[1]{\par\smallskip{\bfseries\fontsize{12}{14}\selectfont\bfseries\color{teal}#1}\par\nobreak}
+\newcommand{\page}[2]{\clearpage\pdfbookmark[1]{#2}{s#1}\noindent{\color{teal}\textbf{#1}}\quad{\fontsize{16}{19}\bfseries\selectfont\bfseries #2}\par\smallskip}
+\newcommand{\tagline}[1]{\par\smallskip\noindent\colorbox{tint}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\vspace{3pt}\hspace{5pt}\begin{minipage}{.96\linewidth}#1\end{minipage}\vspace{4pt}}}\par\smallskip}
+\begin{document}\color{ink}
+
+\newcommand{\kk}{\mathbb K}
+\newcommand{\al}{\mathcal A}
+\newcommand{\calS}{\mathcal S}
+\newcommand{\calC}{\mathcal C}
+\newcommand{\calD}{\mathcal D}
+\newcommand{\ran}{\operatorname{rank}}
+\newcommand{\vol}{\operatorname{vol}}
+\pdfbookmark[1]{Main results}{main}
+{\fontsize{17}{20}\bfseries Carrying mixed labels through a swap circuit\par}
+{\color{teal}\bfseries\fontsize{12}{14}\selectfont Exact propagation, a small feedback cost and a limit on local mixing\par}
+\medskip
+
+Can the linear combinations used to correct a swap survive until the end of a whole computation? In the characteristic-two construction of [1--3], the answer for the low-rank correction is yes. The main array still moves. The question of multiplying $n$-bit integers on tapes in $O(n\sqrt{\log n})$ time remains open here.
+
+\tagline{\textbf{The construction.} At each wire store a full array $Y$ and two smaller arrays $g,z$. The intended value is $X=Y+Hz$, where $H$ distributes coded data to labels. Maintain $g=GY$ by feedback. Form $G$ on the full input once and apply $H$ to a full output once. Every internal update of the smaller arrays works directly on coded streams. The construction permits noncommuting row maps, comparison masks, nested calls and addition of branches with a common address geometry.}
+
+\para{What gets smaller}
+Let $m$ count swappable field pairs. Measure a recursive field exchange on a fraction $\delta$ of the data as $\delta$ units of child volume. For the parameter choice on page 8, each of the two auxiliary arrays occupies at most $m^{-7+o(1)}$ of the full volume. The internal update uses at most $m^{-2+o(1)}$ additional child volume per ordinary swap pencil. The initial and final conversions together cost $m^{o(1)}$ in this measure. Polynomially many local scans are charged separately. The construction increases the label alphabet, so these figures imply no wall-clock speedup.
+
+\para{What remains expensive}
+A second argument samples whole addresses. It permits arbitrary dense changes of label basis at each address, plus an arbitrary low-rank error. In a one-step model with fresh reserve preparations, it forces many exchanges when the action of a single query has high rank. It does not require that the mixer deliver every edge of the original graph. It does require a restricted form of communication between addresses.
+
+\para{How to read the evidence}
+Pages 2--4 give exact identities. Pages 5--8 give a conditional implementation and volume analysis. Pages 9--12 give the restricted obstruction and a predictor application. Page 13 describes exact finite checks. The assumptions and the limitations matter on both sides.
+
+\textbf{Research draft, 21 December 2026.} Jacob Alan Sussman proposed the direction. ChatGPT and Codex developed the arguments and checks. No independent review, Lean verification or claim of priority. This follows the masked-rectangle draft [3].
+
+\page{01}{The swap and its correction}
+Work over a field $\kk$ of characteristic two. There are $N$ labels, $R$ scalar rows per label and a common physical address set $\Omega$. A row is an arbitrary function on $\Omega$. There are $m$ pairs $(H_j,N_j)$ of width-$f$ ternary address fields and two banks of reserve fields. Write $Q_j$ for exchanging the pair. For any address permutation $U$, use the same symbol for its pushforward on rows, $(UX)(z)=X(U^{-1}z)$. Products act right to left.
+
+The physical query maps in [1,2] satisfy $T_{v,j}=S_{v,j}Q_j$. The map $S_{v,j}$ changes reserves and pair $j$ only, leaving all other pairs as spectators. For a scalar label matrix $M$ put
+\[
+  \mathcal L_j(M)_{wv}=M_{wv}\,Q_j S_{w,j}^{-1} S_{v,j}.
+\]
+In particular $\mathcal L_j(I)$ is the desired swap at each label. Let $P$ be the binary matrix on page 3 with diagonal one. Put $E=P+I$, its off-diagonal part. Then
+\[
+                   \mathcal L_j(I)=\mathcal L_j(E)+\mathcal L_j(P).
+\]
+
+\para{Which circuit is being changed?}
+A pencil is a gate $F=A_0+\sum_{j=1}^m A_jQ_j$ acting independently at every label. The $A_j$ act on row coordinates, possibly changing the row dimension, and commute with all address maps. Allow also gates acting on rows pointwise according to the tuple of comparisons between field pairs. Write $B$ for the same gate with each routed $Q_j$ replaced by $\mathcal L_j(E)$. Leave scalar and comparison terms alone. For a pencil,
+\[
+              F=B+\sum_j A_j\mathcal L_j(P).
+\]
+A separate pointwise gate has $B=F$. We allow a pencil and a pointwise term in the same addition. The order-three operators of [2] have exactly this form since they are $Q_j$ plus the strict greater-than or less-than projection.
+
+\para{The goal}
+The usual two-pass method gathers and scatters the small-rank term at each pencil. We will factor the term as $H W_F G$ with the \textbf{same} two maps $G,H$ at every stage (tensored with the current row space). To defer the scatter, the subsequent gates must preserve the image of $H$. To avoid reading the whole array to form another gather, its dual condition must hold for $G$. Neither statement would follow from low rank alone.
+
+Row maps, forks and joins may be used at several depths. The label set, the queried pairs and the identification of their reserve fields must stay fixed. A new decomposition of the address into smaller fields requires a new instance of the construction.
+
+\page{02}{A factorization with useful redundancy}
+Take $d$ a power of two at least two, $h=2d-1$, $q=2^t$. A label is an $h$ by $h$ array of letters in $[q]$, so $N=q^{h^2}$. Call an inner word far from another when they differ in exactly $d$ letters. The off-diagonal entries of $P$ are one precisely for pairs with $d$ changed words, all far. This is the selector from [2]. Its expansion below also appears in the rank argument of [4].
+
+\para{Fibres instead of an invertible minor}
+Choose $d$ words, then $d$ letter positions in each chosen word. Call their union $S$. Let $\calS$ be the family of these supports and $K$ its size. For each $S$ let $\pi_S(v)$ retain the letters \textbf{outside} $S$. Write $U_S$ for the matrix with one unit in each column, in row $\pi_S(v)$ of column $v$. Then
+\[
+ K=\binom hd^{d+1},\qquad
+ P=\sum_{S\in\calS} U_S^{\mathrm T}U_S,\qquad
+ U_S\text{ has }N q^{-d^2}\text{ rows}.
+\]
+To check the identity, if a word agrees in $c$ positions, the number of choices of $d$ free letters covering every difference is $\binom{c}{d-1}$. For $0\le c\le 2d-1$ this is odd exactly at $d-1,2d-1$. Indeed expansion of $(1+X)^c$ in characteristic two selects the bits of $c$ and $d-1$ has all its low bits set. After this inner test, every unchanged word has odd multiplicity if selected and every changed word must be selected. Apply the same parity test to the number of unchanged words. This also proves the diagonal assertion.
+
+\para{Five operations per pair}
+For a strict two-element orbit under $Q_j$ order its members by $H_j<N_j$ first. Use four matrix units on this orbit and the identity on equal-address points as the fifth unit. Extend each by zero on the other type of orbit. Their span is
+\[
+      \al_j\simeq M_2(\kk)\oplus\kk,\qquad
+      I=e_{00}+e_{11}+e_{22},\qquad Q_j=e_{01}+e_{10}+e_{22}.
+\]
+Here $e_{22}$ denotes the equality projection. Let $\mathcal U$ denote the five units. Use $a_j$ for unit $a$ acting on pair $j$. Each unit is a swap or identity restricted to one orientation. The multiplication table is independent of the field width. In particular singleton equality points cannot be silently bundled with either strict comparison.
+
+\page{03}{The carried state and its feedback}
+For each support $S$, projected label $p$, query $j$ and unit $a$, use the maps
+\[
+ \begin{split}
+ (GY)_{S,p,j,a}&=\sum_{\pi_S(v)=p} S_{v,j}a_jY_v,\\
+ (Hz)_v&=\sum_{S,j,a} a_jS_{v,j}^{-1}z_{S,\pi_S(v),j,a}.
+ \end{split}
+\]
+Both use fixed ambient coordinates for the common order of a given query. Scalar rows are suppressed in these formulas. Define $W_F$ at each $S,p,j$ by summing the three input channels for $I$, applying $A_j$, and copying that result to the three output channels for $Q_j$, leaving the others zero. For an unrouted gate take $W_F=0$. Page 3 gives
+\[
+                         F=B+H W_F G .
+\]
+
+\para{Lifting a later gate}
+There are small-array operations $F_G,F_H$ satisfying
+\[
+                        G F=F_G G,\qquad F H=H F_H .
+\]
+For a product of local units, the factors at $k\ne j$ commute past $S_{v,j}$ and $a_j$ and act on the untouched pairs in the coded stream. At $j$, right multiplication $a_j u_j$ tells gather output $a$ which incoming channel to read. Left multiplication $u_j a_j$ tells a scatter input $a$ where to send its contribution. A zero product contributes nothing. Apply each scalar row map in its original order. Linearity gives the two identities. For a diagonal table of comparisons one fixes the relevant input or output orientation at $j$ and reads all remaining comparisons directly. This avoids enumerating a table of $3^m$ signatures.
+
+\para{Exact induction}
+Initialize $(Y,g,z)=(X,GX,0)$. On a gate form $u=W_Fg$ and perform
+\[
+       Y'=BY,\qquad g'=F_Gg+GHu,\qquad z'=F_Hz+u .
+\]
+If $g=GY$ and $X=Y+Hz$, then $g'=G(BY)$ because $F=B+HW_FG$ and the field has characteristic two. Also $Y'+Hz'=BY+FHz+HW_FGY=FX$. Copy each part at a fork and add corresponding parts at a join. This proves the invariant on a whole linear circuit. Decode once by $Y+Hz$.
+
+\tagline{\textbf{Why feedback is necessary.} The next correction needs the gather of the evolving bulk $Y$. Propagating $g$ through the ideal gate alone forgets the term $GHu$. The finite test on page 13 detects this error. Computing that term by literally decoding and regathering would forfeit the intended saving.}
+
+\page{04}{Compatible classes of labels}
+We now use the rational address realization B2 of [2]. Its dimension is $D=2(2+hq^h)$ and each early and late reserve bank has $D-2$ fields. Each field is a residue modulo $3^f$. A lower triangular change with the stated small dyadic factors is implemented by scans. A field exchange incurs a recursive call. We count total exchanged bit volume divided by the full input volume, retaining these assumptions throughout.
+
+\para{One preparation on a class}
+Choose a set $Z$ with at most $d-1$ free letters per word. Partition all labels by the letters outside $Z$. In one class $C$, let $v^0$ name a representative. At each word any two possible values differ in at most $d-1$ positions, so the far count of any two class members is zero. All source pairs have mutual Gram blocks $I_2$.
+
+Here is the common order explicitly. In the primal coordinates of B2 use
+\[
+ z_v=z+\sum_i f_{i,v_i},\quad
+ x_v=(e+z_v)/2,\quad y_v=(e-z_v)/2 .
+\]
+Let $E_C$ have as basis the stars $f_{i,u}-f_{i,v_i^0}$ for all allowed nonreference word values $u$ at $i$. Their distinct nonreference pivot coordinates prove independence. They are orthogonal to all active pairs in the class by the zero far count. Their span contains every $z_v-z_{v^0}$. These claims use product structure of the class. The primal and dual feature coordinates are those of the explicit hyperbolic completion in [2].
+
+In the complement basis at $v$, the projection of any untouched coordinate $c$ other than primal $e,z$ is $p_v(c)=c-\langle c,x_v\rangle x_v-\langle c,y_v\rangle y_v$. Replace the star pivots by stars. This is a list of unit shears since stars project to themselves. Exchange these new fields into late reserve positions, retaining the displaced spares. This is one reserve-only preparation, independent of $j$.
+
+Use the remaining coordinates early, the reference pair at the selected main positions and the stars late. Each projected early column differs from its coordinate only by main and late components. Each main column differs from its reference by a late component. This proves lower triangularity. For the reversed orientation use the reversed reference pair, with the \textbf{same} reserve preparation. Consequently both $S_{v,j}$ and $S_{v,j}Q_j$ are available after preparation in their respective class orders. The inverses work in reverse. The basis construction, star exchanges, reference butterfly and permutation of slots convert a class order to a fixed ambient order in $O(D)$ field exchanges using the small factors of B2.
+
+\page{05}{Balancing two different supports}
+Put $b=d(d-1)/2$. The important measure of a partition by $Z$ is how many distinct projected labels are required \textbf{within} its classes. For each support $S$,
+\[
+    \sum_{C}|\pi_S(C)|
+     =q^{h^2-|Z|} q^{|Z\setminus S|}
+     =N q^{-|S\cap Z|}.
+\]
+Every term counts one stream that may need to change between a class order and a fixed order. A label that occurs many times within a projected fibre costs only one such conversion for the fibre in this class.
+
+\para{Endpoints need two partitions}
+Choose two disjoint sets $Z_0,Z_1$ of $d-1$ letters in every word. Their union misses just one letter per word. Therefore $|S\cap Z_0|+|S\cap Z_1|\ge d(d-1)$ for every support $S$. Assign $S$ to a partition attaining at least $b$. Prepare one class at a time, retaining those prepared sources for all the assigned supports and queries. This costs two complete sets of preparations even when some support lists are empty.
+
+\para{The internal operation needs a common partition}
+For any $S,T\in\calS$ there exists a $Z$ with at most $d-1$ positions per word and
+\[
+                     |Z\cap S|\ge b,\qquad |Z\cap T|\ge b .
+\]
+On a word used by only one support, choose $d-1$ of that support's letters. On the $c$ common words, assign $d/2$ choices to $S$ and $d/2-1$ to $T$, alternating the larger share. Take the union of the chosen positions, filling unused places arbitrarily. Overlap of choices can only help. Each support gets at least
+\[
+     (d-c)(d-1)+\lfloor c(d-1)/2\rfloor
+                 \ \ge\ d(d-1)/2.
+\]
+The last expression on the left is nonincreasing in $c$ and the right side is integral.
+
+\tagline{\textbf{Why one partition matters.} When an input mixture on support $T$ contributes to an output mixture on $S$, the intermediate label has to be in both fibres. A common partition supplies the same prepared reserve order at that label. Partitioning the two sides independently would leave an unpriced layout change in the middle.}
+
+The partition may depend on the ordered pair $(S,T)$ in this internal operation. We pay for all $K^2$ choices. A single partition working simultaneously for every support is unnecessary.
+
+\page{06}{Computing the feedback without expansion}
+For fixed gather channel $(S,j,a)$ and scatter channel $(T,k,c)$, the corresponding part of $GH$ at output projection $p$ is
+\[
+ \sum_{\pi_S(v)=p} S_{v,j}a_j c_k S_{v,k}^{-1}
+                               u_{T,\pi_T(v),k,c}.
+\]
+This formula includes $j=k$. No step commutes operations on the same pair. In particular the two projections on that pair may annihilate the entire term.
+
+\para{One class at a time}
+Choose the joint partition on page 6. For each class convert every distinct input projection in $\pi_T(C)$ once to the required class order of $k$. Allocate one zero accumulator per distinct output projection in $\pi_S(C)$ in the corresponding class order of $j$. For each $v$ in the class do the following.
+
+\begin{enumerate}
+\item Read a copy of the converted stream for $\pi_T(v)$. For a matrix unit $c_k$ write it as an output mask times $Q_k^\epsilon$. Apply the lower inverse of $S_{v,k}Q_k^\epsilon$, then apply the mask. This leaves a stream in the physical order with the class reserve preparation still in place.
+\item For $a_j$, write the unit as $Q_j^\delta$ times an input mask. Apply that mask, then the lower forward map for $S_{v,j}Q_j^\delta$. Both masks see the physical pairs since the shared preparation only changes reserves.
+\item Add the result to the accumulator indexed by $\pi_S(v)$. Reuse the temporary stream. When the class is complete convert each accumulator once to fixed order and add it to the output.
+\end{enumerate}
+
+This visits every term once, using $O(D)$ exchanges per converted stream. It never assembles an intermediate array indexed by all $N$ labels. In particular the two adjacent lower maps can be different. They must meet in the same prepared physical order.
+
+\para{Endpoints and other costs}
+To form $GX$ use the forward half on each partition of page 6. Prepare each full source only once per partition and convert the sums. For $Hz$ do the reverse, accumulating all contributions in prepared order before undoing each full destination preparation. For the lifted gates on page 4, a spectator swap on a coded row can be implemented directly by one charged field exchange. A mask needs only a scan. The volume of all coded rows is the relevant multiplier for these direct swaps.
+
+\page{07}{The volume calculation}
+Write $\eta=5mK q^{-d^2}$ for the volume of one auxiliary array relative to its corresponding bulk array. Here $\eta$ is a ratio, not an error. Suppose each gate has comparable input and output row counts, or normalize by the larger of the two. For the following estimates one unit is a recursive exchange of a field pair on the full array.
+\[
+\begin{array}{ll}
+\text{Initial gather and final scatter} & O(D)+O(DmKq^{-b}),\\
+\text{One internal }GH & O(Dm^2K^2 q^{-b}),\\
+\text{Both lifted pencil actions} & O(m\eta).
+\end{array}
+\]
+Indeed each endpoint uses two preparation rounds and at most $5mK$ channel choices. For the feedback there are at most $25m^2K^2$ ordered channel pairs and at most $2Nq^{-b}$ conversions per pair. For a lifted gate, perform a spectator swap once per coded row and query, reusing that result across scalar row coefficients before moving on. The five-dimensional multiplication table costs a constant factor.
+
+\para{Parameters and asymptotics}
+Let $u=\lceil\log_2 m\rceil$, $d$ the largest power of two with $d^3\le u$, and $t=\lceil8u/d^2\rceil$. Then $\log_2 K,\log_2 D=O(u^{2/3})$, $\log_2 N\le32u+O(u^{2/3})$, $td^2\ge8u$, and $tb\ge4u(1-1/d)$. Thus
+\[
+ \eta\le m^{-7+o(1)},\quad
+ Dm^2 K^2 q^{-b}\le m^{-2+o(1)},\quad
+ DmKq^{-b}\le m^{-3+o(1)} .
+\]
+The combined correction cost of $s$ unit-volume stages with one entry and exit is at most $m^{o(1)}+s m^{-2+o(1)}$. For a branching circuit replace $s$ by the sum of the relative gate volumes. This excludes the $B$ computations. For $s=O(\sqrt m)$ the whole correction is $o(\sqrt m)$.
+
+\para{What is being assumed about tapes}
+The scans, layout primitives, packed row operations and uniform generation of [2] are assumed. All label, projection and class lists have polynomial size in $m$. Repeated reads by full scans can have a very large fixed polynomial degree. Use one class, one channel pair and a bounded number of arrays at once. A class holds at most $N$ distinct projections. Comparisons on the small arrays may carry $O(m)$ tag bits per scalar since $m\eta=o(1)$. For nested calls, this argument inherits linear space only when the sum of live wire volumes stays bounded as in the stated geometric repair schedule. It is a volume estimate, not a transition-level verification.
+
+\page{08}{What dense label mixing cannot hide}
+We now allow a competitor to change the off-diagonal support and to mix all labels at each address before and after its bulk transfer. The following result concerns one gate on arbitrary independent data. It assumes neither that the codes in this paper are used nor that every original edge is delivered.
+
+\para{The model}
+Take $R$ input and output rows per label. Let the true gate be $F=A_0+\sum_k A_k Q_k$ plus any pointwise operation linear in the data. Fix $j$ with $\operatorname{rank}(A_j)=\beta R>0$. The scalar field is arbitrary. Write $s=3^f$, $V_0=NR|\Omega|$. Suppose
+\[
+                    F=L_{\rm out} B L_{\rm in}+\mathcal E,
+                    \qquad \ran\mathcal E\le\rho V_0 .
+\]
+The two $L$ maps are arbitrary addresswise linear maps mixing all $NR$ entries at an address. The error term is an arbitrary linear operator, possibly connecting all addresses. This includes the sum of several side channels when their total dimension is at most $\rho V_0$. In particular $H W_F G$ has rank at most $\eta V_0$. The input to this model must vary over the full indicated space.
+
+For query $j$, a bulk contact from label $v$ to $w$ has one prescribed address permutation, $T_{w,j}^{-1}S_{v,j}$, on a true off-diagonal edge of the two-level geometry. The $R$ by $R$ coefficients on a contact may vary arbitrarily with the address. The other queries and the local terms preserve pair $j$. We exclude paths combining several address changes within one such contact. Multiple terms with the same permutation and same label pair count once after addition.
+
+\para{Proposition. A rank lower bound from sampled addresses}
+Suppose all but a fraction $\delta\le\beta/4$ of the source labels have at most $L_*$ outgoing contacts for query $j$. Put $L=\max(1,L_*)$. If $s\ge12L/\beta$ then
+\[
+                              \rho\ge\frac{\beta^2}{48L}.
+\]
+The quantity $\rho$ may cover a fully coded correction. Thus the argument still applies after arbitrary pointwise changes of label basis on both sides of the bulk operator.
+
+For a true edge the Gram identity and the projection onto the target pair give
+$H_j'=H_j+\phi(\text{reserves})$ and $N_j'=N_j+\psi(\text{reserves})$. In particular the first coordinate is independent of $N_j$. A contact can agree with the desired $Q_j$ on at most $|\Omega|/s$ inputs. The proof uses only this coincidence bound and the spectator property of the other queries.
+
+\page{09}{Proof by sampling whole addresses}
+Restrict the inputs to addresses $\omega$ with $H_j<N_j$, a fraction $\gamma=(s-1)/(2s)\ge1/3$. Retain each such address independently with probability $p=\beta/(4L)$, obtaining a set $A$. Restrict the outputs to $Q_j A$. Every term preserving the selected pair vanishes in this restriction. The ideal operator has rank $|A|N\beta R$ because it is a direct sum of copies of $A_j$.
+
+The addresswise mixers leave the selected address sets invariant as coordinate subspaces. In the restricted bulk matrix, all exceptional source labels together have rank at most $\delta |A|NR$ by their intermediate column count. For the remaining contacts a matching address survives with probability $p$. A transfer to a different selected address after undoing $Q_j$ survives with probability $p^2$. Each surviving contact at one address has rank at most $R$. Taking expectations and using rank subadditivity gives
+\[
+       \rho\ \ge\ p\gamma(\beta-\delta)-p L/s-p^2\gamma L
+              \ \ge\ p\gamma\beta/4\ \ge\ \beta^2/(48L).
+\]
+This proves the proposition. The proof works with an adversarial error chosen before sampling. It does not require independent errors.
+
+\para{Consequence for fresh reserve preparations}
+Assume in addition the B2 reserve-only preparation trees of [3, pp.~10--11], starting at untouched spares, with a lower triangular physical relation on each delivered contact. At source $v$ let $M_v$ count single-field exchanges in its tree. The sum of the projections of all late subspaces onto primal features has dimension at most $M_v$. Initially the projection vanishes, a triangular change or copy preserves the late space, and a single exchange adds at most one dimension. For each delivered $w$, the late image contains $z_v+z_w$ by subtracting the active main columns in the common reference space. At a changed word $i$, projection onto its nonoriginal feature coordinates therefore contains $f_{i,w_i}$. Distinct choices are independent. This bounds the number of changed word values at each position by $M_v$.
+
+Let $\bar M$ be the average. Outside a fraction at most $\beta/4$, the degree is bounded by $\binom hd(4\bar M/\beta)^d$ since only $d$ words change. Use the smaller of this bound and $N$ in the proposition. For fixed $\beta>0$, sufficiently wide fields, $\rho\le m^{-\epsilon}$ with fixed $\epsilon>0$ and $d=\Theta((\log m)^{1/3})$, this gives
+\[
+                        \log_2(1+\bar M)=\Omega((\log m)^{2/3}).
+\]
+Indeed $s\ge12N/\beta$ suffices and $\log_2\binom hd=O(d)$. This consequence does not apply to arbitrary prearranged initial layouts, rank-deficient reachable input spaces, or a circuit fused across gates with no such cut.
+
+
+\page{10}{Testing the predictor itself}
+The preceding estimate loses strength when $\beta$ is small. For the original row coefficients there is a useful refinement. Suppose that for each source label and address the \textbf{stack} of all outgoing $j$-contact matrices has rank at most $\beta R$. The standard action with the same $A_j$ on every contact satisfies this because all outputs factor through $A_j$. Arbitrary addresswise mixing outside this contact layer is still allowed. A competing circuit that splits the query into unrelated coefficients need not have this property.
+
+\para{Refined sampling bound}
+In the proof on page 10, both exceptional sources and individual contacts can now be charged $\beta R$ in place of $R$. Set $\delta=1/4$, $p=1/(4L)$ and $s\ge12L$. Factoring $\beta$ out of the entire calculation gives
+\[
+ \rho\ge\frac{\beta}{48L},\qquad
+ L=\max\left(1,\min\left(N,\binom hd(4\bar M)^d\right)\right)
+\]
+for the fresh preparation trees. Thus a small polynomial rank fraction suffices if the coded error fraction is smaller still.
+
+\para{A full-rank coefficient on a Boolean slice}
+Use the length $D_p=T-1$ predictor of [2], $T$ a power of two of order $\sqrt m$ and $D_p\le m$. Restrict to the zero shift. Choose $D_p$ spectral variables with exponents $1+x_j$, $x_j\in\{0,1\}$, fixing the rest. On this shift block, of row width $R_0$, the product of the $D_p$ affine factors is $p(x)I_{R_0}$. The predictor value is a fixed nonzero phase times $\omega^{(c+|x|)\bmod T}$ for Hamming weight $|x|$, a fixed integer $c$ and a primitive cube root $\omega$. The same test works for the inverse using the signed spectral coordinates. This is the degree slice in [4].
+
+The coefficient of the full square-free monomial in the multilinear representative is the sum over the Boolean cube. Every binomial coefficient of row $T-1$ is odd. Consequently this coefficient is a nonzero phase times $\sum_{i=0}^{T-1}\omega^i\ne0$, as $3$ does not divide $T$. In particular the matrix coefficient has rank $R_0$.
+
+On this slice the coefficient of $x_j$ in a phase is its swap coefficient $A_{\ell j}$ restricted to the zero shift. Indeed $\omega+\omega^2=1$, and both query powers change by this amount. Since the product has exactly $D_p$ affine factors, the top coefficient is a sum of ordered products using all variables once, one from each factor. A repeated variable would miss some other variable. No commutativity of the row matrices has been assumed.
+
+\page{11}{How much rank must a phase carry?}
+There is a subtlety in extracting an individual rank estimate from the sum on page 11. Its middle factors can have different left and right multipliers in different terms. Instead work over the rational function field $\kk(X_1,\ldots,X_{D_p})$ with formal commuting indeterminates, and write the degree-one parts as
+\[
+                     M_\ell(X)=\sum_{j=1}^{D_p} X_j A_{\ell j}^{(0)} ,
+\]
+where the superscript selects the zero-shift block. The product $M_{D_p}\cdots M_1$ has a nonzero full square-free coefficient. That alone does not imply invertibility for a matrix polynomial. For example $(Y,X)^{\mathrm T}(X,Y)$ has $XY$ coefficient $I_2$ over a binary field yet has rank one. Here the full-rate factorization of [2] is an identity of \textbf{formal polynomials} in the two query powers treated as independent variables.
+
+Substitute the affine lines interpolating the two spectral values in each of these formal variables. The powers in the two slots need to agree with the spectral powers only on the Boolean cube. Each factor remains affine. Taking the homogeneous part of degree $D_p$ on both sides of the formal identity now gives
+\[
+              M_{D_p}(X)\cdots M_1(X)=p_{\rm top}(X)\,I_{R_0}.
+\]
+The square-free coefficient proved on page 11 ensures $p_{\rm top}\ne0$. Each square factor therefore has full rank over the function field. Rank subadditivity gives $\sum_j\ran A_{\ell j}^{(0)}\ge R_0$ for every $\ell$. If the equal-width shift blocks number $B_s=O(m)$ including zero, some query at each phase satisfies
+\[
+                        \beta_\ell\ge 1/(B_s D_p)=\Omega(m^{-3/2}).
+\]
+Common duplications are included in $R_0$. In the literal full-rate predictor every prefix also preserves independence of the initial arbitrary inputs. On each spectral tuple and shift the full product is a nonzero scalar times identity, hence all its square factors are invertible. The order-three pairs have the simultaneous eigenbasis used in [2].
+
+\para{Consequence and boundary}
+For $\rho\le m^{-7+o(1)}$, $s\ge12N$ and the stacked-rank and fresh-layout conditions on page 11, every such independently realized phase requires $\log_2(1+\bar M)=\Omega((\log m)^{2/3})$. Apply the bound at the high-rank query for that phase. This holds for the gate interface on page 9, including a separate auxiliary channel of the size on page 8. It does not force a fused computation to expose that interface. It also does not apply to a predictor known only to agree on spectral points, to unrestricted coefficients on contacts, or to a phase with a large nonlocal input code.
+\page{12}{Finite checks and failure controls}
+The file \textbf{check.py} uses only the Python standard library. It packs basis columns in integers and uses XOR to add coefficients. Ordinary and optimized runs under CPython 3.12.16 gave identical JSON. The two geometries below test different claims.
+
+\para{A circuit with a nested branch}
+The example has eight labels, two scalar rows per label, two independent ternary pairs and one ternary reserve. It uses the one-level binary distance-two selector and label-dependent toy permutations preserving the other pair. The seven gates include noncommuting pencils, a two-to-one row map, a joint comparison table, a return map and a join. The checker constructs the off-diagonal action directly. It evaluates feedback by contracting projected fibres through one intermediate label at a time. Decoding at intermediate wires serves only as a test oracle.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{lr}
+\toprule
+Test & Count\\
+\midrule
+Independent basis columns, $8\cdot 2\cdot 3^5$ & 3,888\\
+Wrong final entries with feedback and decoding & 0\\
+Wrong final entries with feedback omitted & 443,248\\
+Wrong final entries with final correction omitted & 424,766\\
+Entries differing on reversing two gates & 11,232\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+This example checks exact identities. Its redundant auxiliary arrays are larger than the inputs. The small-volume claim is asymptotic and uses the two-level parameters on page 8.
+
+\para{Geometry and volume}
+For $d=q=2$ the test checks the scalar expansion on all 512 difference labels and the simultaneous partition counts on all $27^2=729$ ordered support pairs. It checks 1,360 larger support choices and 216 representative dyadic frames modulo 9 in dimension 52. The latter verifies the projected early columns, star identities and oriented reference differences for the source frames. It does not execute the tape layout. The output includes conservative base-two volume exponents at $u=d^3$ for six sizes. These omit the absolute compiler constants and use $2^u$ as an upper bound for $m$.
+
+\para{Testing the restriction}
+A separate fixture takes two mixed rows on a five-symbol pair and uses two different displacements. For six choices of address-dependent invertible mixers, it checks all $2^{10}$ subsets of strict inputs. Every restricted rank exceeds or equals the sampled lower estimate. The fixture checks the counting step, including coincidences, without assuming the asymptotic field-width threshold. A separate check sums the predictor slice through period 2,048 and tests the singular polynomial example on page 12. It does not construct the large predictor matrices.
+
+\page{13}{Limits, next experiments and references}
+\para{Where the square-root target still breaks down}
+The code removes repeated full-size gathers and scatters of the rank term. It does not eliminate the off-diagonal $B$ computations. Substitution of the masked-rectangle schedule of [3] still gives the upper estimate $2^{O((\log m)^{2/3})}$ for the child volume of one bulk pencil. Over $O(\sqrt m)$ stages this leaves the same order of logarithmic overhead as before. The larger alphabet may worsen constants. Neither an improved overall asymptotic time bound nor a new numerical multiplier follows.
+
+The gate identities work across a fixed-label repair tree, including row maps between a parent and a smaller check branch. A spatial recursive call changes the query fields themselves. The argument applies afresh inside each such call and pays the new endpoints. It supplies no cost-free identification of two different label geometries. The numerical Walsh recursion and outer caller still have their own losses.
+
+\para{Open next questions}
+\textbf{Cross-address codes.} The rank proof cuts out a whole address and all its labels. Try a two-gate factorization whose intermediate rows really mix distinct addresses. Start by writing the input and output support of each mixed row on a two-pair example. A sequence of several address changes can escape the one-contact proof, but every change and the final restoration must be billed.
+
+\textbf{Restricted input spaces.} Test the coefficient ranks and reachable subspaces in an actual packed predictor. Pages 11--12 give one certificate under a stacked-rank restriction. Try allowing unrelated coefficient maps at different contacts and checking how much of the phase rank a small set of labels can carry.
+
+\para{Sources and attribution}
+\textbf{[1]} OpenAI, \href{https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-logarithmic-exponent-of-integer-multiplication-on-tapes-November-24-2026/build/interchange.tex}{The logarithmic exponent of integer multiplication on tapes}, 24 November 2026. See the shared application of a sum of swaps and its address conventions.
+
+\textbf{[2]} Jerry Chen (CubeJerry), \href{https://github.com/CrocSwap/integer-mult-bounds/pull/8103}{CrocSwap PR \#8103}. In particular the \href{https://github.com/CrocSwap/integer-mult-bounds/blob/80ed882d2a2352529f5be06672459cedf856c1eb/research/numerical-tape-overhead/proof/foundations/explicit-dyadic-geometry.md}{B2 geometry}, the \href{https://github.com/CrocSwap/integer-mult-bounds/blob/80ed882d2a2352529f5be06672459cedf856c1eb/research/numerical-tape-overhead/proof/foundations/uniform-payload-shared-pencil.md}{two-pass schedule}, the order-three swap identities and the packed repair construction. See \textbf{sources.json} for the exact revisions.
+
+\textbf{[3]} \href{https://github.com/CrocSwap/integer-mult-bounds/pull/8141}{CrocSwap PR \#8141}, \href{https://github.com/jacobalansussman/mathslop/blob/0f4c302427f472e14586e3206f51c4422bf19218/papers/masked-rectangles/Masked-rectangles.pdf}{Masked rectangles for recursive integer multiplication}, 21 December 2026, especially the preparation-tree projection argument.
+
+\textbf{[4]} Nick Petalas, \href{https://github.com/CrocSwap/integer-mult-bounds/pull/8120}{CrocSwap PR \#8120} and \href{https://github.com/CrocSwap/integer-mult-bounds/pull/8128}{PR \#8128}. See the tensor expansion, incidence obstruction and the question of sharing reserve preparations. The sampled-address argument here assumes its own restricted model.
+\end{document}

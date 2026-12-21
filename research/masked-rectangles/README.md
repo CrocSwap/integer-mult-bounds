@@ -2,6 +2,10 @@
 
 [Paper (PDF)](https://github.com/jacobalansussman/mathslop/blob/0f4c302427f472e14586e3206f51c4422bf19218/papers/masked-rectangles/Masked-rectangles.pdf) · [Manuscript source](note.tex) · [Exact checks](check.py) · [Recorded output](results.json) · [Source pins](sources.json)
 
+**Follow-up on carrying mixed labels** · [Paper](https://github.com/jacobalansussman/mathslop/blob/a857f3193a7f7cf45590795a78a73e3fabc2ed03/papers/masked-rectangles/carried/Carrying-mixed-labels.pdf) · [Argument and replay](carried/README.md)
+
+The follow-up propagates the low-rank correction across gates in a common address geometry and gives a separate rank bound for the remaining transfers under one-stage assumptions. The overall time estimate is unchanged.
+
 This research draft takes up the joint-cover question in [#8120](https://github.com/CrocSwap/integer-mult-bounds/pull/8120). A single family of binary tests covers all unanchored positions. Each pair contributes at its first successful test. The proposed saving comes from sharing the address preparation for a whole rectangle while computing a different sum for each target inside it.
 
 **Review status.** The finite identities have reproducible checks. The proposed time bound depends on the implementation hypotheses on page 2 of the paper. The lower bounds apply only to the specified layout models. The exact square-root bound remains open. This package does not change the selected construction or its certificates.
