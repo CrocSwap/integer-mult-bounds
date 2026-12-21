@@ -1,0 +1,428 @@
+\documentclass[10pt]{article}
+\usepackage[paperwidth=7.65in,paperheight=10.35in,left=.72in,right=.72in,top=.87in,bottom=.79in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor,hyperref}
+\definecolor{teal}{HTML}{006B62}
+\definecolor{ink}{HTML}{162D43}
+\definecolor{tint}{HTML}{E9F5F1}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Masked rectangles for recursive integer multiplication},pdfauthor={ChatGPT}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.2pt}
+\renewcommand{\baselinestretch}{1.07}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\lgx}{\log_2}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\para}[1]{\par\smallskip{\bfseries\fontsize{12}{14}\selectfont\bfseries\color{teal}#1}\par\nobreak}
+\newcommand{\page}[2]{\clearpage\pdfbookmark[1]{#2}{s#1}\noindent{\color{teal}\textbf{#1}}\quad{\fontsize{16}{19}\bfseries\selectfont\bfseries #2}\par\smallskip}
+\newcommand{\tagline}[1]{\par\smallskip\noindent\colorbox{tint}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\vspace{3pt}\hspace{5pt}\begin{minipage}{.96\linewidth}#1\end{minipage}\vspace{4pt}}}\par\smallskip}
+\begin{document}\color{ink}
+\pdfbookmark[1]{Main result}{main}
+{\fontsize{17}{20}\bfseries\selectfont\bfseries Masked rectangles for recursive\\[3pt]integer multiplication\par}
+{\color{teal}\bfseries\fontsize{12}{14}\selectfont A conditional upper bound and an obstruction to exact square-root time\par}
+\medskip
+\textbf{Question.} Can a single deterministic multitape machine multiply two $n$-bit integers in $O(n\sqrt{\log n})$ time? The November tape theorem [1] attains log exponent $1/2+o(1)$. A vanishing exponent can still hide an unbounded multiplier. The question remains open here.
+
+Write $L=1+\lgx n$, $x=\lgx L$. The written construction in CrocSwap PR \#8103 [3] bounds the logarithm of the overhead above $n\sqrt L$ by $63(x^2\lgx(x+2))^{1/3}$. We change two families of finite instructions in that construction.
+
+\tagline{\textbf{Conditional transfer theorem.} With the inherited implementation hypotheses listed on page 2, the modified construction computes the full product in worst-case time
+\[
+             T(n)\ \le\ n\sqrt L\,2^{O(x^{2/3})}
+             \quad\text{and uses }O(n)\text{ visited cells.}
+\]
+Equivalently the excess over the exponent $1/2$ is $O(x^{-1/3})$. The new assertion is asymptotic. No all-input constant analogous to 63 is supplied.}
+
+\para{Why this changes the estimate}
+The old construction chooses the first unequal bit separately in each of $p$ letter positions. Each label then has $t^p$ choices on $t$-bit letters. A simultaneous choice of binary linear tests on all positions brings this down to at most $2^p(1+pt)$. The tests can overlap. We assign each transfer to its first successful test and mix only those pairs inside the shared layout. This trades spatial recursions for additional local scans.
+
+The distinction is essential in the low-rank part of the algorithm. The new mask inside one group can have rank greater than one. Its rows must be gathered separately and its columns scattered separately. The number of \textbf{basis} rows or columns touched still admits the needed bound.
+
+\para{What prevents the endpoint}
+For the retained two-level Hamming geometry, the local exponent $2/3$ is sharp in a specified model of preparing the address fields. The argument allows repeated use of the same layout, changes from one prepared layout to another, and a tree of copies. It does not bound all algorithms. A second argument detects a logarithmic obstruction even without Hamming symmetry.
+
+{\textbf{Research draft, 21 December 2026.} Written for Jacob Sussman by ChatGPT. New arguments and exact finite tests are separated from inherited implementation claims. No independent review, Lean verification of the new result or priority claim is implied.}
+
+\page{01}{The precise dependency boundary}
+All logs in estimates are base two. Widths below a fixed threshold may use direct routines. Constants in polynomial bounds must have absolute degree, independent of the recursion depth and the input length. The following hypotheses isolate the physical parts of [1--3] used in the transfer. They concern specific algorithms, not the improved bound.
+
+\para{A. Interchange}
+An interchange exchanges two equal-width address fields on a stream of $V$ bits, with complete intervening, leading and trailing spectator ranges. At ternary width $e$, the packed construction of [3] uses an odd $m$ and $m$ pairs of main fields of width $f$, plus $2a_0$ reserve pairs. With $D$ the dimension of the geometric construction, $a_0=D-2$ and
+\[
+ f=\left\lfloor\frac{e-\ell}{m+2a_0}\right\rfloor,\qquad \ell\le m^K .
+\]
+We use the full-rate encoding, the order-three predictor and repair, and the occupied-reserve schedule of [3]. For per-pencil child mass $R$ (sum of child bit volumes divided by input volume), the total child mass is at most
+\[
+  2\left(8D_p R+3m\,4^{-h_r}\right)+2a_0,\qquad
+  D_p\le24\sqrt m,\quad h_r=\lceil(\log m)/4\rceil .
+\]
+The leading factor covers packing. Outside these child calls work is $O(Vm^K)$ with polynomial additive setup. One scalar label endpoint or basis conversion takes $O(D)$ width-$f$ exchanges after grouping all its independent rows. The actual scalar module may be much larger than a polynomial. Its succinct instructions and encoding from [3] are required.
+
+\para{B. Numerical Walsh layers}
+Use the normalized binary kernel of [2] and the rational predictor, conversions, and direct leaves of [3]. On active width $a$, template arity $A\in[2m,4m]$ and an even slot width $f\le a/A$, take the largest such $f$. For row-normalized pencil charge $R_F$, the child volume is at most $C\sqrt m(1+R_F)$ times parent volume. The local cost per bit excluding these calls is at most
+\[
+     C m^K(1+J(a))(1+\log(k+2))
+\]
+for a nondecreasing interchange cost per bit $J$, apart from polynomial setup in $k,m$. Here $k$ is the global address width. We retain the column permutations, scalar generation, normalization and precision rules of [3]. The template has polynomially many instructions and a power-of-two batch width $W\le m^K$.
+
+\para{C. Full product}
+Use the fixed-tape outer caller of [1,3] with $k=\Theta(L)$, $2^k k=\Theta(n)$, $O(k)$-bit records, $O(k/\log(k+2))$ active bits per Walsh layer, and at most polynomially many in $\log(k+2)$ full-volume transform and permutation charges. Keep its successful rounding, carry, output, small-input, and space arguments. The rest of the note derives the new estimates relative to these assumptions. In particular no constant that depends arbitrarily on a fixed template can be reused as a uniform bound.
+
+\page{02}{A simultaneous cover with exact ownership}
+Let $q=2^t$, and identify the alphabet with $\F_2^t$. For $p$ positions the relation of interest is $x_i\ne y_i$ for every $i$. Coordinatewise translations act simultaneously on the two words. We can therefore work on differences $\delta_i=x_i+y_i$ instead of the $q^{2p}$ possible pairs. This symmetry is what makes the construction simple.
+
+\para{Lemma 1. A joint test family}
+There is a deterministic list of at most $B(p,t)=2^p(1+pt)$ tuples $h=(h_1,\ldots,h_p)$ of nonzero linear functionals such that every tuple of nonzero differences passes at least one test
+\[
+                    h_i(\delta_i)=1\quad (1\le i\le p).
+\]
+The empty tuple has one test. For $p>0$, a uniformly chosen nonzero functional hits a fixed nonzero vector with probability $q/(2(q-1))$. Independent choices across positions hit at least a $2^{-p}$ fraction of the remaining tuples in expectation. Choose a tuple hitting the largest number, using lexicographic tie breaking. After $B$ choices at most
+\[
+       (q-1)^p(1-2^{-p})^B \le 2^{pt}\exp(-1-pt)<1
+\]
+tuples remain. Exhaustive enumeration of tests, differences and rounds takes polynomial time and space in $q^p$ for $p\ge1$. No randomness or advice is needed.
+
+\para{From tests to rectangles}
+For each tuple $h$ and orientation $b\in\F_2^p$ use the group
+\[
+ L_{h,b}=\{x:h_i(x_i)=b_i\ \forall i\},\qquad
+ K_{h,b}=\{y:h_i(y_i)=1-b_i\ \forall i\}.
+\]
+Every cross pair differs everywhere. On a given side each word has exactly one orientation per test. Put $M_{h,b}(y,x)=1$ if the pair belongs to this group and no earlier test succeeded, and zero otherwise. The sum of the masks is exactly the target relation over the integers, so it also works in characteristic two. Membership can be computed on demand or tabulated. Empty groups can be discarded.
+
+\tagline{\textbf{Key distinction.} Entire rectangles certify compatibility of the address maps. Their masks specify the actual additions. A mask can contain holes, and two equal weights on the same edge would be a mistake. No division by a covering multiplicity is used.}
+
+\para{When the improvement matters}
+The old local count is $t^p$. The guaranteed new logarithmic charge is at most $p+\log(1+pt)$. One may keep the smaller construction at any parameter. For $t=4,p=3$ the deterministic greedy list actually contains 23 tests, versus 64 prefix choices. This finite comparison is per side for the indicated positions, not a runtime ratio. The general symmetry approach is related to [6], but the proof here does not require solving a fractional linear program.
+
+\page{03}{The two-level tensor of address labels}
+Use $d\ge2$ a power of two and $h=2d-1$. A label is a list of $h$ inner words of length $h$ over $[q]$. There are $N=q^{h^2}$ labels. Two inner words are far if their Hamming distance is $d$. Put $k(v,w)$ equal to the number of far inner pairs. The matrix $P$ has diagonal one. An off-diagonal one requires exactly $d$ changed words, all far. Arithmetic for $P$ is over $\F_2$.
+
+\para{The scalar rank stays small}
+For $h$ positions, sum the elementary symmetric polynomials of degrees $0$ through $d-1$ in the \textbf{inequality} bits. At weight $z$ this is $\sum_{j<d}\binom zj$ modulo two, equal to one precisely for $z=0,d$. Indeed, modulo $T^d$ the binomial $(1+T)^z$ equals $(1+T)^{z\bmod d}$ over $\F_2$. Evaluate its coefficient sum.
+The resulting equal-or-far inner matrix $P_0$ has rank at most $C_0q^{d-1}$ with $C_0=2^{2d-2}$, by expanding its at most $C_0$ monomials.
+
+Take the entrywise product of $P_0^{\otimes h}$ with the same selector for the number of changed outer positions. Each monomial leaves at least $d$ factors $P_0$ intact. Consequently, for $r=\mathrm{rank}(P)$,
+\[
+                  r/N\le 2^{2d^2-2} q^{-d^2}.
+\]
+This is the rank argument of [3]. We change only how the off-diagonal part is delivered.
+
+\para{Lemma 2. A cover compatible with the reserve basis}
+For each changed word, fix its changed support and the common letters elsewhere. In the first changed position fix the source letter, letting the destination take any other letter. In the second fix the destination letter and let the source vary over the alternatives. These are the crossed anchors of [4]. Apply Lemma 1 jointly to the remaining $p=d(d-2)$ positions across all changed words. Fix the unchanged outer words. For a label on either side the number of incident groups is at most
+\[
+ \lambda\le {h\choose d}^{d+1}(q-1)^d\,2^{d(d-2)}(1+d(d-2)t).
+\]
+The outer support and all inner supports give the binomial factors. Each opposite anchor gives $q-1$ choices. Test orientations are forced. All sides are still Cartesian products across the outer positions, even though the mask inside the product can be nonseparable.
+
+Within a side each varying inner word has a fixed anchor and varies in at most $d-1$ positions, hence $k=0$. Across sides $k=d$. Thus the oriented Gram blocks of [3] are identities. The explicit basis there uses only the product structure, disjointness of the two inner projections at a changed position and these Gram values. It applies to the whole group before masking. The dimension remains $D=2(2+hq^h)$. With polynomial $N$ all lists and masks are constructible by polynomial scans.
+
+\page{04}{Paying for the masked transfers}
+For a query $j$, let $S_{v,j}$ and $T_{w,j}$ be the source and destination address identifications of [3]. One label matrix $M$ contributes the block
+\[
+                 M_{wv}\,A_j\,(T_{w,j}^{-1}S_{v,j})_* .
+\]
+Here $A_j$ acts on independent scalar rows and the star transports the address. The diagonal address action is the requested swap. Put $P=I+\sum_g M_g$, where $M_g$ are the masks from page 4. Use row and column bases $I_0,J_0$ of $P$ with $C=P_{I_0,J_0}^{-1}$. In common coordinates,
+\[
+                      I=P_{:,J_0}\,C\,P_{I_0,:}-\sum_g M_g .
+\]
+The basis queries and the negative terms must refer to the same logical address. The following change to the two passes in [3] enforces this.
+
+\para{Pass 1. Deliver the subtraction and gather the basis rows}
+Keep the input, the ordinary output and $mr$ common accumulators, one per query and selected row. For a group $L_g\times K_g$, prepare each source once using the group reserve basis. Initialize an accumulator for each destination in its prepared layout. For fixed $j$ and $w\in K_g$ form the single stream
+\[
+       Z_{w,j}(z)=\sum_{v\in L_g} M_g(w,v)\, X_v(S_{v,j}^{-1}z).
+\]
+Use the common group order, accessing the prepared sources through the lower triangular maps of [3]. Send $-A_j Z_{w,j}$ to the destination by its inverse lower map. If $w\in I_0$, convert one copy of the \textbf{unscaled} $Z_{w,j}$ to the fixed order for $j$ and accumulate it. Process targets serially. Undo each destination preparation once after summing over queries. Add the singleton diagonal terms to the row gathers. These are exactly $P_{I_0,:}X$ in the correct query coordinates.
+
+\para{Pass 2. Scatter only the selected columns}
+Apply $C$ and $A_j$ to the gathered rows. In each group, convert the vector for $v\in J_0\cap L_g$ to group order once per $j$. Send it to each $w$ with $M_g(w,v)=1$ using the appropriate lower map. Prepared destination accumulators again persist over all $j$. Include singleton destinations and the identity-query term. The positive part is $P_{:,J_0}CP_{I_0,:}$, so cancellation is exact for arbitrary input streams.
+
+\para{Counting conversions}
+There are at most $3N\lambda$ prepared endpoint operations and $2mr(1+\lambda)$ fixed-order conversions. Each costs $O(D)$ exchanges on volume $V/N$. Thus
+\[
+                R=O\big(D(1+\lambda)(1+mr/N)\big).
+\]
+Recomputing one sum per destination costs polynomially many extra scans. It requires only a single temporary stream and no fresh spatial preparation per query. The $mr$ gathers fit in volume $V$ when $mr\le N$. Neither pass stores all groups simultaneously.
+
+\page{05}{The spatial recursion}
+Let $u=\lceil\log m\rceil$ for sufficiently large odd $m$. Choose the largest power of two $d$ with $d^3\le u$, and choose
+\[
+            t=\left\lceil (u+2d^2-2)/d^2\right\rceil,\qquad q=2^t.
+\]
+Then $d,t=\Theta(u^{1/3})$, $mr/N\le1$ and $\log N=h^2t\le4u+O(u^{2/3})$. Hence $N\le m^5$ eventually. The geometric dimension and masked incidence satisfy
+\[
+ \log D=O(dt+\log d),\qquad
+ \log(1+\lambda)=O(d^2+dt+\log(1+d^2t)).
+\]
+Both are $O(u^{2/3})$. Compare the old independent cuts, which contributed $d(d-1)\log t$ even before charging the anchors. This is the first use of joint symmetry in the recursion.
+
+\para{Proposition 3. Spatial time under hypothesis A}
+With these parameters a single adaptive interchanger has cost per bit
+\[
+                  J(e)=C\sqrt{1+e}\,2^{C(\log(e+2))^{2/3}}.
+\]
+Indeed the total child mass from page 2 is $\Lambda\le\sqrt m\,2^{O(u^{2/3})}$. The direct leaves contribute $O(\sqrt m)$ and the separate reserve exchanges contribute $2a_0=2^{O(u^{2/3})}$. In particular $a_0\le m^{1/4}$ eventually.
+
+Increase the absolute polynomial degree $K$ to include generating the greedy tests, decoding groups, traversing the masks, rereading the prepared sources and all previously required scans. Take a fixed integer $R_0\ge\max(4,8K)$ and the largest odd $m\le e^{1/R_0}$. The leading batch digits satisfy $\ell\le e^{1/8}$, and for sufficiently large $e$ we have $1\le f\le e/m$. Additive polynomial setup in $\log V$ fits $O(V)$ after increasing constants. With $U(e)$ the time per bit divided by $\sqrt e$,
+\[
+ U(e)\le C e^{-3/8}+2^{C(\log e)^{2/3}}U(f),
+ \qquad \log f\le(1-1/(2R_0))\log e .
+\]
+Here the crucial factor $\sqrt{mf/e}$ is at most one. The logarithms of the recursive factors sum to $O((\log e)^{2/3})$ by a geometric series. The additive terms sum to a constant since widths at least halve. The claimed bound follows with a fixed direct base.
+
+\para{Tape space and binary fields}
+The group schedule retains an absolute number of full volumes. A main child uses at most half the parent volume after packing. Full-volume reserve children take ownership of the parent region after the main arrays are cleared. Reuse regions across siblings as in [3]. Descriptor space along a path is polynomial in $\log V$ and is absorbed in $O(V)$. Padding a binary field of width $e$ to its next ternary range increases two-field volume by less than nine and is done once at the wrapper. This gives the same order on binary fields.
+
+\page{06}{The same idea in the Walsh kernel}
+A faster interchange alone leaves a second source of overhead. For the normalized binary template of [2,3], use $L_F$ positions, $q=2^t$ symbols and $N_F=q^{L_F}$ labels. Let $\Delta$ be Hamming distance. For even $L_F$ set
+\[
+ \Gamma(v,w)=1+\Delta(v,w)\ \text{ in }\F_2,\qquad
+ p(z)=\prod_{i=1}^{L_F/2}(1-z/(2i))\ \text{ in }\Q .
+\]
+In the nondegenerate quotient let $d_v$ have this Gram matrix. The dimension $D_F\le1+L_F q$ follows by expanding in equality matrices. The two coefficient systems play different roles.
+
+\para{Charged and free groups}
+Expand $p(z)$ in $\binom{L_F-z}{i}$ for $0\le i\le L_F/2$. The terms fix $i$ common letters, so there are at most $2^{L_F}q^{L_F/2}$ charged rectangles. Their weights have polynomial bit lengths by triangular interpolation. Use these complete rectangles without masks. Their contribution per row per pencil is at most $2D_F m\,2^{L_F}q^{-L_F/2}$ one-axis calls.
+
+The remaining matrix $I-p(\Delta)$ is supported on odd distances. For each odd support size $j$, choose its positions and fix the common letters elsewhere. Apply Lemma 1 to the $j$ differing positions with weight $-p(j)$ on the owned entries. This gives at most
+\[
+ \lambda_F\le\sum_{j\ {\rm odd}}\binom{L_F}{j}2^j(1+jt)
+                \le (1+L_Ft)3^{L_F}
+\]
+incidences per label per side. The odd-distance condition holds on the entire group.
+
+\para{Why no additional recursive Fourier calls are needed}
+For a free group with source set $I'$ and target set $J'$, take $H$ spanned by the $d_w$ for $w\in J'$. Each $d_v$ for $v\in I'$ is orthogonal to $H$. For each source, the first partial transform on $H$ is shared across queries. The final partial transform at $w$ is on $H^\perp$, also independent of the query. These are the two endpoint factorizations in [2].
+
+After the first transform the query-dependent changes to common intermediate coordinates are monomial. Form a separate masked sum there for each target, then apply its monomial map and the row coefficient and accumulate over queries. Linearity allows the final transform to act just once on that accumulator. The sum is indexed by the target, so it need not be identical at all targets. The total charge per row is at most $4D_F\lambda_F$ for the free part. Retaining only one group and one temporary sum at a time costs a constant number of batch volumes.
+
+\page{07}{Balancing the numerical recursion}
+At a Walsh node write $u=\lceil\log m\rceil$. Choose $L_F=2\lceil\sqrt u\rceil$ and $t=\lceil 2u/L_F\rceil+2$. Then $\log N_F\le2u+3L_F$, $m2^{L_F}q^{-L_F/2}\le1$ and $\log D_F=O(\sqrt u)$. Hence $R_F\le 2^{O(\sqrt u)}$. For sufficiently large $m$ the polynomial-size and dimension guards of [3] hold. This improves the prior $O(\sqrt{u\log u})$ logarithmic charge for this part.
+
+At active width $a$ let $z=\log a$, $y=\lceil\lceil\log a\rceil^{2/3}\rceil$ and $m=2^y-1$. Ceilings can be found by integer arithmetic. Set $f$ as in hypothesis B. For large $a$, $\log f\le z-y$ since $A\ge 2m$. The operator cost per bit $T_k(a)$, normalized by $\sqrt a(1+\log(k+2))$, satisfies
+\[
+       U_k(a)\le 2^{C_1 z^{2/3}}+2^{C_2\sqrt y}U_k(f).
+\]
+The first term uses $m^K\le2^{Ky}$ and Proposition 3. For the second we used $\sqrt{mf/a}\le1$. The mean value theorem gives
+\[
+ z^{2/3}-(\log f)^{2/3}\ \ge\ \tfrac23\,y z^{-1/3}\ \ge\ c\sqrt y .
+\]
+Choose $C_3$ large enough to absorb both terms with a fixed margin. Induction gives $U_k(a)\le C_3\,2^{C_3 z^{2/3}}$ above a fixed base. Small widths use the direct routine. Initial and final position permutations use $J(k)$ times polylogarithmic factors and fit the final bound.
+
+\para{Uniformity and precision}
+On a numerical path $\prod m_i\le a_{\rm root}$ since $f_i\le a_i/m_i$. All batch sizes are powers of two bounded by $m_i^K$, and the spectator count is at least $2^{k/2}$ eventually. Thus the repeated row splits fit without rounding batch sizes. The product of local branching bounds is polynomial in $k$. The same is true of total descriptor work, which the large spectator range absorbs.
+
+The masks add only zeros and ones. A local finite instruction list still has polynomial length in $m$ and polynomial bit heights outside unitary completed child transforms. A coarse log-norm bound for intermediate maps is $m^K$, with a larger absolute $K$. Over a path we have
+\[
+  \sum_i m_i^K\le O(\log k)\,2^{O((\log(k+2))^{2/3})}=k^{o(1)}.
+\] For an additive fault use two paths to the common ancestor. Together with the retained precision argument in [3], this permits fixed multiples of $k$ bits, including a margin for the norm of rounding a full array. Prepared sources and destination accumulators are released between groups. Numerical children shrink by a fixed factor and the depth-first space bound is linear.
+
+\page{08}{From transforms to multiplication}
+\para{Putting the estimates together}
+By hypothesis C, the complete caller spends at most
+\[
+ C\,2^k k\,\sqrt k\,2^{C(\log(k+2))^{2/3}}(1+\log(k+2))^c
+                 + (1+k)^E
+\]
+steps for some absolute constants. This includes position conversions and short Walsh layers, two forward transforms, pointwise products, the inverse transform and the final carry pass. The changed label programs implement the same exact target maps. The rounding step uses the inherited error threshold on the recovered convolution coefficients.
+
+Since $2^k k=\Theta(n)$ and $k=\Theta(L)$, we have $\log(k+2)=x+O(1)$. The logarithm of the polynomial in $\log k$ is $O(\log(x+2))$, absorbed in $O(x^{2/3})$. The polynomial setup is $o(n)$. This proves the conditional transfer theorem. The effective thresholds are fixed once and do not depend on a requested excess exponent.
+
+\para{How much of the gap is left?}
+For the upper estimates write $G=\log_2(T/(n\sqrt L))$. The old envelope grows like $x^{2/3}(\log(x+2))^{1/3}$, whereas the new one grows like $x^{2/3}$. This is a strict change in the asymptotic order of the envelope. It gives no comparison of actual running times at a fixed $n$.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{lll}
+\toprule
+Target & Sufficient upper bound on $G$ & Overhead factor\\
+\midrule
+This transfer & $O(x^{2/3})$ & $2^{O(x^{2/3})}$\\
+Intermediate goal & $O(\log(x+2))$ & $(x+2)^{O(1)}$\\
+Exact endpoint & $O(1)$ & $O(1)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\para{A useful test for any proposed replacement}
+Suppose one normalizes a cost by the desired square root and gets
+$U_i\le b_i+(1+\epsilon_i)U_{i+1}$ with nonnegative parameters. Uniformly bounded $\sum_i b_i$ and $\sum_i\epsilon_i$ suffice, since every partial product is at most $\exp(\sum_i\epsilon_i)$. For example, if the log-widths shrink by a fixed factor, errors $O((1+\log e_i)^{-\gamma})$ with fixed $\gamma>0$ are summable backwards to a fixed base. A constant loss repeated at every level does not meet that test.
+
+Even an exact interchanger alone would not remove the cost of the Walsh recursion or the growing number of full-width operations in the caller. A proof of the endpoint must handle their combined cost or replace that decomposition. The following pages show why further reuse of the same geometric layouts encounters a more immediate obstruction.
+
+\page{09}{Why sharing a preparation has limits}
+We now analyze a restricted implementation model. Let the two distances be independent powers of two $a,b\ge2$, with inner and outer lengths $2a-1$ and $2b-1$. Retain the address realization B2 of [3] over the rationals and its independent coordinate features. Assume all delivery paths for the off-diagonal correction use the following rules.
+
+\begin{itemize}
+\item At a source label one may copy the row, reuse any prepared copy, or change its layout incrementally. Initial late slots hold the untouched spares. Preparation acts on reserves only, by lower triangular changes and individual exchanges of equal-width fields.
+\item For a chosen query a delivery is a common-coordinate transfer. Between its prepared source and prepared target the physical address relation is lower triangular. Every required edge must have some such path. This includes lower triangular maps to and from a common layout.
+\item We count exchanges applied to a full individual label row, also when grouped across independent rows. We exclude combining different source labels before preparing them, mixing the main fields into the reserve preparation, and reusing preparations across successive pencil stages.
+\end{itemize}
+
+\para{Lemma 4. One prepared state forces a compatibility class}
+Use the common address space with late spares adjoined. Write $z_v=z+\sum_i f_{i,v_i}$ using the independent primal features of B2. The active source pair is $x_v=(e+z_v)/2$, $y_v=(e-z_v)/2$, and the target pair for $w$ is $y_w,x_w$. The inner products are
+\[
+            \langle z_v,z_w\rangle=2-4k(v,w)/b .
+\]
+Let $U$ be the image of the physical late slots in the common space under the prepared source map. Extend the pairing by making spare directions orthogonal to the active vectors. An invertible lower triangular relation preserves the final coordinate subspace. Thus the target image of the late slots must be exactly $U$.
+
+Every target reserve column is orthogonal to its own active pair. For a true edge the oriented cross Gram block is the identity. The main source columns therefore project on the target pair with coefficients $(1,0)$ and $(0,1)$. Lower triangularity excludes components at the early reserves, and all spectator coordinates agree. Subtract the two column relations to obtain
+\[
+                   z_v+z_w\in U,\qquad U\perp z_w.
+\]
+If the same source state serves $w'$ as well, then $z_v+z_{w'}\in U$. Pair it with $z_w$. The first inner product is $-2$, so $\langle z_{w'},z_w\rangle=2$ and $k(w',w)=0$. We did not assume $U$ is totally isotropic. This argument covers rational address factorizations such as B2. It does not assert that every modular or nonlinear implementation lifts to one.
+
+\page{10}{A matching local obstruction}
+Fix one source $v$ and put $H=\binom{2a-1}{a}(q-1)^a$, the size of an inner sphere. Write $M$ for the number of single-field exchanges on its whole preparation tree. Lower triangular reserve changes preserve its late subspace. An exchange can change that subspace by at most one dimension, and a copy preserves it. The initial late image is only spares, so it cannot deliver a true edge. Hence at most $M$ distinct useful late subspaces occur.
+
+\para{First count. A span over all states}
+The sum of the projections of all late subspaces onto the feature coordinates has dimension at most $M$. Fix an outer position and project onto the features indexed by the $H$ inner neighbors of $v$ there. Every such word occurs at that position in a true outer neighbor $w$. The projected $z_v+z_w$ for these choices are $H$ distinct coordinate vectors. Lemma 4 gives $M\ge H$, even if the exchange lists have common prefixes. Thus $\log M\ge at-1\ge at/2$.
+
+\para{Second count. How many targets fit one state?}
+We recall the sphere bound from [4]. An independent subset of a distance-$a$ sphere has size at most $H/B$ where
+\[
+ B=\max\left(q-1,\binom{2a-1}{a}\Big/\sum_{j<a/2}\binom{2a-1}{j}\right)
+       \ge\max(q-1,2^{a/8}).
+\]
+For the first bound, partition the choices on a fixed support into cliques by cyclically incrementing the $q-1$ alternatives together. For the second, retain one random alternative per position. A word survives with probability $(q-1)^{-a}$. The surviving supports of size $a$ avoid intersections of size $a/2$. The matrix with entries $\sum_{j<a/2}\binom{|S\cap T|}{j}$ modulo two is the identity on them, by the power-of-two argument on page 4 and the fact that two supports intersect. Its rank is at most the displayed denominator by factoring through subsets of size $j$. Taking expectations proves the bound. For $a\ge4$ the denominator is at most $3/2$ times its last term. The next $a/4$ binomial ratios start at 3 and are at least $5/3$, which gives the claimed exponential estimate. The case $a=2$ is direct.
+
+For a fixed changed outer support, the projections of destinations using one late subspace are independent sets in the far graph by Lemma 4. At most $(H/B)^b$ of $H^b$ possible destinations fit, so $M\ge B^b$. Thus $\log M\ge ab/8$ and $\log M\ge bt/2$ (for $t=1$ use $B\ge 2$ from the binomial ratio).
+
+\para{The rank guard links all three parameters}
+In characteristic two each equal-or-far selector is the sum of products of $a-1$ equality indicators, since $\binom{c}{a-1}$ is odd just at $c=a-1,2a-1$ in range. Likewise for $b$. Thus $P$ is a sum of distinct tensor monomials with $ab$ all-ones factors and identities elsewhere. Fix one monomial's unrestricted positions to source zero and target one. All others vanish, leaving an identity of size $N/q^{ab}$. Therefore $mr\le N$ implies $abt\ge\log m$, and
+\[
+       (\log M)^3\ge (at/2)(bt/2)(ab/8)\ge (\log m)^2/32 .
+\]
+
+\page{11}{Accumulation and the scope of the barrier}
+\para{A lower bound for the specified recursive schedule}
+Suppose the direct routine costs at least a constant times $Ve$, and an internal node performs at least $10\sqrt m$ full-volume swap pencils with fresh preparations. Assume $m\ge4096$, $a_0\le m$, equal field width $f\ge1$, and sequential child calls. The leftover $e-(m+2a_0)f$ pairs use direct passes. These are the scheduling conditions used here from [5]. The preceding count applies to each source row in each such pencil.
+
+For the retained power-of-two predictor, [5] justifies the pencil count as follows. In the zero-shift branch restrict each order-three spectral key to $1+x_j$ with $x_j$ Boolean. On $T-1$ free bits the predictor values cycle through successive powers of a primitive cube root $\omega$ with period reset at $T$, the least power of two at least $10\lceil\sqrt m\rceil+1$. The top multilinear coefficient in characteristic two is a nonzero phase times $\sum_{j=0}^{T-1}\omega^j$. All binomial coefficients in row $T-1$ are odd and $3\nmid T$. Each affine stage raises degree by at most one and a stage with vanishing swap coefficient is constant on this slice. This argument requires the full-stage billing convention, even for sparse row matrices.
+
+Under these conditions a uniform lower bound for a native call is
+\[
+             c V\sqrt e\,2^{c'(\log e)^{2/3}}
+\]
+for small positive $c,c'$. To see this, put $\alpha=32^{-1/3}$. For $e>6mf$ the leftovers alone cost $\Omega(Ve)$. Otherwise, by page 11, the counted children have combined volume at least $10V\sqrt m\,2^{\alpha(\log m)^{2/3}}$. Induct on width. The ratio $10\sqrt{mf/e}\ge10/\sqrt6$ and the inequality
+\[
+  (\log e)^{2/3} \le (\log f)^{2/3}+
+                   (1.25\log m)^{2/3}
+\]
+suffice when $c'\le\alpha/1.25^{2/3}$. Direct widths fit after reducing $c$. This extends the layout argument to arbitrary masks and incremental reuse within a stage. If the caller issues a full-volume width $\Omega(k/\log k)$ interchange as in the particular guarded route of [5], its cost already exceeds $n\sqrt L$ by an unbounded factor. Other routes are outside the conclusion.
+
+\para{A separate barrier for any label graph}
+Let $P$ be a rank-$r$ matrix with nonzero diagonal on $N$ labels. Suppose $A_v,B_v$ list the source and target layouts, with $A_v\cap B_v=\varnothing$ and $A_v\cap B_w\ne\varnothing$ for every nonzero off-diagonal $P_{wv}$. Independently color each layout red or blue. Keep labels with every source red and every target blue. Their principal submatrix is diagonal, so at most $r$ survive. By expectation and Jensen, the average of $|A_v|+|B_v|$ is at least $\log(N/r)$. Under $mr\le N$ this is at least $\log m$. This is an incidence bound only. It does not price coded superpositions.
+
+\page{12}{Can layouts survive from earlier stages?}
+An initial layout need not be ordinary. In fact the local obstruction survives an arbitrary collection of previously prepared copies, subject to a bounded average number of full copies per label. This is a stronger restriction on the possible speedup from persistent layouts than the fresh-start argument.
+
+\para{Proposition 5. A rank bound with arbitrary initial layouts}
+Retain the logical source and target identifications of B2 and the delivery paths of Lemma 4. At the entrance to the stage, give each source $v$ any $c_v$ complete copies with arbitrary invertible reserve preparations, for free. Copies may branch and change incrementally. If $\sum_v c_v\le C N$ for a fixed $C\ge1$, a complete stage requires an average of
+\[
+                 2^{\Omega_C((\log m)^{2/3})}
+\]
+individual field exchanges per source for sufficiently large $m$, under the same rank guard $mr\le N$. This applies at a cut where the full source payloads exist separately. We do not assume that a more general algorithm has such cuts.
+
+\para{A rank invariant along a tree of copies}
+For one source, follow all rows derived from a single initial copy. Let $U_*$ be its initial late subspace, $l=\dim U_*$. Let $W$ be the sum of all late subspaces in this tree and $K_0$ their intersection. A lower triangular change or copy preserves the late subspace. A single exchange changes it by codimension at most one in both directions. Adding states in parent-before-child order shows that after $r_0$ exchanges
+\[
+              \dim W\le l+r_0,\qquad \dim K_0\ge l-r_0.
+\]
+Assign every required edge to one delivering tree. For a destination $w$ assigned to this tree put $g_w=z_v+z_w$. Lemma 4 implies $g_w\in W$. The delivering subspace is orthogonal to $z_w$ and also to $z_v$ by the source reserve condition. Consequently $g_w\perp K_0$. The Gram form on the span of the $g_w$ therefore factors through its image in $W/K_0$, of dimension at most $2r_0$. In particular
+\[
+             \operatorname{rank}
+              [\langle g_w,g_{w'}\rangle]_{w,w'\ {\rm assigned}}
+                    \le 2r_0 .
+\]
+The statement is independent of the dimension of the initial reserves. It also allows many descendants to reuse the same expensive part of a preparation.
+
+\para{Why a dense subset must have high rank}
+Choose any one changed outer support and fix all but one of its changed words. In the remaining word fix the $a$ changed positions. There are $Q=(q-1)^a$ destinations in this slice of the source neighborhood. For these destinations only the varying word can contribute to $k(w,w')$. This reduces the Gram matrix to the tensor on the next page.
+
+\page{13}{A tensor certificate for persistent layouts}
+Put $s=q-1$ and let $J_s$ be the all-ones matrix of order $s$. Two of the variable words are far exactly when they disagree at every changed letter. Since $k(v,w)=k(v,w')=b$ for each chosen pair,
+\[
+       \langle g_w,g_{w'}\rangle=-4k(w,w')/b,\qquad
+       [\langle g_w,g_{w'}\rangle]=(-4/b)(J_s-I_s)^{\otimes a}.
+\]
+On the tensor product of the sum-zero subspaces, the last tensor is $(-1)^a I$. Hence its difference from that signed identity has rank at most $Q-(s-1)^a\le aQ/s$. Restricting rows and columns to any subset $S$ never increases that difference rank. The restricted tensor therefore has rank at least $|S|-aQ/s$ over the rationals.
+
+\para{Combining the two estimates}
+If $M_v$ exchanges occur in all trees of source $v$, sum the rank bounds over the pieces of the slice assigned to the $c_v$ roots. The state count of page 11 now starts with $c_v$ initial states. Thus
+\[
+               2M_v\ge Q(1-c_v a/s),\qquad
+               M_v+c_v\ge B^b .
+\]
+At least half of all sources have $c_v\le2C$. For any such source, if $s\ge4Ca$ then $M_v\ge Q/4$. This gives $\log M_v\ge at/2-2$, and the state bound gives $\log(M_v+2C)\ge\max(ab/8,bt/2)$. Multiplying the three bounds after adding a fixed constant to the log proves the desired order by $abt\ge\log m$.
+
+Otherwise $t\le \log(4Ca+1)=O_C(\sqrt{ab})$. It follows that $\log m\le abt=O_C((ab)^{3/2})$. The state bound alone gives the result in this case. The constants are uniform once $C$ is fixed. This proves Proposition 5.
+
+\para{What would genuinely evade this argument?}
+A direct attempt to pre-add two different labels in a single common address order already fails without any paid changes. An invertible lower triangular map preserves the suffix beginning at the last active field. Modulo untouched late spares its image is the line of the last active vector $y_v$. Two such lines cannot coincide for different $v$, since their common $e$ coefficient fixes the scaling and the primal features distinguish the labels.
+
+A more ambitious construction would keep linear combinations of rows through several stages and recover the individual outputs only at the end. To test it, write the two-stage operator on independent input rows, allow intermediate combinations in different orders, and charge every change of basis and restoration. Proposition 5 has no separate source tree to count if the intermediate rows are genuinely coded. No such complete construction is established here.
+
+\page{14}{Exact checks and reproducibility}
+The supplement contains a standard-library Python program, a recorded JSON result, the manuscript source and the Git object identifiers for the underlying CrocSwap text. Run the program under Python 3.10 or later. Both ordinary and optimized executions were tested. Validation uses explicit exceptions so it remains active under optimization.
+
+\para{Joint cuts}
+\begin{center}
+\renewcommand{\arraystretch}{1.20}
+\begin{tabular}{rrrr}
+\toprule
+Letters $q$ & Positions $p$ & Prefix count $t^p$ & Greedy test count\\
+\midrule
+4 & 2 & 4 & 3\\
+8 & 2 & 9 & 6\\
+16 & 2 & 16 & 10\\
+16 & 3 & 64 & 23\\
+32 & 2 & 25 & 13\\
+64 & 2 & 36 & 16\\
+256 & 1 & 8 & 8\\
+\bottomrule
+\end{tabular}
+\end{center}
+The tests reconstruct all nonzero difference tuples independently of the greedy bit sets. For $q=8,p=2$ they verify unique ownership on all 3,136 ordered pairs differing in both positions. The greedy counts are upper bounds. Minimality is not claimed.
+
+\para{Two-pass and numerical checks}
+\textbf{Spatial.} A 64-label inner example has 1,728 directed edges and binary scalar rank eight. This small test uses the single common anchor to leave a genuinely overlapping position. It checks the masked subtraction, gather, inverse minor and scatter on all basis columns. Dropping the masks changes 576 entries. A second test uses toy label-dependent address permutations, two distinct queries and two row channels, testing all 1,024 basis columns of the logical operator. These toy permutations test the cancellation identity only.
+
+\textbf{Walsh.} The four-letter, four-position test checks the full rational $256$ by $256$ label matrix with 30,720 owned entries and 22,528 suppressed duplicate visits. A separate one-position test checks 1,048,576 block entries of the split four-dimensional kernel, with integer numerators over the common denominator $16$. The checks do not simulate fixed-point roundoff.
+
+\textbf{Lower bounds.} The program also checks the projected feature count, the intersection polynomial at five dyadic distances, and the predictor coefficient in $\F_4$ through period 2,048. It computes rational ranks for all 512 principal sections of the nine-element tensor slice and four sections each at orders 49 and 81.
+
+No test here executes the full tape machine or verifies an infinite recurrence by sampling. The finite checks target places where an algebraic error could invalidate the written argument. The main outstanding review is the uniform physical composition on pages 2 and 5--9.
+
+\page{15}{Sources and review guide}
+\textbf{[1] OpenAI.}
+\href{https://github.com/openai/math/tree/main/preprints/The-logarithmic-exponent-of-integer-multiplication-on-tapes-November-24-2026}{The logarithmic exponent of integer multiplication on tapes}, 24 November 2026. See the interchange, permutation, Walsh layer and integer sections. The \href{https://github.com/openai/math/blob/main/lean/docs/109.md}{formalization scope} describes the existing uniform upper bound and the lower bound under variable-count Weak ETH. The latter is not an assumption of our upper-bound argument.
+
+\textbf{[2] OpenAI.}
+\href{https://github.com/openai/math/tree/main/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026}{The logarithmic exponent of finite Fourier transforms}, 24 November 2026. We use the routing block for each source and destination, the factorization through $H$ and its orthogonal complement in the prime kernel, and the normalized binary specialization.
+
+\textbf{[3] Jerry Chen (CubeJerry).}
+\href{https://github.com/CrocSwap/integer-mult-bounds/pull/8103}{An explicit all-input overhead bound for integer multiplication on tapes}, CrocSwap PR \#8103, merged 29 November 2026. See the
+\href{https://github.com/CrocSwap/integer-mult-bounds/blob/80ed882d2a2352529f5be06672459cedf856c1eb/research/numerical-tape-overhead/proof/adaptive-rate.md}{adaptive rate derivation} and the linked foundation notes. The precise changes proposed here are as follows.
+
+\begin{itemize}
+\item In the characteristic-two label geometry replace the directed directory by Lemma 2. Keep the rank, Gram and reserve-basis formulas. Replace the single sum in the uniform two-pass pencil by the target-dependent sums on page 5.
+\item In the adaptive interchange replace the cubic-logarithmic parameter and volume estimates AI3--AI4 by page 6. Keep the full-rate row encoding, uniform descent and bounded payload requirements.
+\item In the nonstationary rational Walsh construction replace the label count NW3 and the choice NW8 by pages 7--8. Keep the charged polynomial, repair volume, column operations, numerical error controls and outer correctness requirements.
+\end{itemize}
+
+\textbf{[4] Nick Petalas.}
+\href{https://github.com/CrocSwap/integer-mult-bounds/pull/8120}{Prove an incidence floor for compact interchange rectangles}, PR \#8120, 1 December 2026. Source of crossed anchors, the sphere estimate and the rank restriction. The source result bounds an incidence-based cost expression. Pages 10--14 analyze preparation trees under additional physical assumptions.
+
+\textbf{[5] Nick Petalas.}
+\href{https://github.com/CrocSwap/integer-mult-bounds/pull/8128}{Prove the accumulated overhead floor for compact native interchange}, PR \#8128, closed without merging. Source of the predictor slice, direct-width induction and guarded-route example. Its product of independent letter cuts is relaxed here, so its old logarithmic factor does not apply.
+
+\textbf{[6] Lea Herrmann and Andreas Karrenbauer.}
+\href{https://arxiv.org/abs/2612.13174}{Symmetry Reduction for Fractional Biclique Partitions of Kronecker Powers}, 8 December 2026. Background on symmetry. The greedy test family and the transfer argument do not use a fractional partition as an execution schedule.
+
+\end{document}
